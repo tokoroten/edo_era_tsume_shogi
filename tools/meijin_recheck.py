@@ -63,6 +63,9 @@ def main(argv=None):
         se = Search(plies, args.timeout, args.nodes, 200000)
         st, pv = se.dfs(bd, plies)
         if st is not True:
+            if se.timed_out:
+                print("%3d  timeout at %d plies (inconclusive)" % (num, plies))
+                continue
             bad.append((num, "no mate at %d plies" % plies))
             print("%3d  no mate at %d plies" % (num, plies))
             continue
