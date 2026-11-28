@@ -55,6 +55,14 @@ def static_ok(sfen):
     return True
 
 
+def has_check(sfen):
+    """A tsume position must at least offer the attacker one checking move."""
+    bd, errs = validate.parse_sfen(sfen)
+    if errs:
+        return False
+    return bool(Search(5, 1.0, 20000, 20000).sente_checks(bd))
+
+
 def mate_line(sfen, depth, timeout, max_nodes=2000000):
     bd, errs = validate.parse_sfen(sfen)
     if errs:
@@ -77,6 +85,9 @@ def main(argv=None):
     ap.add_argument("--max-candidates", type=int, default=20000)
     ap.add_argument("--max-solutions", type=int, default=12)
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--no-require-check", dest="require_check",
+                    action="store_false", default=True,
+                    help="do not require a checking move")
     args = ap.parse_args(argv)
 
     rec = json.load(open(args.draft, encoding="utf-8"))
@@ -122,6 +133,8 @@ def main(argv=None):
             if cell != base[sq]:
                 s = set_cell(s, sq[0], sq[1], cell)
         if not static_ok(s):
+            continue
+        if args.require_check and not has_check(s):
             continue
         legal.append((s, tuple(sq for sq, bit in zip(free, bits) if bit)))
         if len(legal) >= args.max_candidates:
