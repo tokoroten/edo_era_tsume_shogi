@@ -1,6 +1,6 @@
 # 名人27図の一括再検証（2026-11-28）
 
-	ools/meijin_recheck.py で docs/meijin-series.md の初手を全図照合した結果。
+    ools/meijin_recheck.py で docs/meijin-series.md の初手を全図照合した結果。
 
     python tools/meijin_recheck.py --timeout 120 --nodes 10000000
 
