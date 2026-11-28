@@ -199,9 +199,40 @@ def find_king(bd, color):
     return None
 
 
+def _could_reach(kind, promoted, df, dr):
+    """A conservative geometric filter: True if the offset can be attacked.
+
+    Direction is ignored (a superset of the real moves), so a False is safe to
+    skip without calling pseudo_targets.  This removes most of the ray scans in
+    is_attacked, which dominates the mate search.
+    """
+    adf, adr = abs(df), abs(dr)
+    if promoted:
+        if kind in ("P", "L", "N", "S"):
+            return adf <= 1 and adr <= 1
+        if kind == "R":
+            return adf == 0 or adr == 0 or adf == adr
+        if kind == "B":
+            return adf == adr or (adf <= 1 and adr <= 1)
+        return True
+    if kind == "P":
+        return adf == 0 and adr == 1
+    if kind == "N":
+        return adf == 1 and adr == 2
+    if kind in ("G", "S", "K"):
+        return adf <= 1 and adr <= 1
+    if kind in ("L", "R"):
+        return adf == 0 or adr == 0
+    if kind == "B":
+        return adf == adr
+    return True
+
+
 def is_attacked(bd, sq, by):
     for frm, p in bd.sq.items():
         if p[0] != by:
+            continue
+        if not _could_reach(p[1], p[2], sq[0] - frm[0], sq[1] - frm[1]):
             continue
         if sq in pseudo_targets(bd, frm):
             return True
