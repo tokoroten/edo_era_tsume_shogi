@@ -14,6 +14,7 @@ import io
 import json
 import os
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -45,8 +46,9 @@ def main(argv=None):
             continue
         result = None
         hit_timeout = False
+        deadline = time.monotonic() + args.timeout
         for ply in range(1, args.max_ply + 1, 2):
-            se = Search(ply, args.timeout, args.nodes, 200000)
+            se = Search(ply, args.timeout, args.nodes, 200000, deadline=deadline)
             st, pv = se.dfs(bd, ply)
             if st is True:
                 result = (ply, pv)
