@@ -44,3 +44,5 @@
 44 mate depth=5 pv=B*4a 7d8c R*8b 8c9c G*8c (3s)
 45 none up to 9 plies (56s)
 46 none up to 9 plies (47s)
+47 none up to 9 plies (53s)
+48 none up to 9 plies (55s)
