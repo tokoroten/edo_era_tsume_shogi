@@ -3145,6 +3145,17 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestVerifyPv(unittest.TestCase):
+    """Every published DF-PN line must replay to a mate with the validator."""
+
+    def test_all_published_lines_replay(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import verify_pv
+        checked, problems = verify_pv.check()
+        self.assertGreater(checked, 300)
+        self.assertEqual(problems, [])
+
+
 class TestSolutionsDoc(unittest.TestCase):
     """docs/shiroto-solutions.md must match what the generator produces."""
 
