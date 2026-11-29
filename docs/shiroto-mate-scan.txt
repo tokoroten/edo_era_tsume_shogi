@@ -1,0 +1,100 @@
+collection: shiroto
+mates: 60  none: 16  unknown: 21  skipped: 3
+
+  1  mate in 1 plies: 5b7b
+  2  mate in 3 plies: 5b4a+ 5a4a G*4b
+  5  no mate <= 9 plies (proved)
+  6  mate in 1 plies: 8c8b+
+  7  mate in 3 plies: 2c1b+ 1a1b 3d2c
+  8  unknown (unknown@7, budget 4s)
+ 10  mate in 3 plies: 2f3g 2g2h 3g2h
+ 11  mate in 3 plies: R*6a 7a7b 6a6b+
+ 12  mate in 5 plies: 1b2b 3a4a 1c4c 4a5a S*6b
+ 13  mate in 7 plies: B*3c 2a2b N*2c 1a2a 4b3a+ 2b3a 3c1a+
+ 14  mate in 3 plies: 6b7c+ 9a8a 6c7b
+ 15  mate in 3 plies: B*3c 2a3c S*2b
+ 16  mate in 3 plies: 4b4a 6a6b 6d6c+
+ 17  mate in 5 plies: 3b2c+ 3c2c 5b4a 2c2b 4a3b+
+ 18  mate in 1 plies: 8c9d
+ 19  mate in 1 plies: R*9h
+ 20  unknown (unknown@5, budget 4s)
+ 21  mate in 1 plies: 6b9e+
+ 22  mate in 7 plies: 1c2b 3a4a 2b1a 3c1a 4c4b
+ 23  mate in 3 plies: 4i1f 6a5a 5c5b
+ 24  mate in 1 plies: 2a1a+
+ 25  no mate <= 9 plies (proved)
+ 26  mate in 1 plies: 4b3a
+ 27  mate in 1 plies: 9b8b+
+ 28  mate in 3 plies: 2b1a+ 1b1a 3c2b
+ 29  mate in 5 plies: 7b8c 9d8c G*7e
+ 30  mate in 1 plies: 8c8b+
+ 31  unknown (unknown@7, budget 4s)
+ 32  mate in 1 plies: R*9c
+ 33  mate in 1 plies: 7c8d
+ 34  mate in 3 plies: 5d9d 9h8i 6c4e
+ 35  mate in 1 plies: 5b6a
+ 36  mate in 1 plies: P*9b
+ 37  mate in 7 plies: 9a8b 8a8b 8d9c 8b8a 8e7c 7b7c 5c7a+
+ 38  mate in 1 plies: R*1f
+ 39  mate in 1 plies: R*1a
+ 40  mate in 5 plies: L*2e 6e2e G*1c 2c2d G*2c
+ 41  no mate <= 9 plies (proved)
+ 42  mate in 1 plies: P*9h
+ 43  mate in 3 plies: 5c7a+ 8a7a 8d7b+
+ 44  mate in 1 plies: P*1b
+ 45  mate in 1 plies: P*9b
+ 46  mate in 3 plies: 7c7b+ 8b9a P*9b
+ 47  no mate <= 9 plies (proved)
+ 48  unknown (unknown@7, budget 4s)
+ 49  mate in 1 plies: L*1c
+ 50  no mate <= 9 plies (proved)
+ 51  mate in 7 plies: 2c3b+ 3a2c 1b2c+
+ 52  no mate <= 9 plies (proved)
+ 53  mate in 1 plies: P*5b
+ 54  mate in 3 plies: R*4a 2b3a G*1b
+ 55  mate in 5 plies: B*6d 3a2b N*3d
+ 56  mate in 3 plies: R*1d 2b1c R*2b
+ 57  mate in 7 plies: 6b5b+ 5a5b 6c6a+ R*5a 4d5b+ 4a3a 6a5a
+ 58  unknown (unknown@9, budget 4s)
+ 59  mate in 3 plies: 3e2c 1a1b N*2d
+ 60  no mate <= 9 plies (proved)
+ 61  mate in 3 plies: 8c9b 8a9c 6c9c
+ 62  unknown (unknown@7, budget 4s)
+ 63  mate in 7 plies: 9c8b+ 7a8b S*8c 9b8a 6a7b 8a9a P*9b
+ 64  mate in 3 plies: B*4d 2b1c B*2b
+ 65  no mate <= 9 plies (proved)
+ 66  mate in 1 plies: P*9f
+ 67  mate in 1 plies: P*1b
+ 68  unknown (unknown@7, budget 4s)
+ 69  unknown (unknown@9, budget 4s)
+ 70  mate in 5 plies: 5c4d+ 5e4d 3c6c 5d5e 6c6d
+ 71  unknown (unknown@7, budget 4s)
+ 72  unknown (unknown@9, budget 4s)
+ 73  mate in 3 plies: 7a6a 5b6a N*4c
+ 74  mate in 9 plies: 2g1h 2i1h 5g1g 1h2i 1g1i 2i3h 2c2g+ 3h4h 2g3g
+ 75  mate in 7 plies: 4b3c+ 3a2b 1c2a+ 1a2a 2d3b+
+ 76  mate in 7 plies: 3h4h 4f4h 6c6g+ 5e6g B*3f B*4g 3f4g
+ 77  unknown (unknown@9, budget 4s)
+ 78  mate in 3 plies: 3c4c+ 6d4b 2d4b
+ 79  unknown (unknown@7, budget 4s)
+ 80  mate in 1 plies: 8g9f
+ 81  unknown (unknown@9, budget 4s)
+ 82  unknown (unknown@9, budget 4s)
+ 83  unknown (unknown@7, budget 4s)
+ 84  no mate <= 9 plies (proved)
+ 85  no mate <= 9 plies (proved)
+ 86  mate in 3 plies: 9e7g 2b9b 9a9b
+ 87  no mate <= 9 plies (proved)
+ 88  mate in 5 plies: 5b4c 3a3b 4c3b 2a1a P*1b
+ 89  mate in 3 plies: 6f5f 5c5f 9c4h+
+ 90  unknown (unknown@7, budget 4s)
+ 91  no mate <= 9 plies (proved)
+ 92  no mate <= 9 plies (proved)
+ 93  no mate <= 9 plies (proved)
+ 94  no mate <= 9 plies (proved)
+ 95  unknown (unknown@9, budget 4s)
+ 96  unknown (unknown@7, budget 4s)
+ 97  unknown (unknown@7, budget 4s)
+ 98  unknown (unknown@5, budget 4s)
+ 99  unknown (unknown@7, budget 4s)
+100  no mate <= 9 plies (proved)
