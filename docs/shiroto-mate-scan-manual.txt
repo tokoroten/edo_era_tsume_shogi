@@ -1,0 +1,6 @@
+  8  mate proven at depth 7: R*5a 5b5a L*5c 6a5c B*7c 5a6a 5d6b+
+ 20  mate proven at depth 7: 3c4c+ 4e3e B*1c 3e2e 4c2c 2e1e 1c2d+
+ 62  mate proven at depth 9: 7e7b+ 6c6d 7a8b 8d7c 7b7c
+ 68  mate proven at depth 7: S*6e 6d6e G*6d 5c6d 7b5b+ 4d5c 3b4c+
+ 69  mate proven at depth 9: 3e2e 1d2e G*1d
+ 71  mate proven at depth 7: 7e6d 5e6d 9c6c+ 6d5e 5c5d 4e5d 4c5d
