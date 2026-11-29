@@ -3145,6 +3145,27 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestMateIndex(unittest.TestCase):
+    """docs/mate-index.json must equal what the generator produces."""
+
+    def test_index_is_current(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_mate_index as b
+        path = os.path.join(ROOT, "docs", "mate-index.json")
+        with io.open(path, encoding="utf-8", newline="") as f:
+            actual = f.read().replace("\r\n", "\n")
+        self.assertEqual(actual, b.render(b.build()))
+
+    def test_scan_partitions_every_figure(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_mate_index as b
+        data = b.build()["collections"]
+        for coll, block in data.items():
+            total = sum(len(block[k]) for k in
+                        ("mate", "no_mate", "unknown", "skipped", "hisshi"))
+            self.assertEqual(total, 100 if coll != "kanju" else 50, coll)
+
+
 class TestVerifyPv(unittest.TestCase):
     """Every published DF-PN line must replay to a mate with the validator."""
 
