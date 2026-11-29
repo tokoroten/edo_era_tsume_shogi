@@ -89,3 +89,26 @@ Any record not yet collated against the original archive scans keeps
 Computed later by tooling, never hand-judged: move count, piece counts on
 board / in hand, presence of interpositions, sacrifices, promotions,
 pawn-drop motifs, long sequences. Subjective difficulty is out of scope.
+
+## Resolving a stained board (2026-11-30, established on 素人 5)
+
+Edo scans have ink stains and blots.  The rule "never guess" still allows a
+board to be resolved when the *printed solution* and a full mate proof agree.
+The procedure that settled 素人 第五圖:
+
+1. Measure the four board corners and render an 81-cell montage, so every
+   square is checked against its neighbours (a half-cell shift is visible).
+2. Write down only the legible pieces.  Leave the stained squares aside.
+3. Build the candidate SFEN with the stained squares empty and the king as
+   gote; every other piece is sente (the normal tsume setup).
+4. Run DF-PN on it.
+   - If it mates and the principal variation matches the printed solution
+     column, the board is settled — the stained squares held no piece.
+   - If it does not mate, the stain may hide a piece: try one candidate per
+     stained square (piece type and side), keeping only assignments that
+     satisfy the material audit *and* mate.
+5. Record the evidence (frame, legible pieces, mate line, printed line) in the
+   draft notes and in `docs/shiroto-layout.md`.
+
+Do not use this to fill a square whose glyph is legible but whose side is not:
+in 貫珠 the `と` glyph does not encode the side at all (docs/ink-evidence.md).
