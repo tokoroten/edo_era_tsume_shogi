@@ -391,6 +391,7 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 | `tools/build_mate_index.py` | 各走査レポートを `docs/mate-index.json` に統合（mate / no_mate / skipped / hisshi / unique / multiple）。`--check` で陳腐化を檢出。 |
 | `tools/replay_solutions.py` | 正本（図巧・無双）の解答を獨立に再生し、最終局が詰み（無駄合い含む）かを確認する。`--check` で失敗時に exit 1。 |
 | `tools/check_all.py` | 上の一括チェックを1コマンドで回す（CI と同じ14項目＋レポート檢查）。`--fast` でテストを省略。 |
+| `tools/hisshi_scan.py` | 必死の初手（王手でない手で、玉方の全應手が詰む）を cshogi の DF-PN で探す。詰将棋でない圖の分類に使う。 |
 
 運用上の決まり:
 
