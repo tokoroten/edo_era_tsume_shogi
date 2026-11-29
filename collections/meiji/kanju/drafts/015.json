@@ -3,7 +3,11 @@
   "collection_id": "kanju",
   "correction_note": null,
   "corrected_sfen": null,
-  "features": {},
+  "features": {
+    "problem_kind": "hisshi",
+    "quiet_win": "9b7d+",
+    "quiet_win_depth": 15
+  },
   "intended_solution_moves": null,
   "intended_solution_usi": null,
   "period": "Meiji",
@@ -52,7 +56,8 @@
     "SFEN: k?7/??7/9/4??3/4??3/9/9/9/9 b N2P 1。持駒は盤下3字(桂歩歩)を攻方持として計上。玉方駒箱は未計上。needs_manual_review:true維持。",
     "gap: 先後全般・b-f8の龍/と分離・e-f6のと/て分離・玉方駒箱・手順列対応・solution全手。",
     "2026-11-25 3モデル多数決 (Opus/Codex): 8升中6升一致 (玉=(1,1)=9一・持駒N2P)。5升を確定し、1二 銀先後 と 5五 と先後 の2升は ? 維持。q=7→2。初手 三八桂 は空の8三へ入り9一玉へ桂王手 (成立)。持駒に桂1枚あり打でも可。",
-    "2026-11-25 盤面のみ採用 (? 2→0): cellsheet（罫線較正つき原寸）で 8一=S・5五=g を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。"
+    "2026-11-25 盤面のみ採用 (? 2→0): cellsheet（罫線較正つき原寸）で 8一=S・5五=g を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
+    "2026-11-30 必死として分類: 王手の詰みは無い（DF-PN NO_MATE）が、靜かな手 9b7d+ の後、玉方の全應手が15手以内に詰む（hisshi_scan --mode dfpn）。"
   ],
   "needs_manual_review": true
 }

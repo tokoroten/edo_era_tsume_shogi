@@ -60,7 +60,8 @@
   },
   "features": {
     "problem_kind": "hisshi",
-    "quiet_win": "G*7c"
+    "quiet_win": "G*7c",
+    "quiet_win_depth": 1
   },
   "notes": [
     "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面はNDL PID:861197 R0000006 (切出相当+full)、手順はNDL PID:861198 R0000001を読取。推測補完なし。",

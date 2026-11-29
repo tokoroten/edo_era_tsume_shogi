@@ -44,7 +44,8 @@
   },
   "features": {
     "problem_kind": "hisshi",
-    "quiet_win": "3c3b+"
+    "quiet_win": "3c3b+",
+    "quiet_win_depth": 1
   },
   "notes": [
     "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",

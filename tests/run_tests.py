@@ -3305,6 +3305,11 @@ class TestQuietWin(unittest.TestCase):
             if not replies:
                 bad.append((rec["id"], "no replies"))
                 continue
+            depth = (rec.get("features") or {}).get("quiet_win_depth")
+            if depth != 1:
+                # deeper quiet wins are checked by hisshi_scan; here we only
+                # pin the cheap invariants (legal, quiet, has replies).
+                continue
             for reply in replies:
                 t = pos.clone()
                 if validate.apply_usi(t, reply):

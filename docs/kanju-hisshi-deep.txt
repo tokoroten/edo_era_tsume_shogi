@@ -1,0 +1,51 @@
+# hisshi scan: kanju  found=12
+  1  TIMEOUT 
+  2  TIMEOUT 
+  3  SKIP   
+  4  HISSHI 6h6g
+  5  SKIP   
+  6  TIMEOUT 
+  7  TIMEOUT 
+  8  TIMEOUT 
+  9  NONE   
+ 10  HISSHI B*4a
+ 11  HISSHI 7b6c+
+ 12  HISSHI 4d3c
+ 13  TIMEOUT 
+ 14  HISSHI 2e1d
+ 15  HISSHI 9b7d+
+ 16  NONE   
+ 17  NONE   
+ 18  NONE   
+ 19  HISSHI 7d7c+
+ 20  HISSHI B*4a
+ 21  NONE   
+ 22  HISSHI 4b4a+
+ 23  TIMEOUT 
+ 24  TIMEOUT 
+ 25  TIMEOUT 
+ 26  NONE   
+ 27  TIMEOUT 
+ 28  TIMEOUT 
+ 29  TIMEOUT 
+ 30  SKIP   
+ 31  HISSHI 5g4e
+ 32  SKIP   
+ 33  TIMEOUT 
+ 34  HISSHI G*2b
+ 35  NONE   
+ 36  TIMEOUT 
+ 37  SKIP   
+ 38  SKIP   
+ 39  SKIP   
+ 40  SKIP   
+ 41  SKIP   
+ 42  NONE   
+ 43  TIMEOUT 
+ 44  HISSHI R*4f
+ 45  NONE   
+ 46  NONE   
+ 47  NONE   
+ 48  SKIP   
+ 49  SKIP   
+ 50  SKIP   

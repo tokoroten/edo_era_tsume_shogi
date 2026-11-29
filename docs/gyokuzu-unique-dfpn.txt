@@ -1,5 +1,5 @@
 # dfpn uniqueness: edo/gyokuzu
-# HISSHI=2  NO_MATE=46  multiple=14  unique=38
+# HISSHI=5  NO_MATE=43  multiple=14  unique=38
   1  HISSHI  
   2  NO_MATE 
   3  NO_MATE 
@@ -22,7 +22,7 @@
  20  unique   proof=49  R*1d
  21  unique   proof=11  9b7b+
  22  multiple proof=5  distinct=3  8f8e G*8e B*9c
- 23  NO_MATE 
+ 23  HISSHI  
  24  unique   proof=1   G*5f
  25  NO_MATE 
  26  NO_MATE 
@@ -53,7 +53,7 @@
  51  NO_MATE 
  52  unique   proof=3   G*3h
  53  NO_MATE 
- 54  NO_MATE 
+ 54  HISSHI  
  55  unique   proof=33  S*7b
  56  unique   proof=23  N*3d
  57  NO_MATE 
@@ -81,7 +81,7 @@
  79  multiple proof=1  distinct=6  8i8h 8i9h 9i8h 9i9h S*8h S*9h
  80  NO_MATE 
  81  multiple proof=1  distinct=2  R*8f R*8g
- 82  NO_MATE 
+ 82  HISSHI  
  83  NO_MATE 
  84  unique   proof=5   S*3b
  85  NO_MATE 

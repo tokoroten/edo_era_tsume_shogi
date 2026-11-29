@@ -31,6 +31,7 @@ import glob
 import io
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -70,7 +71,7 @@ def heads(board, proof, max_nodes):
 
 
 def job(args):
-    path, max_nodes, solve_nodes = args
+    path, max_nodes, status, proof = args
     rec = json.load(io.open(path, encoding='utf-8'))
     sfen = rec.get('sfen') or ''
     res = {'number': rec.get('number'), 'file': os.path.basename(path)}
@@ -80,12 +81,10 @@ def job(args):
     if '?' in sfen:
         res['status'] = 'SKIP_Q'
         return res
+    if status != 'MATE' or proof is None:
+        res['status'] = status or 'NO_MATE'
+        return res
     try:
-        solved = dfpn_scan.solve(dfpn_scan.solver_sfen(sfen), 63, solve_nodes)
-        if solved['status'] != 'MATE':
-            res['status'] = solved['status']
-            return res
-        proof = solved['proof']
         board = cshogi.Board(dfpn_scan.solver_sfen(sfen))
         hs = heads(board, proof, max_nodes)
         res.update({'status': 'MATE', 'proof': proof, 'heads': hs,
@@ -124,7 +123,21 @@ def main(argv):
     if not paths:
         print('no drafts matched %r' % args.target, file=sys.stderr)
         return 2
-    jobs = [(p, args.max_nodes, args.solve_nodes) for p in paths]
+    # status and proof come from the dfpn scan report (no re-solve)
+    report = os.path.join(ROOT, 'docs', '%s-dfpn.txt' % args.target.split('/')[-1])
+    status = {}
+    if os.path.exists(report):
+        for line in io.open(report, encoding='utf-8'):
+            m = re.match(r'\s*(\d+)\s+(MATE|NO_MATE|HISSHI|SKIP)\b', line)
+            if m:
+                g = re.match(r'\s*\d+\s+MATE\s+proof=(\d+)', line)
+                status[int(m.group(1))] = (m.group(2),
+                                           int(g.group(1)) if g else None)
+    jobs = []
+    for path in paths:
+        rec = json.load(io.open(path, encoding='utf-8'))
+        st, pr = status.get(rec['number'], ('NO_MATE', None))
+        jobs.append((path, args.max_nodes, st, pr))
     results = []
     if args.workers > 1 and len(jobs) > 1:
         import multiprocessing as mp
