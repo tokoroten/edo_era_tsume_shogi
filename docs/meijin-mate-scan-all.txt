@@ -77,3 +77,5 @@
 77 mate limit=3 plies=3 pv=3d3c+ 2c1c P*1d (0s)
 78 mate limit=7 plies=7 pv=P*2b 2a2b 4c3c 4d3c 3d3c+ 2b2a P*2b (0s)
 79 none up to 13 plies (23s)
+80 none up to 13 plies (69s)
+81 mate limit=5 plies=5 pv=S*3b 3a3b B*4c 3b3a 5a4a (1s)
