@@ -6,6 +6,7 @@
 - Schema file is valid JSON and every record carries required top keys.
 """
 import glob
+import io
 import json
 import os
 import re
@@ -3058,6 +3059,46 @@ class TestHumanChecklist(unittest.TestCase):
         drafts = self._drafts()
         extra = sorted(k for k in self._rows() if k not in drafts)
         self.assertEqual(extra, [], "checklist rows without a matching draft")
+
+
+class TestMateScanReports(unittest.TestCase):
+    """docs/*-mate-scan*.txt must only mention figures that exist."""
+
+    def _numbers(self):
+        nums = set()
+        for path in glob.glob(os.path.join(ROOT, "collections", "*", "*", "drafts", "*.json")):
+            rec = load_json(path)
+            nums.add(rec["number"])
+        return nums
+
+    def _scan_rows(self, rel):
+        path = os.path.join(ROOT, rel)
+        if not os.path.exists(path):
+            return []
+        rows = []
+        with io.open(path, encoding="utf-8") as f:
+            for line in f:
+                m = re.match(r"\s*(\d+)\s+(mate|no mate|unknown)", line)
+                if m:
+                    rows.append(int(m.group(1)))
+        return rows
+
+    def test_scan_reports_only_name_existing_figures(self):
+        have = self._numbers()
+        for rel in ("docs/shiroto-mate-scan.txt",
+                    "docs/shiroto-mate-scan-deep.txt",
+                    "docs/shiroto-mate-scan-d15.txt"):
+            extra = sorted({n for n in self._scan_rows(rel) if n not in have})
+            self.assertEqual(extra, [], "%s mentions missing figures" % rel)
+
+    def test_no_figure_is_reported_twice_in_one_scan(self):
+        # the main report keeps the first pass and the deep pass in separate
+        # sections, so a figure may legitimately appear twice there
+        for rel in ("docs/shiroto-mate-scan-deep.txt",
+                    "docs/shiroto-mate-scan-d15.txt"):
+            nums = self._scan_rows(rel)
+            dup = sorted({n for n in nums if nums.count(n) > 1})
+            self.assertEqual(dup, [], "%s repeats figures" % rel)
 
 
 if __name__ == "__main__":
