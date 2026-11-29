@@ -79,8 +79,11 @@ def main():
                 break
         if isinstance(result, tuple):
             found += 1
-            lines.append("%3s  mate in %d plies: %s" % (num, result[0],
-                                                        " ".join(result[1])))
+            depth, pv = result
+            # The pv is one branch; the true mate length is the depth that
+            # proved every gote reply, so report the proof depth.
+            lines.append("%3s  mate proven at depth %d: %s"
+                         % (num, depth, " ".join(pv)))
         elif isinstance(result, str):
             unknown += 1
             lines.append("%3s  unknown (%s, budget %gs)" % (num, result,
