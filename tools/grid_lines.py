@@ -7,6 +7,10 @@ Here a board rule is found by its *longest vertical (or horizontal) dark run*:
 a rule spans the whole box, a character only a few dozen pixels, so a run
 threshold separates them cleanly even when the rule is faint.
 
+The two outer borders are the strongest runs about nine cells apart; the
+interior rules are then interpolated evenly, and the number of interpolated
+positions that land on a real detection is reported as a support score.
+
 Usage:
     python tools/grid_lines.py PID RID [x0 y0 x1 y1]
 
@@ -51,34 +55,28 @@ def longest_run(mask, axis):
     return best
 
 
-def groups(idx, gap=4):
+def peaks(v, offset, need):
+    """Centre of each run of columns whose longest run reaches `need`."""
+    idx = [i for i, x in enumerate(v) if x >= need]
     out = []
     for i in idx:
-        if out and i - out[-1][-1] <= gap:
+        if out and i - out[-1][-1] <= 6:
             out[-1].append(i)
         else:
             out.append([i])
-    return out
+    return [(offset + float(np.mean(g)), float(max(v[i] for i in g)))
+            for g in out]
 
 
-def rules(run, offset, need, gap=4):
-    idx = [offset + i for i, v in enumerate(run) if v >= need]
-    return [float(np.mean(g)) for g in groups(idx, gap)]
-
-
-def lattice(lines, n=10, tol=7.0):
-    """Borders are the outermost detections; interior rules interpolate evenly.
-
-    Returns (fit, hit) where hit counts how many evenly spaced positions have a
-    real detection nearby, so a bad box can be told from a good one.
-    """
-    if len(lines) < 2:
-        return lines, 0
-    lo, hi = min(lines), max(lines)
-    step = (hi - lo) / (n - 1)
-    fit = [lo + step * k for k in range(n)]
-    hit = sum(1 for f in fit if min(abs(f - g) for g in lines) <= tol)
-    return fit, hit
+def borders(cands, minsep, maxsep):
+    """Strongest pair of candidates that is one board wide."""
+    best, score = None, -1.0
+    for i, (p1, s1) in enumerate(cands):
+        for p2, s2 in cands[i + 1:]:
+            gap = p2 - p1
+            if minsep <= gap <= maxsep and s1 + s2 > score:
+                best, score = (p1, p2), s1 + s2
+    return best
 
 
 def main():
@@ -101,33 +99,39 @@ def main():
     sub = dark[y0:y1, x0:x1]
     vr = longest_run(sub, 0)
     hr = longest_run(sub, 1)
-    vneed = max(60, int(0.20 * sub.shape[0]))
-    hneed = max(60, int(0.20 * sub.shape[1]))
-    vlines = rules(vr, x0, vneed)
-    hlines = rules(hr, y0, hneed)
-    vfit, vhit = lattice(vlines, 10)
-    hfit, hhit = lattice(hlines, 10)
+    need = max(50, int(0.15 * min(sub.shape)))
+    vc = peaks(vr, x0, need)
+    hc = peaks(hr, y0, need)
+    if not vc or not hc:
+        print("no rules found; widen the box")
+        return
+    vb = borders(vc, 460, 720)
+    hb = borders(hc, 540, 800)
+    if not vb or not hb:
+        print("borders not found; widen the box")
+        print("v cands", [(round(p, 1), int(s)) for p, s in vc])
+        print("h cands", [(round(p, 1), int(s)) for p, s in hc])
+        return
+    vfit = [vb[0] + (vb[1] - vb[0]) * k / 9.0 for k in range(10)]
+    hfit = [hb[0] + (hb[1] - hb[0]) * k / 9.0 for k in range(10)]
+    vhit = sum(1 for f in vfit if min(abs(f - p) for p, _ in vc) <= 8)
+    hhit = sum(1 for f in hfit if min(abs(f - p) for p, _ in hc) <= 8)
     print("W,H", W, H)
-    print("v raw:", ["%.1f" % v for v in vlines])
-    print("h raw:", ["%.1f" % v for v in hlines])
     print("x pct:", ["%.2f" % (v / W * 100) for v in vfit], "hit", vhit, "/10")
     print("y pct:", ["%.2f" % (v / H * 100) for v in hfit], "hit", hhit, "/10")
-    if len(vfit) != 10 or len(hfit) != 10:
-        return
     if vhit < 5 or hhit < 5:
-        print("warning: lattice poorly supported; widen the box or re-check")
-    if True:
-        ink = dark.astype(np.float32)
-        print("      " + "".join("%6d" % (9 - c) for c in range(9)))
-        for r in range(9):
-            row = []
-            for c in range(9):
-                cx0, cx1 = int(vfit[c]), int(vfit[c + 1])
-                cy0, cy1 = int(hfit[r]), int(hfit[r + 1])
-                mx = max(2, int((cx1 - cx0) * 0.12))
-                my = max(2, int((cy1 - cy0) * 0.12))
-                row.append(ink[cy0 + my:cy1 - my, cx0 + mx:cx1 - mx].mean())
-            print("rank %d" % (r + 1) + "".join("%6.2f" % v for v in row))
+        print("warning: weak support; verify against a labelled overlay")
+    ink = dark.astype(np.float32)
+    print("      " + "".join("%6d" % (9 - c) for c in range(9)))
+    for r in range(9):
+        row = []
+        for c in range(9):
+            cx0, cx1 = int(vfit[c]), int(vfit[c + 1])
+            cy0, cy1 = int(hfit[r]), int(hfit[r + 1])
+            mx = max(2, int((cx1 - cx0) * 0.12))
+            my = max(2, int((cy1 - cy0) * 0.12))
+            row.append(ink[cy0 + my:cy1 - my, cx0 + mx:cx1 - mx].mean())
+        print("rank %d" % (r + 1) + "".join("%6.2f" % v for v in row))
 
 
 if __name__ == "__main__":
