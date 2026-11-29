@@ -20,6 +20,7 @@ Exit code 0 when the run finished; 3 when cshogi is missing.
 """
 import argparse
 import glob
+import time
 import io
 import json
 import os
@@ -40,11 +41,14 @@ COLLS = {"seimyo": "edo/seimyo", "gyokuzu": "edo/gyokuzu",
          "shiroto": "taisho/shiroto"}
 
 
-def find_hisshi(sfen, max_nodes, max_draw=31, mode="mate1"):
+def find_hisshi(sfen, max_nodes, max_draw=31, mode="mate1",
+                deadline=None):
     """mode 'mate1': every reply must allow an immediate mate (fast).
     mode 'dfpn' : every reply must be a forced mate within max_draw (slow)."""
     board = cshogi.Board(dfpn_scan.solver_sfen(sfen))
     for mv in list(board.legal_moves):
+        if deadline is not None and time.monotonic() > deadline:
+            return "TIMEOUT", 0
         child = board.copy()
         child.push(mv)
         if child.is_check():
@@ -69,14 +73,17 @@ def find_hisshi(sfen, max_nodes, max_draw=31, mode="mate1"):
 
 
 def job(args):
-    path, max_nodes, mode = args
+    path, max_nodes, mode, draw, max_seconds = args
     rec = json.load(io.open(path, encoding='utf-8'))
     out = {"number": rec.get("number")}
     if "?" in rec.get("sfen", ""):
         out["status"] = "SKIP"
         return out
     try:
-        move, n = find_hisshi(rec["sfen"], max_nodes, mode=mode)
+        deadline = (time.monotonic() + max_seconds
+                    if max_seconds else None)
+        move, n = find_hisshi(rec["sfen"], max_nodes, max_draw=draw,
+                              mode=mode, deadline=deadline)
         out.update({"status": "HISSHI" if move else "NONE",
                     "move": move, "replies": n})
     except Exception as exc:
@@ -90,6 +97,8 @@ def main(argv):
     ap.add_argument("--max-nodes", type=int, default=2000000)
     ap.add_argument("--workers", type=int, default=1)
     ap.add_argument("--mode", choices=("mate1", "dfpn"), default="mate1")
+    ap.add_argument("--draw", type=int, default=31)
+    ap.add_argument("--per-figure-seconds", type=float, default=0)
     ap.add_argument("--out")
     args = ap.parse_args(argv)
     if "--help" in argv or "-h" in argv:
@@ -100,7 +109,8 @@ def main(argv):
         return 3
     paths = sorted(glob.glob(os.path.join(
         ROOT, "collections", COLLS[args.collection], "drafts", "*.json")))
-    jobs = [(p, args.max_nodes, args.mode) for p in paths]
+    jobs = [(p, args.max_nodes, args.mode, args.draw,
+             args.per_figure_seconds) for p in paths]
     results = []
     if args.workers > 1 and len(jobs) > 1:
         import multiprocessing as mp

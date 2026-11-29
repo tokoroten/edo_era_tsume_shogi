@@ -3277,6 +3277,51 @@ class TestMateIndex(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
+class TestQuietWin(unittest.TestCase):
+    """features.quiet_win must be a legal quiet move whose replies all mate."""
+
+    def test_quiet_win_moves_hold(self):
+        bad = []
+        for path in glob.glob(os.path.join(ROOT, "collections", "*", "*",
+                                           "drafts", "*.json")):
+            rec = load_json(path)
+            mv = (rec.get("features") or {}).get("quiet_win")
+            if not mv:
+                continue
+            bd, errs = validate.parse_sfen(rec["sfen"])
+            if errs:
+                bad.append((rec["id"], "sfen"))
+                continue
+            pos = bd.clone()
+            e = validate.apply_usi(pos, mv)
+            if e:
+                bad.append((rec["id"], "illegal: %s" % e))
+                continue
+            kw = validate.find_king(pos, "w")
+            if kw is not None and validate.is_attacked(pos, kw, "b"):
+                bad.append((rec["id"], "gives check"))
+                continue
+            replies = validate.gen_replies(pos)
+            if not replies:
+                bad.append((rec["id"], "no replies"))
+                continue
+            for reply in replies:
+                t = pos.clone()
+                if validate.apply_usi(t, reply):
+                    bad.append((rec["id"], "reply %s illegal" % reply))
+                    break
+                mate1 = False
+                for a in validate.gen_replies(t):
+                    u = t.clone()
+                    if validate.apply_usi(u, a) is None and validate.is_mate(u):
+                        mate1 = True
+                        break
+                if not mate1:
+                    bad.append((rec["id"], "reply %s escapes" % reply))
+                    break
+        self.assertEqual(bad, [])
+
+
 class TestVerifyPv(unittest.TestCase):
     """Every published DF-PN line must replay to a mate with the validator."""
 
