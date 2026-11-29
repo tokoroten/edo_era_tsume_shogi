@@ -34,9 +34,9 @@ python tools/dfpn_scan.py edo/seimyo    --out docs/seimyo-dfpn.txt
 
 | collection | MATE | NO_MATE | UNKNOWN | 除外 |
 |---|---|---|---|---|
-| 名人 meijin | 95 | 4 (10・66・79・90) | 1 (73) | — |
+| 名人 meijin | 95 | 5 (10・66・73・79・90) | 0 | — |
 | 素人 shiroto | 84 | 4 (42・67・88・91) | 0 | 必死8（93〜100）・`?` 4 |
-| 玉図 gyokuzu | 52 | 45 | 3 (2・12・64) | — |
+| 玉図 gyokuzu | 52 | 48 | 0 | — |
 | 精妙 seimyo | 52 | 48 | 0 | — |
 | 貫珠 kanju | 27 | 11 | 0 | `?` 12 |
 | 絹篩 kinza | — | — | — | 全圖 `?`（圖が無い） |
@@ -127,7 +127,8 @@ cshogi の `DfPn.search_andnode` は「玉方が王手されている」AND ノ�
 
 ## 殘り
 
-- 名人 73、玉図 2・12・64 は DF-PN でも UNKNOWN（node 上限）。豫算を上げるか、
-  盤面再讀み。
+- 豫算を 50M 節點に上げると、名人73・玉図2・12・64 もすべて **NO_MATE** に決著した
+  （UNKNOWN は 0）。名人73 は docs/meijin-series.md の表が「9手詰」としているが、
+  DF-PN は詰み無しを證明している（表の手 3c3b+ は成立しない）。
 - MATE は「その盤面が詰む」證明であり、**原本の手順との一致は別問題**。
-  `docs/shiroto-solutions.md` などの手順表との突き合わせはこれから。
+  `docs/<coll>-solutions.md` の手順表との突き合わせはこれから。

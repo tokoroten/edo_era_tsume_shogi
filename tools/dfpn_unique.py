@@ -70,7 +70,7 @@ def heads(board, proof, max_nodes):
 
 
 def job(args):
-    path, max_nodes = args
+    path, max_nodes, solve_nodes = args
     rec = json.load(io.open(path, encoding='utf-8'))
     sfen = rec.get('sfen') or ''
     res = {'number': rec.get('number'), 'file': os.path.basename(path)}
@@ -81,7 +81,7 @@ def job(args):
         res['status'] = 'SKIP_Q'
         return res
     try:
-        solved = dfpn_scan.solve(dfpn_scan.solver_sfen(sfen), 63, 5000000)
+        solved = dfpn_scan.solve(dfpn_scan.solver_sfen(sfen), 63, solve_nodes)
         if solved['status'] != 'MATE':
             res['status'] = solved['status']
             return res
@@ -109,6 +109,7 @@ def main(argv):
     ap = argparse.ArgumentParser(add_help=True)
     ap.add_argument('target')
     ap.add_argument('--max-nodes', type=int, default=2000000)
+    ap.add_argument('--solve-nodes', type=int, default=5000000)
     ap.add_argument('--workers', type=int, default=1)
     ap.add_argument('--out')
     ap.add_argument('--json', action='store_true')
@@ -123,7 +124,7 @@ def main(argv):
     if not paths:
         print('no drafts matched %r' % args.target, file=sys.stderr)
         return 2
-    jobs = [(p, args.max_nodes) for p in paths]
+    jobs = [(p, args.max_nodes, args.solve_nodes) for p in paths]
     results = []
     if args.workers > 1 and len(jobs) > 1:
         import multiprocessing as mp
