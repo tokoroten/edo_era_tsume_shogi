@@ -367,6 +367,7 @@ solver候補の表示は未検証の参考情報であり、原典照合を代�
   <button data-f="solved-candidate">solver候補あり</button>
   <button data-f="mate">詰みあり（DF-PN）</button>
   <button data-f="no_mate">詰み無し（DF-PN）</button>
+  <button data-f="hisshi">必死（靜かな手で勝つ）</button>
 </div>
 {"".join(cards)}
 <script>
@@ -376,7 +377,8 @@ document.querySelectorAll(".filter button").forEach((b)=>{{
     document.querySelectorAll(".card").forEach((c)=>{{
       const show = f === "all" || c.dataset.cid === f ||
         (f === "solved-candidate" && /solver候補/.test(c.textContent)) ||
-        ((f === "mate" || f === "no_mate") && c.dataset.mate === f);
+        ((f === "mate" || f === "no_mate" || f === "hisshi") &&
+          c.dataset.mate === f);
       c.style.display = show ? "" : "none";
     }});
   }});
