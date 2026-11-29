@@ -33,10 +33,48 @@ import glob
 import io
 import json
 import os
+import re
 import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+HAND_ORDER = 'RBGSNLP'
+
+
+def normalize_hand(h):
+    """Rewrite a hand field in standard SFEN count notation.
+
+    The drafts write repeated pieces as ``GG`` / ``BB``; our own parser accepts
+    that, but cshogi reads ``GG`` as a single gold (it only honours counts like
+    ``2G``).  Feeding it the raw field silently weakens the attacker's hand and
+    turns real mates into NO_MATE (found 2026-11-29 on 素人40).
+    """
+    if h == '-':
+        return '-'
+    counts = {}
+    for num, ch in re.findall(r'(\d*)([RBGSNLPrbgsnlp])', h):
+        counts[ch] = counts.get(ch, 0) + (int(num) if num else 1)
+    out = ''
+    for ch in HAND_ORDER:
+        n = counts.pop(ch, 0)
+        if n:
+            out += (str(n) if n > 1 else '') + ch
+    for ch in HAND_ORDER.lower():
+        n = counts.pop(ch, 0)
+        if n:
+            out += (str(n) if n > 1 else '') + ch
+    return out or '-'
+
+
+def solver_sfen(sfen):
+    """SFEN safe to hand to cshogi (standard hand notation)."""
+    parts = sfen.split(' ')
+    if len(parts) != 4:
+        return sfen
+    parts[2] = normalize_hand(parts[2])
+    return ' '.join(parts)
+
 
 try:
     import cshogi
@@ -113,7 +151,7 @@ def job(args):
         out['status'] = 'SKIP_Q'
         return out
     try:
-        out.update(solve(sfen, max_plies, max_nodes))
+        out.update(solve(solver_sfen(sfen), max_plies, max_nodes))
     except Exception as exc:  # never crash a batch
         out['status'] = 'ERROR'
         out['error'] = '%s: %s' % (type(exc).__name__, exc)

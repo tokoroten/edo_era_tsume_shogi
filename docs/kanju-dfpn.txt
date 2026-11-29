@@ -23,7 +23,7 @@
  22  MATE     proof=1  nodes=0         1c1b+
  23  MATE     proof=19 nodes=2135      B*8a 7b8b 6b7c 8b7c 4b7b+ 7c6d P*6e 6d6e 6g7f 6e6d 7b6b 6d7d 6b6e 7d7c 6e6c 7c8b 6c7b 8b9a 7b9b
  24  MATE     proof=17 nodes=942       1b1c+ 2c3d 1c4c 3d4c G*3d 4c3b B*2c 3b2b 4e3c+ 2b1a G*1b 2a1b 2c1b+ 1a1b 2e1c+ 1b1a S*1b
- 25  MATE     proof=13 nodes=856       B*9d 8c7d S*7e 7d7c 6h4f R*6d 4f6d 6b6d R*8c 7c7b 5c6c 7b6a N*7c
+ 25  MATE     proof=13 nodes=829       B*9d 8c7d S*7e 7d7c 6h4f R*6d 4f6d 6b6d R*8c 7c7b 5c6c 7b6a N*7c
  26  NO_MATE  nodes=3278     
  27  NO_MATE  nodes=43863    
  28  NO_MATE  nodes=1229824  
@@ -34,7 +34,7 @@
  33  MATE     proof=5  nodes=13        5d6d 7c6d 5c5f+ 5g5f+ 4b6d+
  34  MATE     proof=5  nodes=2         G*2e 3d2e 3f2e 1d1e G*1d
  35  MATE     proof=9  nodes=67        P*9e 9d8c 6c7d+ 8c7d 5f6e 7d8d 6e7e 8d7c S*7d
- 36  NO_MATE  nodes=549753   
+ 36  MATE     proof=9  nodes=79        R*2c 2d3d B*6a 3d4d S*5e 4d5c 2c3c+ 4b4c S*6d
  37  SKIP (?=2)
  38  SKIP (?=2)
  39  SKIP (?=1)

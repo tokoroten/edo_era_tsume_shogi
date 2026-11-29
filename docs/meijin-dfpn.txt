@@ -8,7 +8,7 @@
   7  MATE     proof=13 nodes=1252      6c7b 8c9b S*8c 9b9c 8c9d 9c9d R*9g S*9f 9g9f 9d8e 9f8f 8e7d R*7e
   8  MATE     proof=1  nodes=0         B*2c
   9  MATE     proof=5  nodes=2         3c3b+ 2b3b G*4b 3b2a G*3b
- 10  NO_MATE  nodes=218      
+ 10  NO_MATE  nodes=1302     
  11  MATE     proof=5  nodes=4         4a8a 8c7c 8a7a 7c6c G*6d
  12  MATE     proof=1  nodes=0         G*8c
  13  MATE     proof=5  nodes=63        R*8a 8b9c G*8c 9c9d 8c8d
@@ -37,18 +37,18 @@
  36  MATE     proof=1  nodes=0         L*1b
  37  MATE     proof=1  nodes=0         G*3d
  38  MATE     proof=1  nodes=0         G*5d
- 39  NO_MATE  nodes=1278305  
+ 39  MATE     proof=41 nodes=210814    B*9c 8d9c 8a9b 9c9b L*9d 8b9d L*9c 9b8b G*9b 8b7b N*6d 7b6a 6d5b+ 6a5b N*6d 5b4a G*5b 4a3a 5b4b 3a4b S*4c 4b5c 4c5b B*4c 2c4c 5c6d 4c6c 6d5e 6c6f 5e4e 6f4f 4e3d 4f3e 3d2c 1e2d 2c2b 3e3c 2b2a P*2b 2a1b B*2c
  40  MATE     proof=3  nodes=0         6c5c 9b6b G*7b
  41  MATE     proof=1  nodes=0         B*7b
  42  MATE     proof=1  nodes=0         5b4b+
  43  MATE     proof=9  nodes=18        B*2e 3b3d 2e3d 4c3d G*2d 3d4c B*3d 4c3b R*3a
  44  MATE     proof=5  nodes=29        B*4a 7d8d R*8b 8d9e G*9f
- 45  NO_MATE  nodes=183503   
+ 45  MATE     proof=21 nodes=51144     B*2f 3e2e 4d2d 2e1f G*2g 1f2g 2f5c+ 2g3g 5c2f 3g2h G*2i 2h2i 2f1g P*2e 2d2e G*2f 2e2f G*2g 2f2g 2i1i G*1h
  46  MATE     proof=9  nodes=135       6e4g 2e3d 4g5f 3d2e S*3f 2e3f 4c4e+ 3f2e G*3f
  47  MATE     proof=9  nodes=196       S*5c 5b4c G*4d 4c3b 4d3c 3b2a 8b8a+ 6b6a 8a6a
  48  MATE     proof=27 nodes=18645     B*7c 8b7c N*8e 8d8e S*8d 7c8d 9a8a+ 8d7c G*8d 7c6d 8d7d 6d5d P*5e 4f5e 4c4d 5d4d 8a4a 4d3c 4a4c 3c2b N*1d 2b1b 4c1c 1b1c G*2d 1c1b 2d2c
- 49  NO_MATE  nodes=9027     
- 50  NO_MATE  nodes=179393   
+ 49  MATE     proof=17 nodes=2726      S*7a 6b5a S*4b 5b4b 3c4b+ 5a4b 8b7b 3f7b G*3c 4b5b N*4d 5b6c 5e6d 6c6d G*6e 6d6c S*5b
+ 50  MATE     proof=15 nodes=11888     N*2d 2c2d 5c4b+ 3b2b G*1b 1a1b 4b3b 2b3b 1c1b+ 3b4c 1b4b 4c5d G*5e 5d6c G*5c
  51  MATE     proof=17 nodes=6280      9a7a+ 6a7a G*7b 7a7b G*8c 7c8c S*9b 8c7c G*8c 7b8c 9b8c+ 7c8c G*8b 8c9c 8b9b 9c8c 3b8b
  52  MATE     proof=19 nodes=95602     4b4a+ 3a4a 4c4b+ 5a4b G*4c 4b3a G*4b 3c4b 3e2c+ 2a3c 2c3b 4a3b 4c3b 3a3b B*1d 3b2a G*3b 2a1a 1e2c
  53  MATE     proof=13 nodes=63        6a7a 8b9b N*8d 8i8d+ P*9c 8d9c 7a9c 9b9c 9g8e 9c8b 6b7a 8b9b R*9c

@@ -128,5 +128,6 @@
 ## 詰み證明の最新値（2026-11-29・DF-PN）
 
 上の表の「詰み證明」欄は Python 搜索時點の古い値。現在は
-`docs/<collection>-dfpn.txt` が正本で、名人91・素人80・精妙52・玉図52・貫珠26 が
-MATE。打ち歩詰めを許していた舊證明が數件あり、詳細は docs/dfpn-acceleration.md。
+`docs/<collection>-dfpn.txt` が正本で、名人95・素人84・精妙52・玉図52・貫珠27 が
+MATE。持ち駒 `GGL` を外部ソルバが1枚と讀む罠と、打ち歩詰めを許していた舊證明に
+ついては docs/dfpn-acceleration.md。

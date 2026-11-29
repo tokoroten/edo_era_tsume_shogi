@@ -3158,5 +3158,56 @@ class TestShirotoLayoutTable(unittest.TestCase):
         self.assertEqual(bad, [], "shiroto-layout rows disagree with drafts")
 
 
+class TestHandNotation(unittest.TestCase):
+    """SFEN hands here use repeated letters; external tools need counts."""
+
+    def test_repeated_letters_become_counts(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import dfpn_scan
+        self.assertEqual(dfpn_scan.normalize_hand("GGL"), "2GL")
+        self.assertEqual(dfpn_scan.normalize_hand("PP"), "2P")
+        self.assertEqual(dfpn_scan.normalize_hand("S2P"), "S2P")
+        self.assertEqual(dfpn_scan.normalize_hand("RRB"), "2RB")
+        self.assertEqual(dfpn_scan.normalize_hand("-"), "-")
+
+    def test_solver_sfen_keeps_board_and_side(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import dfpn_scan
+        s = "9/9/9/9/9/9/9/9/9 b GGL 1"
+        self.assertEqual(dfpn_scan.solver_sfen(s),
+                         "9/9/9/9/9/9/9/9/9 b 2GL 1")
+
+
+class TestUchifuzume(unittest.TestCase):
+    """打ち歩詰め: dropping a pawn to mate at once is illegal shogi."""
+
+    def _board(self, sfen):
+        bd, errs = validate.parse_sfen(sfen)
+        self.assertEqual(errs, [])
+        return bd
+
+    def test_pawn_drop_mate_is_rejected(self):
+        # 素人42: the old Python proof ended with P*9h, a pawn-drop mate.
+        rec = load_json(os.path.join(ROOT, "collections", "taisho",
+                                     "shiroto", "drafts", "042.json"))
+        pos = self._board(rec["sfen"]).clone()
+        err = validate.apply_usi(pos, "P*9h")
+        self.assertIsNotNone(err)
+        self.assertIn("uchifuzume", err)
+
+    def test_pawn_drop_check_is_allowed_when_it_does_not_mate(self):
+        bd = self._board("4k4/9/9/9/9/9/9/9/4K4 b P 1")
+        pos = bd.clone()
+        self.assertIsNone(validate.apply_usi(pos, "P*5b"))
+        self.assertFalse(validate.is_mate(pos))
+
+    def test_gen_replies_skips_the_pawn_drop_mate(self):
+        rec = load_json(os.path.join(ROOT, "collections", "taisho",
+                                     "shiroto", "drafts", "042.json"))
+        bd = self._board(rec["sfen"])
+        # The drop is a mating move, so it must not appear among legal moves.
+        self.assertNotIn("P*9h", validate.gen_replies(bd))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

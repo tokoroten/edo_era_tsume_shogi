@@ -256,8 +256,13 @@ def file_pawn_count(bd, color, f):
                if ff == f and p[0] == color and p[1] == "P" and not p[2])
 
 
-def apply_usi(bd, usi):
-    """Apply one USI move for bd.side. Returns error string or None."""
+def apply_usi(bd, usi, uchifuzume=True):
+    """Apply one USI move for bd.side. Returns error string or None.
+
+    ``uchifuzume=False`` skips the 打ち歩詰め test.  That flag exists only so the
+    test itself can enumerate the defender's replies without recursing forever;
+    every normal caller keeps the default and gets the real shogi rule.
+    """
     par, err = parse_usi(usi)
     if err:
         return err
@@ -318,6 +323,18 @@ def apply_usi(bd, usi):
     ksq = find_king(bd, me)
     if ksq is not None and is_attacked(bd, ksq, opp(me)):
         return f"{me} king left in check"
+    if uchifuzume and par[0] == "drop" and par[1] == "P":
+        # 打ち歩詰め (uchifuzume): dropping a pawn to mate at once is illegal.
+        # Every real solver rejects it; without this check a search can
+        # "prove" a mate that the rules forbid (found 2026-11-29 with DF-PN).
+        foe = opp(me)
+        kfoe = find_king(bd, foe)
+        if kfoe is not None and is_attacked(bd, kfoe, me):
+            bd.side = foe
+            replies = gen_replies(bd, uchifuzume=False)
+            bd.side = me
+            if not replies:
+                return "uchifuzume (pawn drop mates)"
     bd.side = opp(me)
     return None
 
@@ -408,7 +425,7 @@ def box_for(bd, color):
     return {k: n for k, n in bd.hand[color].items() if n > 0}
 
 
-def gen_replies(bd):
+def gen_replies(bd, uchifuzume=True):
     """All legal moves for bd.side. Returns list of USI strings."""
     me = bd.side
     out = []
@@ -428,7 +445,7 @@ def gen_replies(bd):
                 usi = (f"{frm[0]}{chr(ord('a') + frm[1] - 1)}"
                        f"{t[0]}{chr(ord('a') + t[1] - 1)}"
                        f"{'+' if pr else ''}")
-                if apply_usi(trial, usi) is None:
+                if apply_usi(trial, usi, uchifuzume) is None:
                     out.append(usi)
     box = box_for(bd, me)
     empties = [(f, r) for f in range(1, 10) for r in range(1, 10)
@@ -445,7 +462,7 @@ def gen_replies(bd):
             trial.hand[me][kind] = trial.hand[me].get(kind, 0) + 1 \
                 if trial.hand[me].get(kind, 0) < n else n
             usi = f"{kind}*{t[0]}{chr(ord('a') + t[1] - 1)}"
-            if apply_usi(trial, usi) is None:
+            if apply_usi(trial, usi, uchifuzume) is None:
                 out.append(usi)
     return out
 
