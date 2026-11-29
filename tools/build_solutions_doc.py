@@ -27,6 +27,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 COLLS = {
     'shiroto': 'taisho/shiroto',
+    'meijin': 'taisho/meijin',
+    'gyokuzu': 'edo/gyokuzu',
+    'seimyo': 'edo/seimyo',
+    'kanju': 'meiji/kanju',
+}
+
+TITLES = {
+    'shiroto': u'素人詰将棋',
+    'meijin': u'名人詰将棋百番',
+    'gyokuzu': u'玉図百番',
+    'seimyo': u'将棋精妙',
+    'kanju': u'将棋貫珠',
 }
 
 
@@ -69,8 +81,8 @@ def build(coll):
     uniq = read_unique(coll)
     pages = read_pages(COLLS[coll])
     lines = []
-    lines.append('# %s: 詰みを證明した圖（2026-11-29・DF-PN）' %
-                 (u'素人詰将棋' if coll == 'shiroto' else coll))
+    lines.append('# %s: 詰みを證明した圖（2026-11-29・DF-PN）'
+                 % TITLES.get(coll, coll))
     lines.append('')
     lines.append('`docs/%s-dfpn.txt` から生成。手數は**證明深さ**（plies）で、'
                  '全應手を覆う最小値。' % coll)
@@ -91,26 +103,31 @@ def build(coll):
 
 def main(argv):
     ap = argparse.ArgumentParser(add_help=True)
-    ap.add_argument('collection', nargs='?', default='shiroto',
-                    choices=sorted(COLLS))
+    ap.add_argument('collection', nargs='?', default='all',
+                    choices=sorted(COLLS) + ['all'])
     ap.add_argument('--check', action='store_true')
     args = ap.parse_args(argv)
     if '--help' in argv or '-h' in argv:
         print(__doc__.strip())
         return 0
-    text = build(args.collection)
-    path = os.path.join(ROOT, 'docs', '%s-solutions.md' % args.collection)
-    if args.check:
-        current = io.open(path, encoding='utf-8').read()
-        if current != text:
-            print('%s is stale' % path, file=sys.stderr)
-            return 1
-        print('%s is up to date' % path)
-        return 0
-    with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(text)
-    print('wrote', path)
-    return 0
+    targets = (sorted(COLLS) if args.collection == 'all'
+               else [args.collection])
+    stale = 0
+    for coll in targets:
+        text = build(coll)
+        path = os.path.join(ROOT, 'docs', '%s-solutions.md' % coll)
+        if args.check:
+            current = io.open(path, encoding='utf-8').read()
+            if current != text:
+                print('%s is stale' % path, file=sys.stderr)
+                stale += 1
+            else:
+                print('%s is up to date' % path)
+            continue
+        with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(text)
+        print('wrote', path)
+    return 1 if stale else 0
 
 
 if __name__ == '__main__':

@@ -32,7 +32,7 @@ jobs:
           python3 tests/run_tests.py
       - name: Check solutions doc in sync
         run: |
-          python3 tools/build_solutions_doc.py shiroto --check
+          python3 tools/build_solutions_doc.py all --check
       - name: Check Pages data in sync
         run: |
           python3 tools/build_web.py --check

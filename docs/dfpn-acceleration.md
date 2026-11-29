@@ -97,6 +97,10 @@ DF-PN との突き合わせで、`validate.apply_usi` が**打ち歩詰め**（�
 名人 58/64・素人 62/71 がそのまま詰む初手として再現し、不一致はほぼ全部が
 打ち歩詰め（修正前の規則漏れ）だった。
 
+詰みの手順表は `tools/build_solutions_doc.py` が走査レポートから生成する:
+`docs/{meijin,shiroto,gyokuzu,seimyo,kanju}-solutions.md`
+（95/84/52/52/27 圖、手數は證明深さ、主變化は打ち歩詰めを含まない）。
+
 ## 殘り
 
 - 名人 73、玉図 2・12・64 は DF-PN でも UNKNOWN（node 上限）。豫算を上げるか、

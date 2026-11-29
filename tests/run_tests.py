@@ -3148,13 +3148,14 @@ class TestDfpnUniqueReports(unittest.TestCase):
 class TestSolutionsDoc(unittest.TestCase):
     """docs/shiroto-solutions.md must match what the generator produces."""
 
-    def test_shiroto_solutions_is_current(self):
+    def test_solutions_docs_are_current(self):
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         import build_solutions_doc as b
-        path = os.path.join(ROOT, "docs", "shiroto-solutions.md")
-        with io.open(path, encoding="utf-8", newline="") as f:
-            actual = f.read().replace("\r\n", "\n")
-        self.assertEqual(actual, b.build("shiroto"))
+        for coll in sorted(b.COLLS):
+            path = os.path.join(ROOT, "docs", "%s-solutions.md" % coll)
+            with io.open(path, encoding="utf-8", newline="") as f:
+                actual = f.read().replace("\r\n", "\n")
+            self.assertEqual(actual, b.build(coll), path)
 
 
 class TestPrintedFirstMoveReports(unittest.TestCase):
