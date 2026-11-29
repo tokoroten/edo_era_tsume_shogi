@@ -87,3 +87,8 @@
 87 mate limit=3 plies=3 pv=R*4h 5h5i R*4i (0s)
 88 mate limit=11 plies=5 pv=8c8a+ 7a8a 6c6a 8a8b 9d8c+ (26s)
 89 mate limit=5 plies=5 pv=R*1c 1a2a 1c2c+ 2a1a G*1b (0s)
+90 none up to 13 plies (86s)
+91 mate limit=1 plies=1 pv=P*4c (0s)
+92 mate limit=1 plies=1 pv=9h8g (0s)
+93 none up to 13 plies (108s)
+94 mate limit=5 plies=5 pv=3f4g 5h4h 6g5h 4i5i B*6h (1s)
