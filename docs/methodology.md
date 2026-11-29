@@ -91,7 +91,6 @@ board / in hand, presence of interpositions, sacrifices, promotions,
 pawn-drop motifs, long sequences. Subjective difficulty is out of scope.
 
 ## Resolving a stained board (2026-11-30, established on 素人 5)
-
 Edo scans have ink stains and blots.  The rule "never guess" still allows a
 board to be resolved when the *printed solution* and a full mate proof agree.
 The procedure that settled 素人 第五圖:

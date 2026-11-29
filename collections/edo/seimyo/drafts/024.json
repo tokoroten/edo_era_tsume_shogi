@@ -4,7 +4,8 @@
   "correction_note": null,
   "corrected_sfen": null,
   "features": {
-    "problem_kind": "hisshi"
+    "problem_kind": "hisshi",
+    "quiet_win": "6c4c"
   },
   "id": "seimyo-024",
   "intended_solution_moves": null,

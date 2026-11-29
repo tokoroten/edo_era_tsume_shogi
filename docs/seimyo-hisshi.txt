@@ -1,0 +1,101 @@
+# hisshi scan: seimyo  found=9
+  1  NONE   
+  2  NONE   
+  3  NONE   
+  4  NONE   
+  5  NONE   
+  6  NONE   
+  7  HISSHI 1h1g
+  8  HISSHI 7d8c
+  9  NONE   
+ 10  NONE   
+ 11  HISSHI 7c8d
+ 12  NONE   
+ 13  NONE   
+ 14  NONE   
+ 15  HISSHI 2i2h
+ 16  NONE   
+ 17  NONE   
+ 18  NONE   
+ 19  NONE   
+ 20  NONE   
+ 21  NONE   
+ 22  HISSHI 2f2e
+ 23  NONE   
+ 24  HISSHI 6c4c+
+ 25  NONE   
+ 26  NONE   
+ 27  NONE   
+ 28  NONE   
+ 29  NONE   
+ 30  NONE   
+ 31  NONE   
+ 32  NONE   
+ 33  NONE   
+ 34  NONE   
+ 35  NONE   
+ 36  NONE   
+ 37  NONE   
+ 38  NONE   
+ 39  NONE   
+ 40  NONE   
+ 41  NONE   
+ 42  NONE   
+ 43  NONE   
+ 44  HISSHI 2h8h
+ 45  NONE   
+ 46  NONE   
+ 47  NONE   
+ 48  NONE   
+ 49  NONE   
+ 50  NONE   
+ 51  NONE   
+ 52  NONE   
+ 53  NONE   
+ 54  NONE   
+ 55  NONE   
+ 56  NONE   
+ 57  NONE   
+ 58  NONE   
+ 59  NONE   
+ 60  HISSHI 2e3c+
+ 61  NONE   
+ 62  NONE   
+ 63  NONE   
+ 64  NONE   
+ 65  NONE   
+ 66  NONE   
+ 67  NONE   
+ 68  NONE   
+ 69  NONE   
+ 70  NONE   
+ 71  NONE   
+ 72  NONE   
+ 73  NONE   
+ 74  NONE   
+ 75  NONE   
+ 76  HISSHI G*6b
+ 77  NONE   
+ 78  NONE   
+ 79  NONE   
+ 80  NONE   
+ 81  NONE   
+ 82  NONE   
+ 83  NONE   
+ 84  NONE   
+ 85  NONE   
+ 86  NONE   
+ 87  NONE   
+ 88  NONE   
+ 89  NONE   
+ 90  NONE   
+ 91  NONE   
+ 92  NONE   
+ 93  NONE   
+ 94  NONE   
+ 95  NONE   
+ 96  NONE   
+ 97  NONE   
+ 98  NONE   
+ 99  NONE   
+100  NONE   

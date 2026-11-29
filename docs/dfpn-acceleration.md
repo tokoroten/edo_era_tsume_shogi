@@ -36,7 +36,7 @@ python tools/dfpn_scan.py edo/seimyo    --out docs/seimyo-dfpn.txt
 |---|---|---|---|---|
 | 名人 meijin | 95 | 5 (10・66・73・79・90) | 0 | — |
 | 素人 shiroto | 84 | 4 (42・67・88・91) | 0 | 必死8（93〜100）・`?` 4 |
-| 玉図 gyokuzu | 52 | 48 | 0 | — |
+| 玉図 gyokuzu | 52 | 46 | 0 | 必死2（1・91） |
 | 精妙 seimyo | 52 | 47 | 0 | 必死1（24） |
 | 貫珠 kanju | 27 | 11 | 0 | `?` 12 |
 | 絹篩 kinza | — | — | — | 全圖 `?`（圖が無い） |

@@ -40,7 +40,9 @@ COLLS = {"seimyo": "edo/seimyo", "gyokuzu": "edo/gyokuzu",
          "shiroto": "taisho/shiroto"}
 
 
-def find_hisshi(sfen, max_nodes, max_draw=31):
+def find_hisshi(sfen, max_nodes, max_draw=31, mode="mate1"):
+    """mode 'mate1': every reply must allow an immediate mate (fast).
+    mode 'dfpn' : every reply must be a forced mate within max_draw (slow)."""
     board = cshogi.Board(dfpn_scan.solver_sfen(sfen))
     for mv in list(board.legal_moves):
         child = board.copy()
@@ -54,23 +56,27 @@ def find_hisshi(sfen, max_nodes, max_draw=31):
         for r in replies:
             nxt = child.copy()
             nxt.push(r)
-            d = cshogi.DfPn(max_draw, max_nodes, max_draw)
-            if d.search(nxt):
-                ok += 1
+            if mode == "mate1":
+                if nxt.mate_move_in_1ply():
+                    ok += 1
+            else:
+                d = cshogi.DfPn(max_draw, max_nodes, max_draw)
+                if d.search(nxt):
+                    ok += 1
         if ok == len(replies):
             return cshogi.move_to_usi(mv), len(replies)
     return None, 0
 
 
 def job(args):
-    path, max_nodes = args
+    path, max_nodes, mode = args
     rec = json.load(io.open(path, encoding='utf-8'))
     out = {"number": rec.get("number")}
     if "?" in rec.get("sfen", ""):
         out["status"] = "SKIP"
         return out
     try:
-        move, n = find_hisshi(rec["sfen"], max_nodes)
+        move, n = find_hisshi(rec["sfen"], max_nodes, mode=mode)
         out.update({"status": "HISSHI" if move else "NONE",
                     "move": move, "replies": n})
     except Exception as exc:
@@ -83,6 +89,7 @@ def main(argv):
     ap.add_argument("collection", choices=sorted(COLLS))
     ap.add_argument("--max-nodes", type=int, default=2000000)
     ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--mode", choices=("mate1", "dfpn"), default="mate1")
     ap.add_argument("--out")
     args = ap.parse_args(argv)
     if "--help" in argv or "-h" in argv:
@@ -93,7 +100,7 @@ def main(argv):
         return 3
     paths = sorted(glob.glob(os.path.join(
         ROOT, "collections", COLLS[args.collection], "drafts", "*.json")))
-    jobs = [(p, args.max_nodes) for p in paths]
+    jobs = [(p, args.max_nodes, args.mode) for p in paths]
     results = []
     if args.workers > 1 and len(jobs) > 1:
         import multiprocessing as mp

@@ -1,0 +1,101 @@
+# hisshi scan: gyokuzu  found=10
+  1  HISSHI G*7c
+  2  NONE   
+  3  NONE   
+  4  NONE   
+  5  NONE   
+  6  NONE   
+  7  NONE   
+  8  NONE   
+  9  NONE   
+ 10  NONE   
+ 11  NONE   
+ 12  NONE   
+ 13  NONE   
+ 14  NONE   
+ 15  NONE   
+ 16  NONE   
+ 17  NONE   
+ 18  NONE   
+ 19  NONE   
+ 20  NONE   
+ 21  NONE   
+ 22  NONE   
+ 23  NONE   
+ 24  NONE   
+ 25  NONE   
+ 26  NONE   
+ 27  NONE   
+ 28  NONE   
+ 29  NONE   
+ 30  HISSHI B*5f
+ 31  NONE   
+ 32  NONE   
+ 33  NONE   
+ 34  NONE   
+ 35  NONE   
+ 36  NONE   
+ 37  HISSHI 1c1b+
+ 38  NONE   
+ 39  NONE   
+ 40  NONE   
+ 41  NONE   
+ 42  NONE   
+ 43  NONE   
+ 44  NONE   
+ 45  NONE   
+ 46  HISSHI G*5a
+ 47  NONE   
+ 48  NONE   
+ 49  NONE   
+ 50  NONE   
+ 51  NONE   
+ 52  NONE   
+ 53  NONE   
+ 54  NONE   
+ 55  HISSHI 7d8c
+ 56  NONE   
+ 57  NONE   
+ 58  NONE   
+ 59  NONE   
+ 60  NONE   
+ 61  NONE   
+ 62  NONE   
+ 63  NONE   
+ 64  NONE   
+ 65  NONE   
+ 66  NONE   
+ 67  NONE   
+ 68  HISSHI 9c8b
+ 69  NONE   
+ 70  NONE   
+ 71  NONE   
+ 72  NONE   
+ 73  NONE   
+ 74  NONE   
+ 75  NONE   
+ 76  NONE   
+ 77  NONE   
+ 78  NONE   
+ 79  HISSHI 5c5f+
+ 80  NONE   
+ 81  NONE   
+ 82  NONE   
+ 83  NONE   
+ 84  NONE   
+ 85  NONE   
+ 86  NONE   
+ 87  NONE   
+ 88  NONE   
+ 89  NONE   
+ 90  NONE   
+ 91  HISSHI 6b6a+
+ 92  NONE   
+ 93  HISSHI 3b2c
+ 94  NONE   
+ 95  NONE   
+ 96  NONE   
+ 97  HISSHI 3h4g
+ 98  NONE   
+ 99  NONE   
+100  NONE   
