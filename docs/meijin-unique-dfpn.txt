@@ -1,5 +1,5 @@
 # dfpn uniqueness: taisho/meijin
-# NO_MATE=5  multiple=34  unique=61
+# HISSHI=1  NO_MATE=4  multiple=34  unique=61
   1  multiple proof=1  distinct=3  G*6b G*8b G*8c
   2  multiple proof=3  distinct=4  6b7c+ 6c7c 8e9d 9e9d
   3  multiple proof=5  distinct=7  5f4e B*1h B*2g B*3f B*4e B*5d B*6c
@@ -89,7 +89,7 @@
  87  unique   proof=3   R*4h
  88  unique   proof=11  8c8a+
  89  unique   proof=5   R*1c
- 90  NO_MATE 
+ 90  HISSHI  
  91  unique   proof=27  3b4c
  92  multiple proof=1  distinct=4  7h8g 9h8g G*7f G*8g
  93  multiple proof=17 distinct=2  P*6f S*5d

@@ -1483,12 +1483,13 @@
     10,
     66,
     73,
-    79,
-    90
+    79
    ],
    "unknown": [],
    "skipped": [],
-   "hisshi": [],
+   "hisshi": [
+    90
+   ],
    "unique": [
     {
      "number": 4,
@@ -2050,7 +2051,13 @@
      ]
     }
    ],
-   "quiet_wins": []
+   "quiet_wins": [
+    {
+     "number": 90,
+     "move": "3c3b+",
+     "depth": 15
+    }
+   ]
   },
   "shiroto": {
    "mate": [
