@@ -3145,6 +3145,18 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestSolutionsDoc(unittest.TestCase):
+    """docs/shiroto-solutions.md must match what the generator produces."""
+
+    def test_shiroto_solutions_is_current(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_solutions_doc as b
+        path = os.path.join(ROOT, "docs", "shiroto-solutions.md")
+        with io.open(path, encoding="utf-8", newline="") as f:
+            actual = f.read().replace("\r\n", "\n")
+        self.assertEqual(actual, b.build("shiroto"))
+
+
 class TestPrintedFirstMoveReports(unittest.TestCase):
     """docs/*-first-move-check.txt: figures exist and totals match rows."""
 
