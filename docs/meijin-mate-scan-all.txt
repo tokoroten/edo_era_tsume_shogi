@@ -56,3 +56,8 @@
 56 none up to 13 plies (57s)
 57 none up to 13 plies (74s)
 58 none up to 13 plies (76s)
+59 none up to 13 plies (102s)
+60 mate limit=7 plies=7 pv=1g1f 1d2c 1f1c+ 2c3c 1b2b+ 3c4c G*4b (1s)
+61 mate limit=1 plies=1 pv=P*5b (0s)
+62 none up to 13 plies (84s)
+63 none up to 13 plies (106s)
