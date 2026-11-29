@@ -1,0 +1,102 @@
+# dfpn uniqueness: edo/gyokuzu
+# NO_MATE=45  UNKNOWN=3  multiple=14  unique=38
+  1  NO_MATE 
+  2  UNKNOWN 
+  3  NO_MATE 
+  4  NO_MATE 
+  5  NO_MATE 
+  6  NO_MATE 
+  7  unique   proof=9   7g6h
+  8  unique   proof=27  S*3g
+  9  unique   proof=19  1e1i
+ 10  unique   proof=25  6b7a+
+ 11  multiple proof=1  distinct=8  6e7c+ 7d7c+ 8d7c 8d8c S*7c S*8c G*7c G*8c
+ 12  UNKNOWN 
+ 13  unique   proof=15  G*8e
+ 14  multiple proof=7  distinct=3  8g8f N*7g R*9e
+ 15  unique   proof=7   4h5g
+ 16  NO_MATE 
+ 17  unique   proof=27  S*4i
+ 18  NO_MATE 
+ 19  unique   proof=5   S*6b
+ 20  unique   proof=49  R*1d
+ 21  unique   proof=11  9b7b+
+ 22  multiple proof=5  distinct=3  8f8e G*8e B*9c
+ 23  NO_MATE 
+ 24  unique   proof=1   G*5f
+ 25  NO_MATE 
+ 26  NO_MATE 
+ 27  NO_MATE 
+ 28  multiple proof=9  distinct=2  S*8b G*8b
+ 29  unique   proof=43  N*5d
+ 30  multiple proof=3  distinct=2  9e9d B*8d
+ 31  unique   proof=3   R*3e
+ 32  NO_MATE 
+ 33  unique   proof=13  1h2g
+ 34  multiple proof=1  distinct=2  3i3h 6e3h
+ 35  NO_MATE 
+ 36  NO_MATE 
+ 37  multiple proof=1  distinct=2  1a2a 2b2a+
+ 38  unique   proof=3   5d5c+
+ 39  unique   proof=13  1d2c+
+ 40  unique   proof=5   N*9f
+ 41  NO_MATE 
+ 42  unique   proof=5   S*6e
+ 43  NO_MATE 
+ 44  unique   proof=11  6h5g
+ 45  unique   proof=3   G*3i
+ 46  multiple proof=1  distinct=2  S*8b G*8b
+ 47  NO_MATE 
+ 48  unique   proof=13  S*9b
+ 49  multiple proof=3  distinct=3  N*3f G*3d R*3d
+ 50  NO_MATE 
+ 51  NO_MATE 
+ 52  unique   proof=3   G*3h
+ 53  NO_MATE 
+ 54  NO_MATE 
+ 55  unique   proof=33  S*7b
+ 56  unique   proof=23  N*3d
+ 57  NO_MATE 
+ 58  unique   proof=7   S*8c
+ 59  NO_MATE 
+ 60  NO_MATE 
+ 61  NO_MATE 
+ 62  NO_MATE 
+ 63  unique   proof=31  R*3i
+ 64  UNKNOWN 
+ 65  NO_MATE 
+ 66  unique   proof=11  2c3d
+ 67  NO_MATE 
+ 68  unique   proof=1   9c8d
+ 69  multiple proof=3  distinct=2  7c8c+ G*7f
+ 70  NO_MATE 
+ 71  NO_MATE 
+ 72  unique   proof=5   9g8f
+ 73  NO_MATE 
+ 74  unique   proof=21  N*6d
+ 75  unique   proof=9   8b9b
+ 76  unique   proof=7   G*4e
+ 77  unique   proof=7   1f2e
+ 78  NO_MATE 
+ 79  multiple proof=1  distinct=6  8i8h 8i9h 9i8h 9i9h S*8h S*9h
+ 80  NO_MATE 
+ 81  multiple proof=1  distinct=2  R*8f R*8g
+ 82  NO_MATE 
+ 83  NO_MATE 
+ 84  unique   proof=5   S*3b
+ 85  NO_MATE 
+ 86  NO_MATE 
+ 87  NO_MATE 
+ 88  multiple proof=1  distinct=2  G*3g R*4h
+ 89  NO_MATE 
+ 90  unique   proof=27  S*8h
+ 91  NO_MATE 
+ 92  unique   proof=13  1a2b+
+ 93  multiple proof=5  distinct=3  1a1b P*1d S*1d
+ 94  NO_MATE 
+ 95  NO_MATE 
+ 96  unique   proof=23  4b1e+
+ 97  unique   proof=7   B*7h
+ 98  NO_MATE 
+ 99  NO_MATE 
+100  NO_MATE 

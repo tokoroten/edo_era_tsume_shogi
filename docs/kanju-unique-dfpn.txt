@@ -1,0 +1,52 @@
+# dfpn uniqueness: meiji/kanju
+# NO_MATE=11  SKIP_Q=12  multiple=7  unique=20
+  1  multiple proof=9  distinct=4  B*3c B*7c R*5c R*5e
+  2  unique   proof=3   G*3c
+  3  SKIP (?=draft)
+  4  unique   proof=3   1f2d
+  5  SKIP (?=draft)
+  6  multiple proof=5  distinct=2  6b6a 6b5a+
+  7  unique   proof=13  R*8b
+  8  multiple proof=9  distinct=5  R*2e R*2f R*2g R*2h R*2i
+  9  NO_MATE 
+ 10  multiple proof=7  distinct=2  5a1a+ B*3e
+ 11  unique   proof=39  7b8c+
+ 12  unique   proof=21  1d1c
+ 13  unique   proof=17  8b8a
+ 14  NO_MATE 
+ 15  NO_MATE 
+ 16  unique   proof=5   2b2a
+ 17  NO_MATE 
+ 18  NO_MATE 
+ 19  unique   proof=55  7a8b
+ 20  multiple proof=5  distinct=4  5g5f 5g6f 6g5f 6g6f
+ 21  NO_MATE 
+ 22  unique   proof=1   1c1b+
+ 23  unique   proof=19  B*8a
+ 24  unique   proof=17  1b1c+
+ 25  unique   proof=13  B*9d
+ 26  NO_MATE 
+ 27  NO_MATE 
+ 28  NO_MATE 
+ 29  unique   proof=17  4b4e+
+ 30  SKIP (?=draft)
+ 31  multiple proof=5  distinct=3  6b4d+ 6b4d 6b7a+ 6b7a 6b7c+ 6b7c
+ 32  SKIP (?=draft)
+ 33  unique   proof=5   5d6d
+ 34  unique   proof=5   G*2e
+ 35  unique   proof=9   P*9e
+ 36  multiple proof=9  distinct=2  R*2c R*4d
+ 37  SKIP (?=draft)
+ 38  SKIP (?=draft)
+ 39  SKIP (?=draft)
+ 40  SKIP (?=draft)
+ 41  SKIP (?=draft)
+ 42  unique   proof=45  3f3g
+ 43  unique   proof=11  P*8h
+ 44  unique   proof=5   1g2h
+ 45  NO_MATE 
+ 46  unique   proof=3   6b1b+
+ 47  NO_MATE 
+ 48  SKIP (?=draft)
+ 49  SKIP (?=draft)
+ 50  SKIP (?=draft)

@@ -1,0 +1,102 @@
+# dfpn uniqueness: edo/seimyo
+# NO_MATE=48  multiple=5  unique=47
+  1  NO_MATE 
+  2  NO_MATE 
+  3  NO_MATE 
+  4  unique   proof=9   7d7c+
+  5  NO_MATE 
+  6  multiple proof=5  distinct=2  6a8a+ S*7a
+  7  unique   proof=13  2c1b
+  8  unique   proof=9   7a8b+
+  9  unique   proof=1   G*2a
+ 10  unique   proof=3   3i4i
+ 11  unique   proof=5   7c8d+
+ 12  NO_MATE 
+ 13  unique   proof=9   2d2c
+ 14  unique   proof=11  6d6c+
+ 15  unique   proof=1   1h2f
+ 16  unique   proof=11  5f6e
+ 17  unique   proof=13  P*2c
+ 18  NO_MATE 
+ 19  unique   proof=13  B*3c
+ 20  multiple proof=9  distinct=2  5e4d 5e6d
+ 21  unique   proof=17  S*8b
+ 22  unique   proof=23  2c3d
+ 23  unique   proof=11  4c8c+
+ 24  NO_MATE 
+ 25  unique   proof=25  G*7b
+ 26  unique   proof=13  5c1c
+ 27  NO_MATE 
+ 28  NO_MATE 
+ 29  NO_MATE 
+ 30  NO_MATE 
+ 31  NO_MATE 
+ 32  unique   proof=21  P*9b
+ 33  unique   proof=31  S*1d
+ 34  unique   proof=9   5d6d
+ 35  NO_MATE 
+ 36  unique   proof=9   2b3c+
+ 37  unique   proof=19  5f6e
+ 38  NO_MATE 
+ 39  unique   proof=13  2b3c+
+ 40  NO_MATE 
+ 41  NO_MATE 
+ 42  NO_MATE 
+ 43  NO_MATE 
+ 44  unique   proof=17  8c8a+
+ 45  NO_MATE 
+ 46  NO_MATE 
+ 47  NO_MATE 
+ 48  NO_MATE 
+ 49  unique   proof=25  7a8b
+ 50  NO_MATE 
+ 51  NO_MATE 
+ 52  unique   proof=7   5c6d+
+ 53  unique   proof=13  1b3b+
+ 54  unique   proof=23  4b3c+
+ 55  NO_MATE 
+ 56  unique   proof=17  4f4e
+ 57  unique   proof=23  N*9c
+ 58  NO_MATE 
+ 59  unique   proof=3   5e4e
+ 60  unique   proof=19  P*1b
+ 61  NO_MATE 
+ 62  NO_MATE 
+ 63  NO_MATE 
+ 64  NO_MATE 
+ 65  NO_MATE 
+ 66  NO_MATE 
+ 67  unique   proof=3   2f3e
+ 68  NO_MATE 
+ 69  unique   proof=11  7a7c
+ 70  unique   proof=21  8c8b+
+ 71  NO_MATE 
+ 72  unique   proof=9   P*8b
+ 73  NO_MATE 
+ 74  unique   proof=15  7c8d+
+ 75  NO_MATE 
+ 76  unique   proof=1   G*7a
+ 77  unique   proof=13  2c2b+
+ 78  NO_MATE 
+ 79  NO_MATE 
+ 80  unique   proof=23  9c7a
+ 81  unique   proof=21  4e5c+
+ 82  NO_MATE 
+ 83  multiple proof=15 distinct=2  5a6b+ N*4d
+ 84  multiple proof=35 distinct=2  1b5b+ 4a5b 4a5b+
+ 85  unique   proof=3   5f3d
+ 86  NO_MATE 
+ 87  NO_MATE 
+ 88  unique   proof=19  8d8c+
+ 89  unique   proof=23  2a1b
+ 90  NO_MATE 
+ 91  NO_MATE 
+ 92  multiple proof=11 distinct=2  2b2a+ N*2c
+ 93  NO_MATE 
+ 94  NO_MATE 
+ 95  unique   proof=15  2c2b+
+ 96  NO_MATE 
+ 97  unique   proof=27  5c6b+
+ 98  unique   proof=41  3b2c
+ 99  NO_MATE 
+100  NO_MATE 

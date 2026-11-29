@@ -1,0 +1,102 @@
+# dfpn uniqueness: taisho/meijin
+# NO_MATE=4  UNKNOWN=1  multiple=34  unique=61
+  1  multiple proof=1  distinct=3  G*6b G*8b G*8c
+  2  multiple proof=3  distinct=4  6b7c+ 6c7c 8e9d 9e9d
+  3  multiple proof=5  distinct=7  5f4e B*1h B*2g B*3f B*4e B*5d B*6c
+  4  unique   proof=9   4c3b
+  5  unique   proof=19  B*4d
+  6  multiple proof=3  distinct=6  7b6c+ B*1g B*2f B*3e B*4d B*7a
+  7  unique   proof=13  6c7b
+  8  multiple proof=1  distinct=15  3c2a+ 3c4a+ 4f4e 5e4e S*2c S*2e S*4e B*1f B*2c B*2e B*4e B*5f B*6g B*7h B*8i
+  9  unique   proof=5   3c3b+
+ 10  NO_MATE 
+ 11  multiple proof=5  distinct=4  2h8h 4a8a S*8d G*8d
+ 12  multiple proof=1  distinct=3  7b8c+ 8d8c+ G*8c
+ 13  unique   proof=5   R*8a
+ 14  multiple proof=5  distinct=4  G*5c R*7b R*8b R*9b
+ 15  multiple proof=5  distinct=3  6c7b S*6b G*6b
+ 16  multiple proof=5  distinct=8  7c7b 7c8b 9e9d 7e8d 8e8d 8e9d S*8d S*9d
+ 17  multiple proof=5  distinct=3  6c5b G*7b G*9b
+ 18  multiple proof=3  distinct=2  3c3b+ 4b3b
+ 19  multiple proof=1  distinct=3  2c2b+ 3b2b G*2b
+ 20  multiple proof=7  distinct=3  B*2a B*4c B*5d
+ 21  multiple proof=3  distinct=5  5d7b+ 8a7b 8a7b+ N*5c G*7a G*7b
+ 22  multiple proof=5  distinct=2  4e4c+ 4e4c 5e4c+
+ 23  multiple proof=1  distinct=3  2c3b 4d3b+ 5a4a+ 5a4a
+ 24  unique   proof=1   R*2d
+ 25  multiple proof=7  distinct=5  2a3b+ 4d3c 4d4b S*1a S*3a
+ 26  unique   proof=3   G*1c
+ 27  multiple proof=1  distinct=2  3c2c L*2b
+ 28  unique   proof=7   5d4c+
+ 29  unique   proof=1   3c2d+
+ 30  unique   proof=1   4h4i
+ 31  multiple proof=1  distinct=4  1g1e 4e3e G*1e G*3e
+ 32  unique   proof=1   N*2e
+ 33  unique   proof=13  3b4c+
+ 34  unique   proof=13  9a7c+
+ 35  multiple proof=3  distinct=2  2c2b+ 2c2b G*3b
+ 36  multiple proof=1  distinct=4  2c2b 3b2b L*1b L*1c
+ 37  multiple proof=1  distinct=3  3c3d 4c3d+ G*3d
+ 38  multiple proof=1  distinct=2  6d5d G*5d
+ 39  unique   proof=41  B*9c
+ 40  multiple proof=3  distinct=7  6c5c 6c7b P*7b S*6b S*7b G*6b G*7b
+ 41  multiple proof=1  distinct=3  S*7b G*7b B*7b
+ 42  unique   proof=1   5b4b+
+ 43  unique   proof=9   B*2e
+ 44  multiple proof=5  distinct=3  B*4a B*5b B*6c
+ 45  unique   proof=21  B*2f
+ 46  unique   proof=9   6e4g
+ 47  unique   proof=9   S*5c
+ 48  unique   proof=27  B*7c
+ 49  unique   proof=17  S*7a
+ 50  unique   proof=15  N*2d
+ 51  unique   proof=17  9a7a+
+ 52  unique   proof=19  4b4a+
+ 53  unique   proof=13  6a7a
+ 54  unique   proof=15  6d3a
+ 55  multiple proof=1  distinct=2  1g1f 2g1f
+ 56  unique   proof=25  1a3c
+ 57  unique   proof=27  5c4a+
+ 58  unique   proof=13  6b5c+
+ 59  unique   proof=27  4e5d
+ 60  unique   proof=7   1g1f
+ 61  unique   proof=5   6a5b
+ 62  unique   proof=21  9e8d
+ 63  multiple proof=7  distinct=5  R*8e R*8f R*8g R*8h R*8i
+ 64  multiple proof=13 distinct=6  B*4d B*5e B*6f B*7g B*8h B*9i
+ 65  unique   proof=5   6a6b
+ 66  NO_MATE 
+ 67  unique   proof=11  N*5c
+ 68  unique   proof=25  3e4c
+ 69  unique   proof=1   R*8d
+ 70  unique   proof=9   G*6f
+ 71  unique   proof=3   7i6i
+ 72  unique   proof=13  P*8c
+ 73  UNKNOWN 
+ 74  unique   proof=17  2c2a+
+ 75  unique   proof=19  S*1c
+ 76  unique   proof=23  N*1c
+ 77  unique   proof=13  3d3c
+ 78  unique   proof=21  P*2b
+ 79  NO_MATE 
+ 80  unique   proof=15  3b2b
+ 81  unique   proof=5   S*3b
+ 82  multiple proof=11 distinct=3  1i1b+ 1i1b 8d7c P*6c
+ 83  multiple proof=1  distinct=3  B*6g B*7h B*8i
+ 84  unique   proof=11  P*3g
+ 85  unique   proof=5   R*7g
+ 86  unique   proof=11  9e8f
+ 87  unique   proof=3   R*4h
+ 88  unique   proof=11  8c8a+
+ 89  unique   proof=5   R*1c
+ 90  NO_MATE 
+ 91  unique   proof=27  3b4c
+ 92  multiple proof=1  distinct=4  7h8g 9h8g G*7f G*8g
+ 93  multiple proof=17 distinct=2  P*6f S*5d
+ 94  unique   proof=5   3f4g
+ 95  unique   proof=11  4f6h
+ 96  unique   proof=11  1d2e
+ 97  unique   proof=21  G*8b
+ 98  unique   proof=15  B*6e
+ 99  unique   proof=13  S*2c
+100  unique   proof=13  N*4d

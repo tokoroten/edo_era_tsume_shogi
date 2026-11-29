@@ -3101,6 +3101,50 @@ class TestMateScanReports(unittest.TestCase):
             self.assertEqual(dup, [], "%s repeats figures" % rel)
 
 
+class TestDfpnUniqueReports(unittest.TestCase):
+    """docs/*-unique-dfpn.txt: figures exist and header totals match rows."""
+
+    def _paths(self):
+        return sorted(glob.glob(os.path.join(ROOT, "docs",
+                                             "*-unique-dfpn.txt")))
+
+    def _numbers(self):
+        nums = set()
+        for path in glob.glob(os.path.join(ROOT, "collections", "*", "*",
+                                           "drafts", "*.json")):
+            nums.add(load_json(path)["number"])
+        return nums
+
+    def test_reports_only_name_existing_figures(self):
+        have = self._numbers()
+        for path in self._paths():
+            with io.open(path, encoding="utf-8") as f:
+                for line in f:
+                    m = re.match(r"\s*(\d+)\s+(unique|multiple|NO_MATE|"
+                                 r"UNKNOWN|HISSHI|SKIP)", line)
+                    if m:
+                        self.assertIn(int(m.group(1)), have, path)
+
+    def test_header_totals_match_rows(self):
+        for path in self._paths():
+            with io.open(path, encoding="utf-8") as f:
+                lines = f.read().splitlines()
+            head = [l for l in lines if l.startswith("# ")
+                    and "=" in l][-1]
+            declared = {k: int(v) for k, v in
+                        re.findall(r"(\w+)=(\d+)", head)}
+            rows = {}
+            for line in lines:
+                m = re.match(r"\s*(\d+)\s+(unique|multiple|NO_MATE|"
+                             r"UNKNOWN|HISSHI|SKIP)", line)
+                if m:
+                    key = m.group(2)
+                    if key == "SKIP":
+                        key = "SKIP_Q"
+                    rows[key] = rows.get(key, 0) + 1
+            self.assertEqual(declared, rows, path)
+
+
 class TestShirotoLayoutTable(unittest.TestCase):
     """docs/shiroto-layout.md must agree with the drafts it describes."""
 

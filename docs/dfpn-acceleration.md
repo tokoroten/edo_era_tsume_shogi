@@ -86,6 +86,13 @@ DF-PN との突き合わせで、`validate.apply_usi` が**打ち歩詰め**（�
 - 打ち歩詰めでしか詰まない圖は、**盤面に受け駒が1枚足りない**可能性が高い。
   原寸再讀みの候補に入れる。
 
+## 初手の一意性（`tools/dfpn_unique.py`）
+
+同じ AND ノード判定を「初手の候補」に使うと、詰む初手を全王手から數えられる。
+結果は `docs/<collection>-unique-dfpn.txt`（unique 61/58/38/47/20、multiple
+34/26/14/5/7）。詳細と、印刷された初手が盤面で指せるかの檢查は
+`docs/first-move-printed-check.md`。
+
 ## 殘り
 
 - 名人 73、玉図 2・12・64 は DF-PN でも UNKNOWN（node 上限）。豫算を上げるか、

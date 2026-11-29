@@ -236,7 +236,7 @@ Because these records carry no board, legality is not checked here
   round-trips; adopt a df-pn based OSS tsume solver (cf. tanuki-tsume-shogi)
   for yozume / longest-defense proofs. See `docs/research.md` §5.2.
 
-## Suite coverage (2026-11-29, 177 tests)
+## Suite coverage (2026-11-29, 179 tests)
 
 `tests/run_tests.py` is the executable form of this document. Groups:
 
@@ -384,6 +384,8 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 | `tools/mate_unique.py` | 詰みの初手が一つに定まるか（unique / multiple / broken）を檢查。multiple は盤面誤りの手掛かり。 |
 | `tools/board_montage.py` | 盤の四隅を與えて9×9の升モンタージュを作る。升目ラベル付きで全81升を見比べられる。 |
 | `tools/dfpn_scan.py` | cshogi の DF-PN で詰みを高速に走査する（任意依存。未導入でも `--help` は通る）。證明深さは `draw_ply` の最小値で測る。docs/dfpn-acceleration.md。 |
+| `tools/dfpn_unique.py` | 同じ DF-PN で「詰む初手」を全王手について數え、unique / multiple を出す。multiple は受け駒落ちの手掛かり。 |
+| `tools/printed_first_move_check.py` | 詰手卷の初手記錄を現在の盤面で實際に指し、全應手が詰むかを確かめる。docs/first-move-printed-check.md。 |
 
 運用上の決まり:
 
