@@ -40,3 +40,5 @@
 40 mate limit=3 plies=3 pv=6c5c 9b6b 6d6b+ (0s)
 41 mate limit=1 plies=1 pv=B*7b (0s)
 42 mate limit=1 plies=1 pv=5b4b+ (0s)
+43 none up to 13 plies (95s)
+44 mate limit=5 plies=5 pv=B*4a 7d8c R*8b 8c9c G*8c (3s)
