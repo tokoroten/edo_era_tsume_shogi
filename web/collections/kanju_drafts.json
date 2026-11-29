@@ -31,7 +31,22 @@
       "intended_source": "NDL PID:861192 R0000003 一番相当見込み (表頭「将棊貫珠詰手」・右列「河村古僊作」。題簽「一番」の明示なし・上部印影遮蔽あり。USI化未了)",
       "gap": "gap: 一番の図面・手順の所在特定・丁番号・盤面81升・持駒・手番・solution全手・intended全手。原寸高解像での通読・図手順突合せが解決条件。problem_count=50は暫定値であり本draftの作成をもって確定しない。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "R*5c",
+          "5a4b",
+          "B*3a",
+          "4b3a",
+          "5c3c+",
+          "B*3b",
+          "N*2c",
+          "3a2a",
+          "G*1a"
+        ]
+      }
     },
     {
       "id": "kanju-002",
@@ -56,7 +71,16 @@
       "intended_source": "NDL PID:861192 第2番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r2-f6/f4/r3-f5/r7-f7の草書字種・玉方駒箱・手順列対応・solution全手。なお r1(a) の歩歩香を玉方と確定したため、玉方の一段目に自駒が並ぶ配置として整合する。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "G*3c",
+          "2b1b",
+          "B*2c"
+        ]
+      }
     },
     {
       "id": "kanju-004",
@@ -81,7 +105,16 @@
       "intended_source": "NDL PID:861192 第4番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r6-f1の草書字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "1f2d",
+          "1b2b",
+          "S*1a"
+        ]
+      }
     },
     {
       "id": "kanju-006",
@@ -106,7 +139,18 @@
       "intended_source": "NDL PID:861192 第6番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般(向き基準未確立)・r2-f4の龍/と分離・玉方駒箱・手順列対応・solution全手。なお中段(r4・r5)が空で、上下に駒が分かれる配置であることを記録する。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6b5a+",
+          "5b6c",
+          "G*6b",
+          "6c5d",
+          "L*5f"
+        ]
+      }
     },
     {
       "id": "kanju-007",
@@ -131,7 +175,26 @@
       "intended_source": "NDL PID:861192 第7番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r2-f8/f6の字種境界(龍/と・全/金)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "R*8b",
+          "5b5c",
+          "G*5b",
+          "5c6d",
+          "N*5f",
+          "6d7c",
+          "G*7b",
+          "7c7d",
+          "7h8f",
+          "7d8e",
+          "8b8c+",
+          "P*8d",
+          "8c9d"
+        ]
+      }
     },
     {
       "id": "kanju-008",
@@ -156,7 +219,22 @@
       "intended_source": "NDL PID:861192 第8番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r3-f9(裁断)とr6-f9(裁断)の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "R*2i",
+          "1c2d",
+          "2i2d",
+          "2c3b",
+          "2d2a+",
+          "3b4b",
+          "2a1b",
+          "4b3a",
+          "G*3b"
+        ]
+      }
     },
     {
       "id": "kanju-009",
@@ -181,7 +259,10 @@
       "intended_source": "NDL PID:861192 第9番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 持駒の有無(盤外記載の可能性を含む)・先後全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-010",
@@ -206,7 +287,20 @@
       "intended_source": "NDL PID:861192 第10番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r4-f7/r5-f2のと/歩識別・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "5a1a+",
+          "1c2d",
+          "S*3e",
+          "2d3e",
+          "B*4d",
+          "3e2d",
+          "B*3e"
+        ]
+      }
     },
     {
       "id": "kanju-011",
@@ -231,7 +325,52 @@
       "intended_source": "NDL PID:861192 第11番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r1のf4/f3とf3/f2の列争い(原寸高倍率で再裁定)・r3-f2/r6-f2の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 39,
+        "pv": [
+          "7b8c+",
+          "8b8c",
+          "1b9b",
+          "9c8d",
+          "R*8e",
+          "8d7c",
+          "9b8b+",
+          "7c6d",
+          "8e6e",
+          "6d5c",
+          "8b5b",
+          "5c4d",
+          "6e4e",
+          "4d3c",
+          "5b2b",
+          "3c2d",
+          "4e2e",
+          "2d1d",
+          "1f1e",
+          "2f1e",
+          "2b1c",
+          "1d1c",
+          "2e1e",
+          "1c2d",
+          "1e1c+",
+          "2d3e",
+          "1c1e",
+          "3e4d",
+          "S*5e",
+          "5d5e",
+          "5f5e",
+          "4d3c",
+          "3g2e",
+          "3c4b",
+          "G*5b",
+          "4b3b",
+          "1e1b",
+          "R*2b",
+          "1b2b"
+        ]
+      }
     },
     {
       "id": "kanju-012",
@@ -256,7 +395,34 @@
       "intended_source": "NDL PID:861192 第12番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・中段の筋(terraとMuseで±1差)の原寸再裁定・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "1d1c",
+          "1b2a",
+          "P*2b",
+          "2a2b",
+          "4d3c",
+          "2b2a",
+          "3c2b",
+          "2a2b",
+          "2f4d",
+          "2b2a",
+          "N*3c",
+          "4a3c",
+          "P*2b",
+          "2a2b",
+          "4d3c+",
+          "2b2a",
+          "3c2b",
+          "2a2b",
+          "N*1d",
+          "2b2a",
+          "2e3c"
+        ]
+      }
     },
     {
       "id": "kanju-013",
@@ -281,7 +447,30 @@
       "intended_source": "NDL PID:861192 第13番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・c-f4とe-f8の筋/種別の原寸再裁定・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "8b8a",
+          "9b9c",
+          "8a9b+",
+          "9c9b",
+          "7c8b+",
+          "9b8b",
+          "5c8c",
+          "8b9a",
+          "P*9b",
+          "9a9b",
+          "N*8d",
+          "9b9a",
+          "8c9c+",
+          "7a9c",
+          "P*9b",
+          "9a8a",
+          "6a7b+"
+        ]
+      }
     },
     {
       "id": "kanju-014",
@@ -306,7 +495,10 @@
       "intended_source": "NDL PID:861192 第14番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・a-f1の攻方玉の扱い・f9列の裁断確認・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-015",
@@ -331,7 +523,10 @@
       "intended_source": "NDL PID:861192 第15番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・b-f8の龍/と分離・e-f6のと/て分離・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-016",
@@ -356,7 +551,18 @@
       "intended_source": "NDL PID:861192 第16番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・玉の位置(2つの玉状字)・下部の段(g/h)・f9列の裁断・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "2b2a",
+          "1b2a",
+          "4c3b",
+          "2a1b",
+          "3c2c"
+        ]
+      }
     },
     {
       "id": "kanju-017",
@@ -381,7 +587,10 @@
       "intended_source": "NDL PID:861192 第17番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・d-f9の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-018",
@@ -406,7 +615,10 @@
       "intended_source": "NDL PID:861192 第18番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・h段の金の筋・e/f/i段の1筋の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-019",
@@ -431,7 +643,68 @@
       "intended_source": "NDL PID:861192 第19番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 55,
+        "pv": [
+          "7a8b+",
+          "8a8b",
+          "2f7a",
+          "8b8a",
+          "P*8b",
+          "8a9b",
+          "P*9c",
+          "9b9c",
+          "1g3i",
+          "3f3i+",
+          "8b8a+",
+          "9c8d",
+          "7a6b",
+          "8d9c",
+          "G*8d",
+          "8c8d",
+          "6b7a",
+          "9c8c",
+          "7a8b+",
+          "8c7d",
+          "P*7e",
+          "7d6e",
+          "8b5e",
+          "6e7f",
+          "5e7g",
+          "7f6e",
+          "6i5g",
+          "6e6d",
+          "7g5e",
+          "6d5c",
+          "5g6e",
+          "5c5b",
+          "6a6b",
+          "5b6b",
+          "5e4d",
+          "6b6a",
+          "8a7a",
+          "6a5b",
+          "6e5c+",
+          "5b4a",
+          "5c4b",
+          "4a4b",
+          "3d4c",
+          "4b4a",
+          "P*4b",
+          "4a3a",
+          "1a2a",
+          "3a2a",
+          "1b1a+",
+          "2a3a",
+          "4d2b",
+          "3a2b",
+          "1i1b+",
+          "2b3a",
+          "1a2a"
+        ]
+      }
     },
     {
       "id": "kanju-020",
@@ -456,7 +729,18 @@
       "intended_source": "NDL PID:861192 第20番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・筋の±1(原寸高倍率で再裁定)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "5g5f",
+          "5e5d",
+          "B*6e",
+          "5d6d",
+          "B*5e"
+        ]
+      }
     },
     {
       "id": "kanju-021",
@@ -481,7 +765,10 @@
       "intended_source": "NDL PID:861192 第21番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 持駒の有無(盤外記載の可能性)・先後全般・c/d/g段の種別(金/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-022",
@@ -506,7 +793,14 @@
       "intended_source": "NDL PID:861192 第22番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 持駒の有無・先後全般・f9列の裁断・筋の±1・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "1c1b+"
+        ]
+      }
     },
     {
       "id": "kanju-023",
@@ -531,7 +825,32 @@
       "intended_source": "NDL PID:861192 第23番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・筋の±1(原寸高倍率で再裁定)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "B*8a",
+          "7b8b",
+          "6b7c",
+          "8b7c",
+          "4b7b+",
+          "7c6d",
+          "P*6e",
+          "6d6e",
+          "6g7f",
+          "6e6d",
+          "7b6b",
+          "6d7d",
+          "6b6e",
+          "7d7c",
+          "6e6c",
+          "7c8b",
+          "6c7b",
+          "8b9a",
+          "7b9b"
+        ]
+      }
     },
     {
       "id": "kanju-024",
@@ -556,7 +875,30 @@
       "intended_source": "NDL PID:861192 第24番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・種別の相違(と/歩/金/う)・筋の±1・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "1b1c+",
+          "2c3d",
+          "1c4c",
+          "3d4c",
+          "G*3d",
+          "4c3b",
+          "B*2c",
+          "3b2b",
+          "4e3c+",
+          "2b1a",
+          "G*1b",
+          "2a1b",
+          "2c1b+",
+          "1a1b",
+          "2e1c+",
+          "1b1a",
+          "S*1b"
+        ]
+      }
     },
     {
       "id": "kanju-025",
@@ -581,7 +923,26 @@
       "intended_source": "NDL PID:861192 第25番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・筋の±1・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "B*9d",
+          "8c7d",
+          "S*7e",
+          "7d7c",
+          "6h4f",
+          "R*6d",
+          "4f6d",
+          "6b6d",
+          "R*8c",
+          "7c7b",
+          "5c6c",
+          "7b6a",
+          "N*7c"
+        ]
+      }
     },
     {
       "id": "kanju-026",
@@ -606,7 +967,10 @@
       "intended_source": "NDL PID:861192 第26番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・種別の相違・筋の±1・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-027",
@@ -631,7 +995,10 @@
       "intended_source": "NDL PID:861192 第27番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・種別の相違(香/歩・香/と)・筋の±1・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-028",
@@ -656,7 +1023,10 @@
       "intended_source": "NDL PID:861192 第28番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・a段3升目の筋(f3/f4)・種別の相違・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-029",
@@ -681,7 +1051,30 @@
       "intended_source": "NDL PID:861192 第29番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般(a段桂香・i段以外)・h段香の先後・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "4b4e+",
+          "5d5c",
+          "4e5e",
+          "5c4b",
+          "S*4c",
+          "3b4c",
+          "5e5b",
+          "4b3c",
+          "N*4e",
+          "3c4d",
+          "5b5e",
+          "4d3e",
+          "5e4f",
+          "3e4d",
+          "B*2f",
+          "B*3e",
+          "4f5e"
+        ]
+      }
     },
     {
       "id": "kanju-031",
@@ -706,7 +1099,18 @@
       "intended_source": "NDL PID:861192 第31番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・g段f1升(22 vs 21)・種別の相違・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6b7a+",
+          "8a8b",
+          "9b8b+",
+          "5b5a",
+          "R*5b"
+        ]
+      }
     },
     {
       "id": "kanju-033",
@@ -731,7 +1135,18 @@
       "intended_source": "NDL PID:861192 第33番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・a/b段左端4字の種別(歩/香・駒数矛盾あり要原本照合)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "5d6d",
+          "7c6d",
+          "5c5f+",
+          "5g5f+",
+          "4b6d+"
+        ]
+      }
     },
     {
       "id": "kanju-034",
@@ -756,7 +1171,18 @@
       "intended_source": "NDL PID:861192 第34番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・a-f3の種別(香/歩)・b/c/d/f/g段の種別・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "G*2e",
+          "3d2e",
+          "3f2e",
+          "1d1e",
+          "G*1d"
+        ]
+      }
     },
     {
       "id": "kanju-035",
@@ -781,7 +1207,22 @@
       "intended_source": "NDL PID:861192 第35番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般(b段香2枚等)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "P*9e",
+          "9d8c",
+          "6c7d+",
+          "8c7d",
+          "5f6e",
+          "7d8d",
+          "6e7e",
+          "8d7c",
+          "S*7d"
+        ]
+      }
     },
     {
       "id": "kanju-036",
@@ -806,7 +1247,22 @@
       "intended_source": "NDL PID:861192 第36番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: a/b/c/f段の種別(香/歩/金・駒数矛盾あり要原本照合)・先後全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "R*2c",
+          "2d3d",
+          "B*6a",
+          "3d4d",
+          "S*5e",
+          "4d5c",
+          "2c3c+",
+          "4b4c",
+          "S*6d"
+        ]
+      }
     },
     {
       "id": "kanju-042",
@@ -831,7 +1287,58 @@
       "intended_source": "NDL PID:861192 第42番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9/f1の裁断升・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 45,
+        "pv": [
+          "3f3g",
+          "2g2f",
+          "N*1h",
+          "1i1h",
+          "3g2g",
+          "2f2g",
+          "B*6c",
+          "R*5d",
+          "6c5d+",
+          "N*3f",
+          "5d3f",
+          "2g1g",
+          "2i1h",
+          "1g2h",
+          "P*2i",
+          "2h3h",
+          "P*3i",
+          "3h4i",
+          "3f5h",
+          "4i5h",
+          "G*5i",
+          "5h6g",
+          "5i6h",
+          "6g7f",
+          "6h7g",
+          "7f8e",
+          "7g8f",
+          "8e9d",
+          "8f9e",
+          "9d9c",
+          "9e8d",
+          "9c9b",
+          "R*9c",
+          "9b8b",
+          "9c7c+",
+          "8b9a",
+          "7c9c",
+          "8a9b",
+          "N*8c",
+          "9a8a",
+          "9c9b",
+          "8a9b",
+          "G*9a",
+          "9b8b",
+          "R*9b"
+        ]
+      }
     },
     {
       "id": "kanju-043",
@@ -856,7 +1363,24 @@
       "intended_source": "NDL PID:861192 第43番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般(d/e/h段)・a/i段香状字の種別(歩/香・駒数矛盾あり要原本照合)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "P*8h",
+          "9g8h",
+          "5h7f",
+          "7e7f",
+          "7g7f",
+          "8g8f",
+          "P*8g",
+          "8h8g",
+          "7f7e",
+          "8f8e",
+          "3h7d"
+        ]
+      }
     },
     {
       "id": "kanju-044",
@@ -881,7 +1405,18 @@
       "intended_source": "NDL PID:861192 第44番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・a段香状字の種別(歩裁定は駒数制約依存)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "1g2h",
+          "3h4g",
+          "2h4h",
+          "4g3f",
+          "4h3g"
+        ]
+      }
     },
     {
       "id": "kanju-045",
@@ -906,7 +1441,10 @@
       "intended_source": "NDL PID:861192 第45番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 筋の±1残差(d段以下)・先後全般・種別全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-046",
@@ -931,7 +1469,16 @@
       "intended_source": "NDL PID:861192 第46番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "6b1b+",
+          "3a1c",
+          "1b1c"
+        ]
+      }
     },
     {
       "id": "kanju-047",
@@ -956,7 +1503,10 @@
       "intended_source": "NDL PID:861192 第47番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 持駒歩の枚数(裁断)・桂4候補が上限超過で未裁定・先後全般・種別の相違・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "kanju-005",
@@ -981,7 +1531,10 @@
       "intended_source": "NDL PID:861192 第5番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r1(a)3升の字種(香/歩)・r3-f7の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-030",
@@ -1006,7 +1559,10 @@
       "intended_source": "NDL PID:861192 第30番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・d/h段左端の裁断・種別の相違・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-032",
@@ -1031,7 +1587,10 @@
       "intended_source": "NDL PID:861192 第32番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・f9列の裁断・種別の相違・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-037",
@@ -1056,7 +1615,10 @@
       "intended_source": "NDL PID:861192 第37番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 筋の±1〜2(要原本照合)・種別全般(香/歩/金・駒数矛盾あり)・先後全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-039",
@@ -1081,7 +1643,10 @@
       "intended_source": "NDL PID:861192 第39番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 桂の種別(b-f6/e-f2/h-f7の3候補が上限2枚を超過)・先後全般・h-f8/h-f4/a-f3の種別・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-040",
@@ -1106,7 +1671,10 @@
       "intended_source": "NDL PID:861192 第40番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 香4候補が上限2枚を超過し種別未裁定・先後全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-041",
@@ -1131,7 +1699,10 @@
       "intended_source": "NDL PID:861192 第41番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般(h段香2枚等)・a-f4の種別(銀/香)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-048",
@@ -1156,7 +1727,10 @@
       "intended_source": "NDL PID:861192 第48番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-049",
@@ -1181,7 +1755,10 @@
       "intended_source": "NDL PID:861192 第49番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・a-f9/e-f9の種別・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-050",
@@ -1206,7 +1783,10 @@
       "intended_source": "NDL PID:861192 第50番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・種別全般(香/歩混同の残り)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-003",
@@ -1231,7 +1811,10 @@
       "intended_source": "NDL PID:861192 第3番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・r3-f7/r5-f8/r8-f1の字種・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "kanju-038",
@@ -1256,7 +1839,10 @@
       "intended_source": "NDL PID:861192 第38番（詰手は壹番〜五十番の番号付きで本編と同数。番号一致による対応候補・本文翻刻は未了）",
       "gap": "gap: 先後全般・種別の相違(香/歩・銀/桂)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     }
   ]
 }

@@ -159,6 +159,38 @@ def emit(path, text, check):
     return old == text
 
 
+def load_mate_index():
+    """{(collection_id, number): {"status", "proof", "pv"}} from mate-index."""
+    path = os.path.join(ROOT, "docs", "mate-index.json")
+    out = {}
+    if not os.path.exists(path):
+        return out
+    data = json.load(open(path, encoding="utf-8"))
+    for cid, block in data.get("collections", {}).items():
+        for m in block.get("mate", []):
+            out[(cid, m["number"])] = {"status": "mate",
+                                       "proof": m["proof"], "pv": m["pv"]}
+        for n in block.get("no_mate", []):
+            out[(cid, n)] = {"status": "no_mate"}
+        for n in block.get("hisshi", []):
+            out[(cid, n)] = {"status": "hisshi"}
+        for n in block.get("skipped", []):
+            out[(cid, n)] = {"status": "skipped"}
+    return out
+
+
+def mate_badge(mate):
+    if not mate:
+        return ""
+    if mate["status"] == "mate":
+        return u"詰み %d手（DF-PN）" % mate["proof"]
+    if mate["status"] == "no_mate":
+        return u"詰み無し（DF-PN）"
+    if mate["status"] == "hisshi":
+        return u"必死（詰将棋でない）"
+    return ""
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(
         description="Publish the staging drafts page (--check for sync).")
@@ -168,6 +200,7 @@ def main(argv=None):
     check = args.check
     stale = []
     trials = load_trials()
+    mates = load_mate_index()
     collections = {}
     for cpath in sorted(glob.glob(os.path.join(
             ROOT, "collections", "*", "*", "collection.json"))):
@@ -227,6 +260,7 @@ def main(argv=None):
             "gap": gap,
             "solver": badge,
             "solver_detail": (t or {}).get("handling", ""),
+            "mate": mates.get((cid, rec.get("number"))),
         })
     outdir = os.path.join(ROOT, "web", "collections")
     if not check:
@@ -261,7 +295,10 @@ def main(argv=None):
                 f'<div class="card" id="{html.escape(d["id"])}" data-cid="{html.escape(cid)}" data-q="{d["q"]}">'
                 f'<h3>{html.escape(d["id"])}（第{d["number"]}番） '
                 f'<span class="badge">？残 {d["q"]}</span> '
-                f'<span class="badge">{html.escape(d["solver"])}</span></h3>'
+                f'<span class="badge">{html.escape(d["solver"])}</span> '
+                + (f'<span class="badge">{html.escape(mate_badge(d.get("mate")))}</span>'
+                   if mate_badge(d.get("mate")) else "")
+                + '</h3>'
                 f"{board_html(d['sfen'])}"
                 f'<p class="meta mono">SFEN: {html.escape(d["sfen"])}</p>'
                 f'<p class="meta">持駒: {html.escape(d["hand"] or "—")}</p>'
@@ -270,6 +307,9 @@ def main(argv=None):
                 f'<p class="meta">手順翻刻: {html.escape(d["intended_source"] or "—")}</p>'
                 + (f'<p class="meta">残件: {html.escape(d["gap"])}</p>' if d["gap"] else "")
                 + (f'<p class="meta">solver: {html.escape(d["solver_detail"])}</p>' if d["solver_detail"] else "")
+                + (f'<p class="meta mono">詰み手順: {html.escape(" ".join(d["mate"]["pv"][:24]))}'
+                   f'{" …" if len(d["mate"]["pv"]) > 24 else ""}</p>'
+                   if d.get("mate") and d["mate"].get("status") == "mate" else "")
                 + (f'<p class="meta">リンク: {" ／ ".join(ndl_links)}</p>' if ndl_links else "")
                 + (f'<p class="meta"><a href="{html.escape(d["candidate_kif"])}">'
                     "solver候補棋譜（KIF・未検証・参考）をダウンロード</a></p>"

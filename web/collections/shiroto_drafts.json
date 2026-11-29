@@ -18,7 +18,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*6a"
+        ]
+      }
     },
     {
       "id": "shiroto-002",
@@ -36,7 +43,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "5b4a+",
+          "5a4a",
+          "G*4b"
+        ]
+      }
     },
     {
       "id": "shiroto-005",
@@ -54,7 +70,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "3c2b",
+          "1a2b",
+          "1b2c+",
+          "2b1a",
+          "2c1b"
+        ]
+      }
     },
     {
       "id": "shiroto-006",
@@ -72,7 +99,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "7c8b+"
+        ]
+      }
     },
     {
       "id": "shiroto-007",
@@ -90,7 +124,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "2c1b+",
+          "1c1b",
+          "3d2c"
+        ]
+      }
     },
     {
       "id": "shiroto-008",
@@ -108,7 +151,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "R*5a",
+          "5b5a",
+          "L*5c",
+          "6a5c",
+          "B*7c",
+          "R*6b",
+          "7c6b+"
+        ]
+      }
     },
     {
       "id": "shiroto-010",
@@ -126,7 +182,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "2f3g",
+          "2g2h",
+          "3g2h"
+        ]
+      }
     },
     {
       "id": "shiroto-011",
@@ -144,7 +209,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "R*6a",
+          "7a8b",
+          "6a6b+"
+        ]
+      }
     },
     {
       "id": "shiroto-012",
@@ -162,7 +236,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "1b2b",
+          "3a2b",
+          "1c2c+",
+          "2b1a",
+          "S*1b"
+        ]
+      }
     },
     {
       "id": "shiroto-013",
@@ -180,7 +265,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "B*3c",
+          "2a2b",
+          "N*2c",
+          "1a2a",
+          "4b3a+",
+          "2b3a",
+          "3c1a+"
+        ]
+      }
     },
     {
       "id": "shiroto-014",
@@ -198,7 +296,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "6b7c+",
+          "9a8a",
+          "6c7b"
+        ]
+      }
     },
     {
       "id": "shiroto-015",
@@ -216,7 +323,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "B*3c",
+          "2a3c",
+          "S*2b"
+        ]
+      }
     },
     {
       "id": "shiroto-016",
@@ -234,7 +350,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "4b4a",
+          "6a6b",
+          "7e6c+"
+        ]
+      }
     },
     {
       "id": "shiroto-017",
@@ -252,7 +377,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "3b2c+",
+          "3c2c",
+          "5b4a+",
+          "S*3b",
+          "4a3b"
+        ]
+      }
     },
     {
       "id": "shiroto-018",
@@ -270,7 +406,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "S*8d"
+        ]
+      }
     },
     {
       "id": "shiroto-019",
@@ -288,7 +431,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*9h"
+        ]
+      }
     },
     {
       "id": "shiroto-020",
@@ -306,7 +456,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "3c4c+",
+          "4e3e",
+          "B*1c",
+          "3e2e",
+          "4c2c",
+          "2e1e",
+          "L*1f"
+        ]
+      }
     },
     {
       "id": "shiroto-021",
@@ -324,7 +487,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "5c8f+"
+        ]
+      }
     },
     {
       "id": "shiroto-022",
@@ -342,7 +512,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "1c2b",
+          "3c2b",
+          "3d4b+",
+          "3a2a",
+          "4b3b",
+          "2a1a",
+          "N*2c"
+        ]
+      }
     },
     {
       "id": "shiroto-023",
@@ -360,7 +543,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "4i1f",
+          "6a5a",
+          "1f5b+"
+        ]
+      }
     },
     {
       "id": "shiroto-024",
@@ -378,7 +570,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "2a1a+"
+        ]
+      }
     },
     {
       "id": "shiroto-025",
@@ -396,7 +595,42 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 29,
+        "pv": [
+          "S*8f",
+          "9g9f",
+          "P*9g",
+          "9h9g",
+          "8f8e",
+          "9f9e",
+          "P*9f",
+          "9g9f",
+          "8e8d",
+          "9e9d",
+          "P*9e",
+          "9f9e",
+          "8d8c",
+          "9d9c",
+          "P*9d",
+          "9e9d",
+          "8c8b",
+          "9c9b",
+          "P*9c",
+          "9d9c",
+          "8b8a",
+          "9b9a",
+          "P*9b",
+          "9c9b",
+          "8a9b",
+          "9a9b",
+          "G*8c",
+          "9b8a",
+          "8c8b"
+        ]
+      }
     },
     {
       "id": "shiroto-026",
@@ -414,7 +648,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*7a"
+        ]
+      }
     },
     {
       "id": "shiroto-027",
@@ -432,7 +673,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "N*7c"
+        ]
+      }
     },
     {
       "id": "shiroto-028",
@@ -450,7 +698,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "2b2a",
+          "1b1a",
+          "3c2b"
+        ]
+      }
     },
     {
       "id": "shiroto-029",
@@ -468,7 +725,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "7b8c",
+          "8d8c",
+          "B*9b",
+          "8c7b",
+          "G*6b"
+        ]
+      }
     },
     {
       "id": "shiroto-030",
@@ -486,7 +754,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "7c8b+"
+        ]
+      }
     },
     {
       "id": "shiroto-031",
@@ -504,7 +779,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "S*3b",
+          "3a3b",
+          "N*2d",
+          "2c2d",
+          "B*4a",
+          "3b2b",
+          "G*2c",
+          "2b3a",
+          "4a3b+"
+        ]
+      }
     },
     {
       "id": "shiroto-032",
@@ -522,7 +812,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*9c"
+        ]
+      }
     },
     {
       "id": "shiroto-033",
@@ -540,7 +837,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "B*8d"
+        ]
+      }
     },
     {
       "id": "shiroto-034",
@@ -558,7 +862,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "5d9d",
+          "9h8i",
+          "9d9i"
+        ]
+      }
     },
     {
       "id": "shiroto-035",
@@ -576,7 +889,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "5b3b"
+        ]
+      }
     },
     {
       "id": "shiroto-036",
@@ -594,7 +914,40 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "9i9c+",
+          "8a9c",
+          "P*9b",
+          "9a8a",
+          "P*8b",
+          "8a7a",
+          "P*7b",
+          "7a6a",
+          "P*6b",
+          "6a5a",
+          "P*5b",
+          "5a4a",
+          "P*4b",
+          "4a3a",
+          "P*3b",
+          "3a2a",
+          "P*2b",
+          "2a1a",
+          "1i1d",
+          "2e1d",
+          "2b2a+",
+          "1a2a",
+          "3b3a+",
+          "2a3a",
+          "B*1c",
+          "3a2a",
+          "1c2b+"
+        ]
+      }
     },
     {
       "id": "shiroto-037",
@@ -612,7 +965,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "9a8b+",
+          "8a8b",
+          "8d9c",
+          "8b8a",
+          "8e7c",
+          "7b7c",
+          "5c7a+"
+        ]
+      }
     },
     {
       "id": "shiroto-038",
@@ -630,7 +996,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*1f"
+        ]
+      }
     },
     {
       "id": "shiroto-039",
@@ -648,7 +1021,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*1b"
+        ]
+      }
     },
     {
       "id": "shiroto-040",
@@ -666,7 +1046,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "L*2e",
+          "6e2e",
+          "G*1c",
+          "2c2d",
+          "G*2c"
+        ]
+      }
     },
     {
       "id": "shiroto-041",
@@ -684,7 +1075,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "6i1i",
+          "8i1i",
+          "3a2a",
+          "1a2a",
+          "L*2c",
+          "2a3a",
+          "2c2b+",
+          "3a4a",
+          "2b3b",
+          "4a5a",
+          "3b4b",
+          "5a6a",
+          "4b5b",
+          "6a7a",
+          "5b6b",
+          "7a8a",
+          "6b7b",
+          "8a9b",
+          "7b8b"
+        ]
+      }
     },
     {
       "id": "shiroto-042",
@@ -702,7 +1118,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "shiroto-043",
@@ -720,7 +1139,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "P*8b",
+          "8a8b",
+          "5c7a",
+          "8b9a",
+          "P*9b",
+          "9a8a",
+          "6d7b+"
+        ]
+      }
     },
     {
       "id": "shiroto-044",
@@ -738,7 +1170,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "1c2b",
+          "1a2b",
+          "N*1d",
+          "2d1d",
+          "5c5b+",
+          "N*4b",
+          "5b4b",
+          "2b1a",
+          "P*1b",
+          "1d1b",
+          "4b1b",
+          "1a1b",
+          "P*1c",
+          "2a1c",
+          "2e1c+",
+          "1b1a",
+          "R*1b",
+          "1a2a",
+          "1b2b+"
+        ]
+      }
     },
     {
       "id": "shiroto-045",
@@ -756,7 +1213,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "9d8b+",
+          "8c8b",
+          "P*9b",
+          "8b9b",
+          "8d9b+",
+          "9a9b",
+          "R*8b",
+          "9b9c",
+          "8b8d+",
+          "9c9b",
+          "8d8b"
+        ]
+      }
     },
     {
       "id": "shiroto-046",
@@ -774,7 +1248,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "7c7b+",
+          "8b9a",
+          "7b6a",
+          "9a8b",
+          "6d7b+",
+          "8b9b",
+          "6a8a"
+        ]
+      }
     },
     {
       "id": "shiroto-047",
@@ -792,7 +1279,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "9a9b+",
+          "1b2c",
+          "9b2b",
+          "2c3d",
+          "2b3c",
+          "3d4e",
+          "3c4d",
+          "4e5f",
+          "4d5e",
+          "5f6g",
+          "5e6f",
+          "6g7h",
+          "5i6i",
+          "7h8i",
+          "6i7i",
+          "8i7i",
+          "B*8h",
+          "7i8i",
+          "6f6i",
+          "G*7i",
+          "6i7i"
+        ]
+      }
     },
     {
       "id": "shiroto-048",
@@ -810,7 +1324,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "L*5i",
+          "5a6a",
+          "1b5b",
+          "6a7a",
+          "L*7c",
+          "7a8a",
+          "7c7b+",
+          "8a9b",
+          "7b7c",
+          "9b9c",
+          "5b8b",
+          "9c9d",
+          "8b8c",
+          "9d9e",
+          "9g9f",
+          "9e9f",
+          "8c8g",
+          "9f9e",
+          "P*9f",
+          "9e9d",
+          "8g8c"
+        ]
+      }
     },
     {
       "id": "shiroto-049",
@@ -828,7 +1369,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "L*1c"
+        ]
+      }
     },
     {
       "id": "shiroto-050",
@@ -846,7 +1394,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "9h9i",
+          "7i8h",
+          "7f9h",
+          "8h7h",
+          "9h8i",
+          "7h8g",
+          "9i9g",
+          "8g9g",
+          "9c7e+",
+          "9g8g",
+          "7e8f"
+        ]
+      }
     },
     {
       "id": "shiroto-051",
@@ -864,7 +1429,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "2c3b+",
+          "2a3c",
+          "1b2c+",
+          "3a2c",
+          "S*2b",
+          "1c1b",
+          "3b2a"
+        ]
+      }
     },
     {
       "id": "shiroto-052",
@@ -882,7 +1460,30 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "8f4b+",
+          "5a6b",
+          "9g5c+",
+          "6b7c",
+          "5c6d",
+          "7c8d",
+          "6d7e",
+          "8d7c",
+          "4b6d",
+          "7c6b",
+          "N*7d",
+          "6b7a",
+          "7e9c",
+          "7b8b",
+          "6d8b",
+          "9a8b",
+          "9c8b"
+        ]
+      }
     },
     {
       "id": "shiroto-053",
@@ -900,7 +1501,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "5e4c",
+          "4a4c",
+          "P*5b",
+          "5a4a",
+          "2b3a+",
+          "2a3a",
+          "P*4b",
+          "3a4b",
+          "5d4b+",
+          "4c4b",
+          "G*3a",
+          "4a3a",
+          "2d3b+"
+        ]
+      }
     },
     {
       "id": "shiroto-054",
@@ -918,7 +1538,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "R*4a",
+          "2b3a",
+          "G*1b"
+        ]
+      }
     },
     {
       "id": "shiroto-055",
@@ -936,7 +1565,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "B*6d",
+          "5b5c",
+          "6d5c+",
+          "3a2b",
+          "N*3d"
+        ]
+      }
     },
     {
       "id": "shiroto-056",
@@ -954,7 +1594,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "R*1d",
+          "2b1c",
+          "R*2b"
+        ]
+      }
     },
     {
       "id": "shiroto-057",
@@ -972,7 +1621,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "6b5b+",
+          "5a5b",
+          "6c6a+",
+          "R*5a",
+          "4d5b+",
+          "4a3a",
+          "6a5a"
+        ]
+      }
     },
     {
       "id": "shiroto-058",
@@ -990,7 +1652,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "6e4e",
+          "4d5c",
+          "4e4c",
+          "5c6d",
+          "8c6e+",
+          "6g6e",
+          "4c6c",
+          "6d5e",
+          "6c6e",
+          "5e4d",
+          "6e4e",
+          "4d5c",
+          "R*4c",
+          "5c5b",
+          "4c4a+",
+          "5b5c",
+          "4a4c",
+          "5c6d",
+          "4c6c"
+        ]
+      }
     },
     {
       "id": "shiroto-059",
@@ -1008,7 +1695,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "3e2c",
+          "1a1b",
+          "N*2d"
+        ]
+      }
     },
     {
       "id": "shiroto-060",
@@ -1026,7 +1722,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "4h5h",
+          "5i4i",
+          "5h4h",
+          "4i3i",
+          "4h3h",
+          "3i4i",
+          "6h4h",
+          "4i5i",
+          "3h3i",
+          "S*4i",
+          "3i4i"
+        ]
+      }
     },
     {
       "id": "shiroto-061",
@@ -1044,7 +1757,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "8c9b",
+          "8a9c",
+          "6c9c+"
+        ]
+      }
     },
     {
       "id": "shiroto-062",
@@ -1062,7 +1784,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "7e7b+",
+          "6c6d",
+          "7a8b+",
+          "6d5c",
+          "4e5d",
+          "5c5d",
+          "6f5e",
+          "5d5c",
+          "8b6d"
+        ]
+      }
     },
     {
       "id": "shiroto-063",
@@ -1080,7 +1817,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "9c8b+",
+          "9b8b",
+          "S*8c",
+          "8b8a",
+          "6a7b+",
+          "8a9a",
+          "7b8b",
+          "7a8b",
+          "P*9b",
+          "9a8a",
+          "6d7b+"
+        ]
+      }
     },
     {
       "id": "shiroto-064",
@@ -1098,7 +1852,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "B*4d",
+          "2b1c",
+          "B*2b"
+        ]
+      }
     },
     {
       "id": "shiroto-065",
@@ -1116,7 +1879,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "3e1e",
+          "1f1e",
+          "5c1c+",
+          "1b1c",
+          "4d3c+",
+          "3b3c",
+          "6b2f+",
+          "1e1d",
+          "2f2e",
+          "1d2c",
+          "2e2d",
+          "2c1b",
+          "2d1c",
+          "1b1c",
+          "L*1e",
+          "R*1d",
+          "1a2b",
+          "1c1b",
+          "1e1d",
+          "R*1c",
+          "R*1a"
+        ]
+      }
     },
     {
       "id": "shiroto-066",
@@ -1134,7 +1924,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "6d8f",
+          "8e8f",
+          "P*9f",
+          "8f9f",
+          "7f9f",
+          "9e9f",
+          "7h8g",
+          "9f8e",
+          "R*8f",
+          "8e7e",
+          "8g7f"
+        ]
+      }
     },
     {
       "id": "shiroto-067",
@@ -1152,7 +1959,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "shiroto-068",
@@ -1170,7 +1980,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "S*6e",
+          "6d6e",
+          "G*6d",
+          "5c6d",
+          "7b5b+",
+          "G*5c",
+          "3b4c+"
+        ]
+      }
     },
     {
       "id": "shiroto-069",
@@ -1188,7 +2011,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "3e2e",
+          "1e2e",
+          "G*3e",
+          "2e1e",
+          "1c1d",
+          "1e1d",
+          "G*2d",
+          "1d1e",
+          "2d2e"
+        ]
+      }
     },
     {
       "id": "shiroto-070",
@@ -1206,7 +2044,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "5c4d+",
+          "5e4d",
+          "3c6c",
+          "5d5e",
+          "6c6d"
+        ]
+      }
     },
     {
       "id": "shiroto-071",
@@ -1224,7 +2073,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "7e6d",
+          "5e6d",
+          "9c6c+",
+          "6d5e",
+          "4c5d",
+          "4e5d",
+          "6c5d"
+        ]
+      }
     },
     {
       "id": "shiroto-072",
@@ -1242,7 +2104,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "4c3a+",
+          "2b3a",
+          "5c3c",
+          "3b4a",
+          "3c3a",
+          "4a5b",
+          "R*5c",
+          "5b6b",
+          "3a7a"
+        ]
+      }
     },
     {
       "id": "shiroto-073",
@@ -1260,7 +2137,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "7a6a",
+          "5b6a",
+          "N*4c"
+        ]
+      }
     },
     {
       "id": "shiroto-074",
@@ -1278,7 +2164,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "2g1h",
+          "2i1h",
+          "5g1g",
+          "1h2i",
+          "1g1i",
+          "2i3h",
+          "2c2g+",
+          "3h4h",
+          "2g3g"
+        ]
+      }
     },
     {
       "id": "shiroto-075",
@@ -1296,7 +2197,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "4b3c+",
+          "3b2b",
+          "1c2a+",
+          "1a2a",
+          "2d3b+",
+          "2b3b",
+          "3c1a"
+        ]
+      }
     },
     {
       "id": "shiroto-076",
@@ -1314,7 +2228,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "3i4h",
+          "4f4h+",
+          "B*4i",
+          "4h4i",
+          "6c6g+",
+          "5e6g",
+          "3h4g"
+        ]
+      }
     },
     {
       "id": "shiroto-077",
@@ -1332,7 +2259,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "S*7b",
+          "6c7b",
+          "4a5a",
+          "6a5a",
+          "4b4a+",
+          "5a6a",
+          "4a5a",
+          "6a5a",
+          "4d4a+",
+          "5a6a",
+          "4a5a",
+          "6a5a",
+          "5e3c+",
+          "G*4b",
+          "S*5b"
+        ]
+      }
     },
     {
       "id": "shiroto-078",
@@ -1350,7 +2298,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "3c4c+",
+          "6d4b",
+          "4c4b"
+        ]
+      }
     },
     {
       "id": "shiroto-079",
@@ -1368,7 +2325,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "R*3i",
+          "3h3i",
+          "R*1i",
+          "2i3h",
+          "1i3i",
+          "3h2g",
+          "S*3f",
+          "2g1f",
+          "G*2f",
+          "1f2f",
+          "8d6b+",
+          "2f1f",
+          "6b5b",
+          "R*4c",
+          "5b4c",
+          "G*3d",
+          "4c3d",
+          "1f2f",
+          "R*1f"
+        ]
+      }
     },
     {
       "id": "shiroto-080",
@@ -1386,7 +2368,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "8g9f"
+        ]
+      }
     },
     {
       "id": "shiroto-081",
@@ -1404,7 +2393,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "N*8e",
+          "8d8e",
+          "8c9d",
+          "9c8b",
+          "9d8c+",
+          "8e8c",
+          "9b8c+",
+          "8b8c",
+          "4c6a",
+          "S*7b",
+          "P*8d",
+          "8c7c",
+          "R*8c",
+          "7b8c",
+          "6a8c+"
+        ]
+      }
     },
     {
       "id": "shiroto-082",
@@ -1422,7 +2432,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "7f5d",
+          "6d5d",
+          "9f6c+",
+          "8a9a",
+          "8i9i",
+          "B*9c",
+          "9i9c",
+          "8d9c",
+          "B*7c",
+          "R*8b",
+          "8c8b",
+          "9c8b",
+          "R*8a",
+          "9a9b",
+          "8a8b+"
+        ]
+      }
     },
     {
       "id": "shiroto-083",
@@ -1440,7 +2471,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "6d6c+",
+          "5c6c",
+          "6g4e",
+          "6c7d",
+          "B*4g",
+          "7d8d",
+          "6a8a+",
+          "P*8b",
+          "8a8b",
+          "8d9d",
+          "4e7b+",
+          "9d9e",
+          "7g8f"
+        ]
+      }
     },
     {
       "id": "shiroto-084",
@@ -1458,7 +2508,46 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 33,
+        "pv": [
+          "9h6h",
+          "6i7i",
+          "6h7h",
+          "7i6i",
+          "1h6h",
+          "6i5i",
+          "5g5h",
+          "5i4i",
+          "7h7i",
+          "4i3h",
+          "5h4h",
+          "3h2g",
+          "7i2i",
+          "2g1g",
+          "1i2h",
+          "1g2f",
+          "2h3g",
+          "2f1e",
+          "3g2f",
+          "1e1d",
+          "2i1i",
+          "P*1h",
+          "1i1h",
+          "1d2c",
+          "6h6c+",
+          "5b6c",
+          "B*1b",
+          "2c2b",
+          "P*2c",
+          "2b1a",
+          "1b2a+",
+          "1a2a",
+          "N*3c"
+        ]
+      }
     },
     {
       "id": "shiroto-085",
@@ -1476,7 +2565,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "9i9a+",
+          "1a2b",
+          "9a2a",
+          "2b3c",
+          "8g3b+",
+          "3c4d",
+          "3b5d",
+          "4d3d",
+          "2a3b",
+          "3d2e",
+          "5d3f",
+          "2e1e",
+          "3b3e",
+          "2d2e",
+          "3e2e"
+        ]
+      }
     },
     {
       "id": "shiroto-086",
@@ -1494,7 +2604,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "9e7g",
+          "2b9b",
+          "9a9b+"
+        ]
+      }
     },
     {
       "id": "shiroto-087",
@@ -1512,7 +2631,38 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "9h8g",
+          "9f8g",
+          "7d7g",
+          "8g9h",
+          "7g9g",
+          "9h8i",
+          "6i7i",
+          "8i7i",
+          "9g9i",
+          "7i6h",
+          "9i6i",
+          "6h7g",
+          "6i6g",
+          "7g8f",
+          "N*7h",
+          "8f7e",
+          "6g6f",
+          "7e7d",
+          "S*7e",
+          "7d7c",
+          "6f6d",
+          "7c8b",
+          "9d8c",
+          "8b9c",
+          "6d8d"
+        ]
+      }
     },
     {
       "id": "shiroto-088",
@@ -1530,7 +2680,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "shiroto-089",
@@ -1548,7 +2701,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "6f5f",
+          "5c5f",
+          "9c4h+"
+        ]
+      }
     },
     {
       "id": "shiroto-090",
@@ -1566,7 +2728,38 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "4g2e",
+          "2b2e",
+          "3e6e",
+          "5f6e",
+          "N*5c",
+          "6a5a",
+          "3g1e",
+          "R*4b",
+          "5c4a+",
+          "5a6a",
+          "4a5a",
+          "6a5a",
+          "4d5b+",
+          "5a5b",
+          "1e4b+",
+          "5b6c",
+          "7c6d+",
+          "6e6d",
+          "4b6d",
+          "6c5b",
+          "4f4b+",
+          "5b6a",
+          "R*4a",
+          "B*5a",
+          "4a5a+"
+        ]
+      }
     },
     {
       "id": "shiroto-091",
@@ -1584,7 +2777,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "shiroto-092",
@@ -1602,7 +2798,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "R*7c",
+          "7g8h",
+          "9h8i",
+          "8h7i",
+          "7h2c+",
+          "6h7g",
+          "7c7g+",
+          "8f7h+",
+          "2c7h",
+          "6f7h+",
+          "7g7h"
+        ]
+      }
     },
     {
       "id": "shiroto-093",
@@ -1620,7 +2833,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-094",
@@ -1638,7 +2854,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-095",
@@ -1656,7 +2875,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-096",
@@ -1674,7 +2896,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-097",
@@ -1692,7 +2917,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-098",
@@ -1710,7 +2938,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-099",
@@ -1728,7 +2959,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-100",
@@ -1746,7 +2980,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "hisshi"
+      }
     },
     {
       "id": "shiroto-004",
@@ -1764,7 +3001,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "shiroto-003",
@@ -1782,7 +3022,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     },
     {
       "id": "shiroto-009",
@@ -1800,7 +3043,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行（?残のため対象外）",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "skipped"
+      }
     }
   ]
 }

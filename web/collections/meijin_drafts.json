@@ -18,7 +18,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*6b"
+        ]
+      }
     },
     {
       "id": "meijin-002",
@@ -36,7 +43,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "6b7c+",
+          "8c9c",
+          "L*9d"
+        ]
+      }
     },
     {
       "id": "meijin-003",
@@ -54,7 +70,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "5f4e",
+          "8a9b",
+          "G*8c",
+          "8b8c",
+          "7c8c"
+        ]
+      }
     },
     {
       "id": "meijin-004",
@@ -72,7 +99,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "4c3b",
+          "3c3b",
+          "6e3b",
+          "2b3b",
+          "5c4b",
+          "3b2a",
+          "S*3b",
+          "2a1b",
+          "1d2c"
+        ]
+      }
     },
     {
       "id": "meijin-005",
@@ -90,7 +132,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "B*4d",
+          "6b6a",
+          "S*6b",
+          "6a5b",
+          "5d5c+",
+          "5b4a",
+          "5c4b",
+          "4a4b",
+          "3g1e",
+          "P*2d",
+          "1e2d",
+          "4b3a",
+          "N*2c",
+          "3a2a",
+          "4d1a+",
+          "2a3b",
+          "2d3c+",
+          "3b4a",
+          "6b5a+"
+        ]
+      }
     },
     {
       "id": "meijin-006",
@@ -108,7 +175,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "7b6c+",
+          "5c4c",
+          "B*5d"
+        ]
+      }
     },
     {
       "id": "meijin-007",
@@ -126,7 +202,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "6c7b",
+          "8c9b",
+          "S*8c",
+          "9b9c",
+          "8c9d",
+          "9c9d",
+          "R*9g",
+          "S*9f",
+          "9g9f",
+          "9d8e",
+          "9f8f",
+          "8e7d",
+          "R*7e"
+        ]
+      }
     },
     {
       "id": "meijin-008",
@@ -144,7 +239,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "B*2c"
+        ]
+      }
     },
     {
       "id": "meijin-009",
@@ -162,7 +264,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "3c3b+",
+          "2b3b",
+          "G*4b",
+          "3b2a",
+          "G*3b"
+        ]
+      }
     },
     {
       "id": "meijin-010",
@@ -180,7 +293,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "meijin-011",
@@ -198,7 +314,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "4a8a",
+          "8c7c",
+          "8a7a",
+          "7c6c",
+          "G*6d"
+        ]
+      }
     },
     {
       "id": "meijin-012",
@@ -216,7 +343,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*8c"
+        ]
+      }
     },
     {
       "id": "meijin-013",
@@ -234,7 +368,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "R*8a",
+          "8b9c",
+          "G*8c",
+          "9c9d",
+          "8c8d"
+        ]
+      }
     },
     {
       "id": "meijin-014",
@@ -252,7 +397,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "G*5c",
+          "5b5a",
+          "B*7c",
+          "6a6b",
+          "7c6b+"
+        ]
+      }
     },
     {
       "id": "meijin-015",
@@ -270,7 +426,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6c7b",
+          "7a7b",
+          "S*8c",
+          "7b6a",
+          "G*6b"
+        ]
+      }
     },
     {
       "id": "meijin-016",
@@ -288,7 +455,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "9e9d",
+          "9c9b",
+          "5d6e",
+          "8b8c",
+          "6e8c"
+        ]
+      }
     },
     {
       "id": "meijin-017",
@@ -306,7 +484,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "G*9b",
+          "8b7a",
+          "6c7c",
+          "7a6a",
+          "S*6b"
+        ]
+      }
     },
     {
       "id": "meijin-018",
@@ -324,7 +513,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "3c3b+",
+          "2b1b",
+          "G*2b"
+        ]
+      }
     },
     {
       "id": "meijin-019",
@@ -342,7 +540,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*2b"
+        ]
+      }
     },
     {
       "id": "meijin-020",
@@ -360,7 +565,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "B*4c",
+          "3b3c",
+          "B*2b",
+          "3c2c",
+          "G*2d",
+          "2c1b",
+          "2b1c+"
+        ]
+      }
     },
     {
       "id": "meijin-021",
@@ -378,7 +596,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "5d7b+",
+          "6a5b",
+          "G*4c"
+        ]
+      }
     },
     {
       "id": "meijin-022",
@@ -396,7 +623,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "4e4c+",
+          "5b4c",
+          "5e4c+",
+          "4b4c",
+          "3e3c"
+        ]
+      }
     },
     {
       "id": "meijin-023",
@@ -414,7 +652,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "5a4a+"
+        ]
+      }
     },
     {
       "id": "meijin-024",
@@ -432,7 +677,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*2d"
+        ]
+      }
     },
     {
       "id": "meijin-025",
@@ -450,7 +702,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "4d3c",
+          "2b3c",
+          "6e3b+",
+          "3c2d",
+          "2f2e",
+          "2d1c",
+          "S*1d"
+        ]
+      }
     },
     {
       "id": "meijin-026",
@@ -468,7 +733,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "G*1c",
+          "1d2d",
+          "S*3c"
+        ]
+      }
     },
     {
       "id": "meijin-027",
@@ -486,7 +760,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "L*2b"
+        ]
+      }
     },
     {
       "id": "meijin-028",
@@ -504,7 +785,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "5d4c+",
+          "1d1c",
+          "2f1g",
+          "2e1f",
+          "1g1f",
+          "3b1d",
+          "1f1d"
+        ]
+      }
     },
     {
       "id": "meijin-029",
@@ -522,7 +816,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "3c2d+"
+        ]
+      }
     },
     {
       "id": "meijin-030",
@@ -540,7 +841,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "4h4i"
+        ]
+      }
     },
     {
       "id": "meijin-031",
@@ -558,7 +866,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*1e"
+        ]
+      }
     },
     {
       "id": "meijin-032",
@@ -576,7 +891,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "N*2e"
+        ]
+      }
     },
     {
       "id": "meijin-033",
@@ -594,7 +916,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "3b4c+",
+          "3c2b",
+          "5e4d",
+          "2a3c",
+          "6a3a+",
+          "2b3a",
+          "4c4b",
+          "3a4b",
+          "S*4c",
+          "4b5a",
+          "G*4b",
+          "5a6a",
+          "4b5b"
+        ]
+      }
     },
     {
       "id": "meijin-034",
@@ -612,7 +953,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "9a7c+",
+          "8d7c",
+          "7g9e",
+          "9d9e",
+          "N*8e",
+          "7c8d",
+          "G*9d",
+          "8d9d",
+          "4a9a",
+          "G*9b",
+          "9a9b",
+          "9d8d",
+          "G*9d"
+        ]
+      }
     },
     {
       "id": "meijin-035",
@@ -630,7 +990,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "2c2b+",
+          "2a2b",
+          "G*3b"
+        ]
+      }
     },
     {
       "id": "meijin-036",
@@ -648,7 +1017,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "L*1b"
+        ]
+      }
     },
     {
       "id": "meijin-037",
@@ -666,7 +1042,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*3d"
+        ]
+      }
     },
     {
       "id": "meijin-038",
@@ -684,7 +1067,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*5d"
+        ]
+      }
     },
     {
       "id": "meijin-039",
@@ -702,7 +1092,54 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 41,
+        "pv": [
+          "B*9c",
+          "8d9c",
+          "8a9b",
+          "9c9b",
+          "L*9d",
+          "8b9d",
+          "L*9c",
+          "9b8b",
+          "G*9b",
+          "8b7b",
+          "N*6d",
+          "7b6a",
+          "6d5b+",
+          "6a5b",
+          "N*6d",
+          "5b4a",
+          "G*5b",
+          "4a3a",
+          "5b4b",
+          "3a4b",
+          "S*4c",
+          "4b5c",
+          "4c5b",
+          "B*4c",
+          "2c4c",
+          "5c6d",
+          "4c6c",
+          "6d5e",
+          "6c6f",
+          "5e4e",
+          "6f4f",
+          "4e3d",
+          "4f3e",
+          "3d2c",
+          "1e2d",
+          "2c2b",
+          "3e3c",
+          "2b2a",
+          "P*2b",
+          "2a1b",
+          "B*2c"
+        ]
+      }
     },
     {
       "id": "meijin-040",
@@ -720,7 +1157,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "6c5c",
+          "9b6b",
+          "G*7b"
+        ]
+      }
     },
     {
       "id": "meijin-041",
@@ -738,7 +1184,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "B*7b"
+        ]
+      }
     },
     {
       "id": "meijin-042",
@@ -756,7 +1209,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "5b4b+"
+        ]
+      }
     },
     {
       "id": "meijin-043",
@@ -774,7 +1234,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "B*2e",
+          "3b3d",
+          "2e3d",
+          "4c3d",
+          "G*2d",
+          "3d4c",
+          "B*3d",
+          "4c3b",
+          "R*3a"
+        ]
+      }
     },
     {
       "id": "meijin-044",
@@ -792,7 +1267,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "B*4a",
+          "7d8d",
+          "R*8b",
+          "8d9e",
+          "G*9f"
+        ]
+      }
     },
     {
       "id": "meijin-045",
@@ -810,7 +1296,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "B*2f",
+          "3e2e",
+          "4d2d",
+          "2e1f",
+          "G*2g",
+          "1f2g",
+          "2f5c+",
+          "2g3g",
+          "5c2f",
+          "3g2h",
+          "G*2i",
+          "2h2i",
+          "2f1g",
+          "P*2e",
+          "2d2e",
+          "G*2f",
+          "2e2f",
+          "G*2g",
+          "2f2g",
+          "2i1i",
+          "G*1h"
+        ]
+      }
     },
     {
       "id": "meijin-046",
@@ -828,7 +1341,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "6e4g",
+          "2e3d",
+          "4g5f",
+          "3d2e",
+          "S*3f",
+          "2e3f",
+          "4c4e+",
+          "3f2e",
+          "G*3f"
+        ]
+      }
     },
     {
       "id": "meijin-047",
@@ -846,7 +1374,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "S*5c",
+          "5b4c",
+          "G*4d",
+          "4c3b",
+          "4d3c",
+          "3b2a",
+          "8b8a+",
+          "6b6a",
+          "8a6a"
+        ]
+      }
     },
     {
       "id": "meijin-048",
@@ -864,7 +1407,40 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "B*7c",
+          "8b7c",
+          "N*8e",
+          "8d8e",
+          "S*8d",
+          "7c8d",
+          "9a8a+",
+          "8d7c",
+          "G*8d",
+          "7c6d",
+          "8d7d",
+          "6d5d",
+          "P*5e",
+          "4f5e",
+          "4c4d",
+          "5d4d",
+          "8a4a",
+          "4d3c",
+          "4a4c",
+          "3c2b",
+          "N*1d",
+          "2b1b",
+          "4c1c",
+          "1b1c",
+          "G*2d",
+          "1c1b",
+          "2d2c"
+        ]
+      }
     },
     {
       "id": "meijin-049",
@@ -882,7 +1458,30 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "S*7a",
+          "6b5a",
+          "S*4b",
+          "5b4b",
+          "3c4b+",
+          "5a4b",
+          "8b7b",
+          "3f7b",
+          "G*3c",
+          "4b5b",
+          "N*4d",
+          "5b6c",
+          "5e6d",
+          "6c6d",
+          "G*6e",
+          "6d6c",
+          "S*5b"
+        ]
+      }
     },
     {
       "id": "meijin-050",
@@ -900,7 +1499,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "N*2d",
+          "2c2d",
+          "5c4b+",
+          "3b2b",
+          "G*1b",
+          "1a1b",
+          "4b3b",
+          "2b3b",
+          "1c1b+",
+          "3b4c",
+          "1b4b",
+          "4c5d",
+          "G*5e",
+          "5d6c",
+          "G*5c"
+        ]
+      }
     },
     {
       "id": "meijin-051",
@@ -918,7 +1538,30 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "9a7a+",
+          "6a7a",
+          "G*7b",
+          "7a7b",
+          "G*8c",
+          "7c8c",
+          "S*9b",
+          "8c7c",
+          "G*8c",
+          "7b8c",
+          "9b8c+",
+          "7c8c",
+          "G*8b",
+          "8c9c",
+          "8b9b",
+          "9c8c",
+          "3b8b"
+        ]
+      }
     },
     {
       "id": "meijin-052",
@@ -936,7 +1579,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "4b4a+",
+          "3a4a",
+          "4c4b+",
+          "5a4b",
+          "G*4c",
+          "4b3a",
+          "G*4b",
+          "3c4b",
+          "3e2c+",
+          "2a3c",
+          "2c3b",
+          "4a3b",
+          "4c3b",
+          "3a3b",
+          "B*1d",
+          "3b2a",
+          "G*3b",
+          "2a1a",
+          "1e2c"
+        ]
+      }
     },
     {
       "id": "meijin-053",
@@ -954,7 +1622,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "6a7a",
+          "8b9b",
+          "N*8d",
+          "8i8d+",
+          "P*9c",
+          "8d9c",
+          "7a9c",
+          "9b9c",
+          "9g8e",
+          "9c8b",
+          "6b7a",
+          "8b9b",
+          "R*9c"
+        ]
+      }
     },
     {
       "id": "meijin-054",
@@ -972,7 +1659,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "6d3a",
+          "2b3a",
+          "7d7e",
+          "3a2b",
+          "7e6f",
+          "B*3c",
+          "3d3c+",
+          "3b3c",
+          "R*3b",
+          "2b2a",
+          "1b1a+",
+          "2a3b",
+          "4i4b+",
+          "3b2b",
+          "B*3a"
+        ]
+      }
     },
     {
       "id": "meijin-055",
@@ -990,7 +1698,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "2g1f"
+        ]
+      }
     },
     {
       "id": "meijin-056",
@@ -1008,7 +1723,38 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "1a3c",
+          "3b3c",
+          "P*2e",
+          "2d3e",
+          "3a3c",
+          "3e4f",
+          "3c3f",
+          "4f5e",
+          "3f5f",
+          "5e6d",
+          "5f5d",
+          "6d7c",
+          "5d5c",
+          "7c8d",
+          "5c8c",
+          "8d9e",
+          "P*9f",
+          "9e9d",
+          "9h8f",
+          "7e8f",
+          "9f9e",
+          "9d9e",
+          "8c8f+",
+          "9e8f",
+          "G*9f"
+        ]
+      }
     },
     {
       "id": "meijin-057",
@@ -1026,7 +1772,40 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "5c4a+",
+          "4b4a",
+          "1h1a",
+          "N*3a",
+          "P*4b",
+          "4a5a",
+          "1a3a+",
+          "5a6b",
+          "6d6c+",
+          "6b6c",
+          "3a3c",
+          "P*4c",
+          "3c4c",
+          "6c7b",
+          "5d5c+",
+          "7b8b",
+          "4e4f",
+          "8b7a",
+          "P*7b",
+          "7a8a",
+          "N*7c",
+          "8a8b",
+          "7c6a+",
+          "8b7b",
+          "5c6b",
+          "7b8a",
+          "6a7a"
+        ]
+      }
     },
     {
       "id": "meijin-058",
@@ -1044,7 +1823,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "6b5c+",
+          "5b5c",
+          "6a6c+",
+          "5c4b",
+          "6c4c",
+          "4b3a",
+          "4c3c",
+          "4a3b",
+          "2i2b+",
+          "3a4a",
+          "2b3b",
+          "4a5b",
+          "G*6b"
+        ]
+      }
     },
     {
       "id": "meijin-059",
@@ -1062,7 +1860,40 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "4e5d",
+          "5c5d",
+          "G*5e",
+          "5d5e",
+          "7i6g",
+          "5e5f",
+          "B*2i",
+          "5f6g",
+          "2a2g+",
+          "N*5g",
+          "N*5i",
+          "6g7g",
+          "8f8g",
+          "9f8g",
+          "2g5g",
+          "7g8f",
+          "5g8g",
+          "8f9e",
+          "8g9g",
+          "S*9f",
+          "N*8g",
+          "9e8e",
+          "9g9f",
+          "8e9f",
+          "S*9g",
+          "9f8e",
+          "B*9f"
+        ]
+      }
     },
     {
       "id": "meijin-060",
@@ -1080,7 +1911,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "1g1f",
+          "1d2c",
+          "1f1c+",
+          "2c3c",
+          "1b2b+",
+          "3c4c",
+          "G*4b"
+        ]
+      }
     },
     {
       "id": "meijin-061",
@@ -1098,7 +1942,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6a5b",
+          "5a5b",
+          "B*4a",
+          "5b5a",
+          "7b6a+"
+        ]
+      }
     },
     {
       "id": "meijin-062",
@@ -1116,7 +1971,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "9e8d",
+          "9d8d",
+          "B*9f",
+          "7d8c",
+          "B*5f",
+          "G*7d",
+          "5f7d",
+          "7c7d",
+          "9b7b+",
+          "8c9d",
+          "G*9e",
+          "8d9e",
+          "7b7d",
+          "G*8d",
+          "1e9e",
+          "9d9e",
+          "G*8e",
+          "9e9f",
+          "7d7f",
+          "R*8f",
+          "7f8f"
+        ]
+      }
     },
     {
       "id": "meijin-063",
@@ -1134,7 +2016,20 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "R*8e",
+          "8c7c",
+          "N*6e",
+          "7c6b",
+          "S*5c",
+          "6b5a",
+          "S*5b"
+        ]
+      }
     },
     {
       "id": "meijin-064",
@@ -1152,7 +2047,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "B*5e",
+          "3b3c",
+          "1b2a+",
+          "1a2a",
+          "S*3b",
+          "2a1a",
+          "R*2a",
+          "1a1b",
+          "2d2c+",
+          "3a2c",
+          "2a2c+",
+          "1b1a",
+          "G*1b"
+        ]
+      }
     },
     {
       "id": "meijin-065",
@@ -1170,7 +2084,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6a6b",
+          "4d4b",
+          "6b4b",
+          "1b1a",
+          "S*1b"
+        ]
+      }
     },
     {
       "id": "meijin-066",
@@ -1188,7 +2113,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "meijin-067",
@@ -1206,7 +2134,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "N*5c",
+          "5g5c+",
+          "P*4b",
+          "5c4b",
+          "4c4b+",
+          "4a4b",
+          "N*5d",
+          "4b3b",
+          "R*4b",
+          "3b2a",
+          "4b1b+"
+        ]
+      }
     },
     {
       "id": "meijin-068",
@@ -1224,7 +2169,38 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "3e4c",
+          "5a4a",
+          "G*3a",
+          "1a3a",
+          "S*3b",
+          "4a3b",
+          "4c3a+",
+          "3b3c",
+          "R*4c",
+          "3c2b",
+          "4c4b+",
+          "2b1c",
+          "4b1b",
+          "1c1b",
+          "3f2d",
+          "1b1c",
+          "2d1b+",
+          "1c1b",
+          "S*2a",
+          "1b1a",
+          "G*2b",
+          "1a2b",
+          "3a3b",
+          "2b1a",
+          "G*2b"
+        ]
+      }
     },
     {
       "id": "meijin-069",
@@ -1242,7 +2218,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "R*8d"
+        ]
+      }
     },
     {
       "id": "meijin-070",
@@ -1260,7 +2243,22 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "G*6f",
+          "7e8d",
+          "L*8e",
+          "8d9c",
+          "G*8d",
+          "9c9b",
+          "8d8c",
+          "9b8a",
+          "8c8b"
+        ]
+      }
     },
     {
       "id": "meijin-071",
@@ -1278,7 +2276,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "7i6i",
+          "7a6c",
+          "6i6c+"
+        ]
+      }
     },
     {
       "id": "meijin-072",
@@ -1296,7 +2303,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "P*8c",
+          "8d8c",
+          "7g7b",
+          "8b8a",
+          "7b7c+",
+          "P*7b",
+          "6c7b+",
+          "8a9a",
+          "P*9b",
+          "9a9b",
+          "7b8c",
+          "9b8a",
+          "R*7a"
+        ]
+      }
     },
     {
       "id": "meijin-073",
@@ -1314,7 +2340,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "meijin-074",
@@ -1332,7 +2361,30 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "2c2a+",
+          "2h2a+",
+          "P*1b",
+          "2a1b",
+          "1c1b",
+          "1a1b",
+          "P*1c",
+          "1b1c",
+          "R*1a",
+          "1c2b",
+          "1a3a+",
+          "2b1b",
+          "N*2d",
+          "1b2c",
+          "3a2a",
+          "2c1c",
+          "2a1b"
+        ]
+      }
     },
     {
       "id": "meijin-075",
@@ -1350,7 +2402,32 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "S*1c",
+          "1b1c",
+          "N*2e",
+          "3d2e",
+          "G*2c",
+          "2b2c",
+          "4a2c",
+          "1c2c",
+          "3c3b",
+          "2c2b",
+          "4c3c",
+          "2b2a",
+          "3c2c",
+          "1a2b",
+          "4e3c",
+          "2a1a",
+          "P*1b",
+          "2b1b",
+          "2c2a"
+        ]
+      }
     },
     {
       "id": "meijin-076",
@@ -1368,7 +2445,36 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "N*1c",
+          "1b1c",
+          "B*1b",
+          "2a1b",
+          "2d2c+",
+          "1a2c",
+          "N*2d",
+          "1b2b",
+          "B*1a",
+          "2b1a",
+          "3c3a",
+          "B*2a",
+          "P*1b",
+          "1a2b",
+          "2d3b+",
+          "2a3b",
+          "3a1a+",
+          "2b3c",
+          "P*3d",
+          "3c4b",
+          "1a5a",
+          "4b5a",
+          "G*5b"
+        ]
+      }
     },
     {
       "id": "meijin-077",
@@ -1386,7 +2492,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "3d3c",
+          "2c2b",
+          "3c3b+",
+          "2b1c",
+          "4e4f",
+          "1c1b",
+          "P*1c",
+          "1b1a",
+          "4f5e",
+          "5c4d",
+          "5e4d",
+          "2a2b",
+          "G*1b"
+        ]
+      }
     },
     {
       "id": "meijin-078",
@@ -1404,7 +2529,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "P*2b",
+          "2a2b",
+          "4c3c",
+          "2b2a",
+          "3f5d",
+          "4d5d",
+          "3c2b",
+          "2a2b",
+          "1e3c",
+          "2b3b",
+          "3c4b+",
+          "3b2a",
+          "P*2b",
+          "2a2b",
+          "3d3c+",
+          "2b2a",
+          "4b3b",
+          "3a3b",
+          "P*2b",
+          "2a3a",
+          "4h4b+"
+        ]
+      }
     },
     {
       "id": "meijin-079",
@@ -1422,7 +2574,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "meijin-080",
@@ -1440,7 +2595,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "3b2b",
+          "1b2b",
+          "2d2c",
+          "2b1a",
+          "P*1b",
+          "1a1b",
+          "N*2d",
+          "1b1a",
+          "2c2b+",
+          "2a2b",
+          "3e2c",
+          "2b2c",
+          "P*1b",
+          "1a2b",
+          "4a3b"
+        ]
+      }
     },
     {
       "id": "meijin-081",
@@ -1458,7 +2634,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "S*3b",
+          "3a3b",
+          "B*4c",
+          "3b2c",
+          "5a2d"
+        ]
+      }
     },
     {
       "id": "meijin-082",
@@ -1476,7 +2663,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "P*6c",
+          "6b6c",
+          "4d5d",
+          "6c6b",
+          "G*6c",
+          "6b7a",
+          "8b8a+",
+          "7a8a",
+          "6c7b",
+          "8a9a",
+          "G*8a"
+        ]
+      }
     },
     {
       "id": "meijin-083",
@@ -1494,7 +2698,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "B*6g"
+        ]
+      }
     },
     {
       "id": "meijin-084",
@@ -1512,7 +2723,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "P*3g",
+          "3f3g",
+          "1e2f",
+          "3g3h",
+          "5h4i",
+          "3h4i",
+          "2f2i",
+          "S*3i",
+          "2i3h",
+          "4i5i",
+          "3h5h"
+        ]
+      }
     },
     {
       "id": "meijin-085",
@@ -1530,7 +2758,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "R*7g",
+          "8g9h",
+          "B*2a",
+          "9h8h",
+          "B*7i"
+        ]
+      }
     },
     {
       "id": "meijin-086",
@@ -1548,7 +2787,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "9e8f",
+          "9d8f",
+          "9i9h",
+          "9g9h",
+          "9f8g",
+          "9h8i",
+          "G*9i",
+          "8i9i",
+          "S*8h",
+          "9i8i",
+          "G*9i"
+        ]
+      }
     },
     {
       "id": "meijin-087",
@@ -1566,7 +2822,16 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "R*4h",
+          "5h6i",
+          "R*8i"
+        ]
+      }
     },
     {
       "id": "meijin-088",
@@ -1584,7 +2849,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "8c8a+",
+          "7a8a",
+          "6c6a+",
+          "L*7a",
+          "P*8b",
+          "8a8b",
+          "7e8c+",
+          "8b9a",
+          "6a7a",
+          "5d8a",
+          "8c8b"
+        ]
+      }
     },
     {
       "id": "meijin-089",
@@ -1602,7 +2884,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "R*1c",
+          "1a2a",
+          "1c2c+",
+          "2a1a",
+          "G*1b"
+        ]
+      }
     },
     {
       "id": "meijin-090",
@@ -1620,7 +2913,10 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "meijin-091",
@@ -1638,7 +2934,40 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "3b4c+",
+          "4b4c",
+          "5f6e",
+          "5c6e",
+          "S*5d",
+          "4c4b",
+          "P*4c",
+          "4b3a",
+          "2b2a+",
+          "3a2a",
+          "R*1a",
+          "2a2b",
+          "P*2c",
+          "2b3b",
+          "1a4a+",
+          "5a4a",
+          "2c2b+",
+          "3b2b",
+          "L*2d",
+          "2b3a",
+          "P*3b",
+          "4a3b",
+          "1d3b+",
+          "3a3b",
+          "R*2b",
+          "3b4a",
+          "2b4b+"
+        ]
+      }
     },
     {
       "id": "meijin-092",
@@ -1656,7 +2985,14 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*7f"
+        ]
+      }
     },
     {
       "id": "meijin-093",
@@ -1674,7 +3010,30 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "P*6f",
+          "7e6f",
+          "S*5d",
+          "6e6d",
+          "P*6e",
+          "6f6e",
+          "5d6c+",
+          "6b6c",
+          "4c6c+",
+          "6d6c",
+          "G*5c",
+          "6c7b",
+          "5a5b+",
+          "R*6b",
+          "5b6b",
+          "7b8c",
+          "6b8b"
+        ]
+      }
     },
     {
       "id": "meijin-094",
@@ -1692,7 +3051,18 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "3f4g",
+          "5h4h",
+          "6g5h",
+          "4i5i",
+          "B*6h"
+        ]
+      }
     },
     {
       "id": "meijin-095",
@@ -1710,7 +3080,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "4f6h",
+          "6g6h",
+          "G*4i",
+          "5h4i",
+          "G*6i",
+          "6h6i",
+          "4d5e",
+          "G*5g",
+          "5e5g",
+          "G*5h",
+          "5g5h"
+        ]
+      }
     },
     {
       "id": "meijin-096",
@@ -1728,7 +3115,24 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "1d2e",
+          "2f2e",
+          "R*1d",
+          "S*1e",
+          "1d1e",
+          "1f1e",
+          "3c1c+",
+          "R*1d",
+          "1c1d",
+          "1e1d",
+          "R*1c"
+        ]
+      }
     },
     {
       "id": "meijin-097",
@@ -1746,7 +3150,34 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "G*8b",
+          "9c8b",
+          "7a8b+",
+          "9b8b",
+          "6b7a",
+          "8b7a",
+          "4c6a+",
+          "7a8b",
+          "R*6b",
+          "S*7b",
+          "6a7b",
+          "8c7b",
+          "6b7b+",
+          "8b7b",
+          "7e7d",
+          "S*7c",
+          "S*8c",
+          "7b6a",
+          "P*6b",
+          "6a5a",
+          "S*5b"
+        ]
+      }
     },
     {
       "id": "meijin-098",
@@ -1764,7 +3195,28 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "B*6e",
+          "5f6e",
+          "4g4e",
+          "6e5d",
+          "7g5e",
+          "5d6c",
+          "4e4c+",
+          "B*5c",
+          "5e5d",
+          "6c7c",
+          "G*8c",
+          "7c6b",
+          "4c3b",
+          "6b5a",
+          "3b5b"
+        ]
+      }
     },
     {
       "id": "meijin-099",
@@ -1782,7 +3234,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "S*2c",
+          "3b2a",
+          "B*7f",
+          "6d6e",
+          "7f6e",
+          "5c5d",
+          "6e5d",
+          "R*4c",
+          "5d4c+",
+          "4a4c",
+          "R*2b",
+          "2a1a",
+          "2b1b+"
+        ]
+      }
     },
     {
       "id": "meijin-100",
@@ -1800,7 +3271,26 @@
       "intended_source": null,
       "gap": "",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "N*4d",
+          "4b4d",
+          "L*5c",
+          "7e5c",
+          "4e5c+",
+          "5b5c",
+          "B*3a",
+          "1a3a",
+          "B*4b",
+          "5c4b",
+          "G*4c",
+          "4b5a",
+          "5e6c"
+        ]
+      }
     }
   ]
 }

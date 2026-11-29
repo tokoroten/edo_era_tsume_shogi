@@ -31,7 +31,10 @@
       "intended_source": "NDL PID:861217 R0000002 第1番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 盤面17升?(占有升の種・先後。6a桂のみ死駒禁則で玉方確定)・r2-f1横線痕の正体・星目file割付け(画像左=f9仮定の暫定・標準配置と一致)・玉方駒箱(持駒欄未確認のため未計上)・solution全手・intended全手(初番3列のUSI化と列帰属・二番以降境界)。原寸高解像での先後確定・くずし解読が解決条件。problem_count=100は暫定値であり本draftの作成をもって確定しない。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-002",
@@ -62,7 +65,10 @@
       "intended_source": "NDL PID:861217 R0000002 第2番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 盤面81升?・持駒・手番・solution全手・intended全手(二番列のUSI化)。原寸高解像での再読・図手順突合せが解決条件。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-003",
@@ -93,7 +99,10 @@
       "intended_source": "NDL PID:861217 R0000003 第3番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 盤面81升?・持駒(歩銀見込みの確定)・手番・solution全手・intended全手(三番列のUSI化)。原寸高解像での再読・図手順突合せが解決条件。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-004",
@@ -124,7 +133,22 @@
       "intended_source": "NDL PID:861217 R0000003 第4番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 盤面81升?・持駒(桂角見込みの確定と先後)・手番・solution全手・intended全手(四番列のUSI化)。原寸での確定・くずし解読が解決条件。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "7d7c+",
+          "7b7c",
+          "7a7b+",
+          "8b9c",
+          "N*8e",
+          "9c8d",
+          "7b7c",
+          "8d9e",
+          "B*8f"
+        ]
+      }
     },
     {
       "id": "seimyo-005",
@@ -155,7 +179,10 @@
       "intended_source": "NDL PID:861217 R0000003 第5番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 盤面81升?・持駒(歩銀金見込みの確定と先後)・手番・solution全手・intended全手(五番列のUSI化)。原寸での確定・くずし解読が解決条件。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-006",
@@ -186,7 +213,18 @@
       "intended_source": "NDL PID:861217 R0000003 第6番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般(向き基準未確立)・r2-f9 cursive字種・星目file割付け(較正済だが右端±1留保)・玉方駒箱・solution全手・intended全手(六番列のUSI化)。原寸高倍率での向き確定が解決条件。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "6a8a+",
+          "8b9c",
+          "9e9d",
+          "9c9d",
+          "G*8d"
+        ]
+      }
     },
     {
       "id": "seimyo-007",
@@ -217,7 +255,26 @@
       "intended_source": "NDL PID:861217 R0000004 第7番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・f1下段3字(盤内/持駒の別)・r6-f4のと/て分離・星目file割付け・玉方駒箱・solution全手・intended全手(七番列のUSI化)。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "2c1b",
+          "1a1b",
+          "2e1c+",
+          "1b1c",
+          "1h1g",
+          "N*1f",
+          "1g1f",
+          "P*1e",
+          "1f1e",
+          "1c2b",
+          "G*2c",
+          "2b2a",
+          "2c1b"
+        ]
+      }
     },
     {
       "id": "seimyo-008",
@@ -248,7 +305,22 @@
       "intended_source": "NDL PID:861217 R0000004 第8番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・d-f6の種別(香/銀)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "7a8b+",
+          "9a8b",
+          "9d9c+",
+          "8a9c",
+          "8i8c+",
+          "8b9a",
+          "7d7a",
+          "B*8a",
+          "7a8b"
+        ]
+      }
     },
     {
       "id": "seimyo-009",
@@ -279,7 +351,14 @@
       "intended_source": "NDL PID:861217 R0000004 第9番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補・香4候補が上限超過で種別未裁定→先後も未確定・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*2a"
+        ]
+      }
     },
     {
       "id": "seimyo-010",
@@ -310,7 +389,16 @@
       "intended_source": "NDL PID:861217 R0000004 第10番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・a-f3の種別(桂/金状)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "3i4i",
+          "3a4c",
+          "4i4c+"
+        ]
+      }
     },
     {
       "id": "seimyo-011",
@@ -341,7 +429,18 @@
       "intended_source": "NDL PID:861217 R0000005 第11番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・b-f6の種別(香/歩・香3候補のため未裁定)・種別の相違(と/歩)・h段桂の段位置(terraと相違)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 5,
+        "pv": [
+          "7c8d+",
+          "8e9e",
+          "7a7e+",
+          "P*8e",
+          "7e8e"
+        ]
+      }
     },
     {
       "id": "seimyo-012",
@@ -372,7 +471,10 @@
       "intended_source": "NDL PID:861217 R0000005 第12番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(角/金)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-013",
@@ -403,7 +505,22 @@
       "intended_source": "NDL PID:861217 R0000005 第13番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・桂3候補が上限超過で未裁定・d-f1香の先後・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "2d2c",
+          "2b1a",
+          "P*1b",
+          "1a1b",
+          "1f2d",
+          "1b1a",
+          "1h1c",
+          "P*1b",
+          "2d1b+"
+        ]
+      }
     },
     {
       "id": "seimyo-014",
@@ -434,7 +551,24 @@
       "intended_source": "NDL PID:861217 R0000005 第14番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香6候補が上限超過で種別未裁定→先後未確定・i-f3の種別(と/う)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "6d6c+",
+          "7b6c",
+          "6i6e",
+          "6c7b",
+          "S*7c",
+          "7b8c",
+          "7c8d+",
+          "8c7b",
+          "8d7c",
+          "7b7a",
+          "6b6a+"
+        ]
+      }
     },
     {
       "id": "seimyo-015",
@@ -465,7 +599,14 @@
       "intended_source": "NDL PID:861217 R0000006 第15番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・種別の相違が多い(銀/香・角/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "1h2f"
+        ]
+      }
     },
     {
       "id": "seimyo-016",
@@ -496,7 +637,24 @@
       "intended_source": "NDL PID:861217 R0000006 第16番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香3候補・桂4候補が上限超過で種別未裁定→先後未確定・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "5f6e",
+          "7d6e",
+          "8f7e",
+          "6d7e",
+          "5b8e+",
+          "7e6d",
+          "8e7e",
+          "6d7e",
+          "7g8f",
+          "7e6d",
+          "8f7e"
+        ]
+      }
     },
     {
       "id": "seimyo-017",
@@ -527,7 +685,26 @@
       "intended_source": "NDL PID:861217 R0000006 第17番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "P*2c",
+          "2d2c",
+          "3g3b",
+          "2b2a",
+          "3b3c+",
+          "2a1a",
+          "4c2a+",
+          "1a2a",
+          "3c2c",
+          "4d2b",
+          "2e1c",
+          "2a1a",
+          "R*1b"
+        ]
+      }
     },
     {
       "id": "seimyo-018",
@@ -558,7 +735,10 @@
       "intended_source": "NDL PID:861217 R0000006 第18番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般(b-f4香等)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-019",
@@ -589,7 +769,26 @@
       "intended_source": "NDL PID:861217 R0000006 第19番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "B*3c",
+          "4a3c",
+          "3d3c+",
+          "4b3c",
+          "4c3d+",
+          "3c4b",
+          "1d1b+",
+          "B*3b",
+          "S*3c",
+          "4b5a",
+          "3d6a",
+          "5a4a",
+          "1b3b"
+        ]
+      }
     },
     {
       "id": "seimyo-020",
@@ -620,7 +819,22 @@
       "intended_source": "NDL PID:861217 R0000007 第20番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "5e4d",
+          "5c6b",
+          "5f5c+",
+          "6b7b",
+          "P*7c",
+          "7b6a",
+          "2a4c+",
+          "5a5b",
+          "5c5b"
+        ]
+      }
     },
     {
       "id": "seimyo-021",
@@ -651,7 +865,30 @@
       "intended_source": "NDL PID:861217 R0000007 第21番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "S*8b",
+          "9c9b",
+          "8c9a+",
+          "9b8b",
+          "6b7c+",
+          "8b7c",
+          "8f7e",
+          "6e7e",
+          "3b7b",
+          "7c6c",
+          "6g7e",
+          "6c6d",
+          "G*6c",
+          "6d5d",
+          "7b7d+",
+          "R*6d",
+          "7d6d"
+        ]
+      }
     },
     {
       "id": "seimyo-022",
@@ -682,7 +919,36 @@
       "intended_source": "NDL PID:861217 R0000007 第22番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定→先後未確定・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "2c3d+",
+          "2e3d",
+          "9g4b",
+          "3c4b",
+          "2f2b",
+          "S*3b",
+          "2b3b+",
+          "4b5c",
+          "3b5b",
+          "5c6d",
+          "5b5d",
+          "6d7e",
+          "5d7d",
+          "7e8f",
+          "7d8e",
+          "8f9g",
+          "S*8h",
+          "9g9h",
+          "P*9i",
+          "8i9i",
+          "8h9i",
+          "9h9i",
+          "G*8i"
+        ]
+      }
     },
     {
       "id": "seimyo-023",
@@ -713,7 +979,24 @@
       "intended_source": "NDL PID:861217 R0000007 第23番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 持駒末尾字の種別(桂/香・駒数矛盾あり要原本照合)・先後全般・d段の種別(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "4c8c+",
+          "8b9a",
+          "8c9d",
+          "8a9c",
+          "P*9b",
+          "9a9b",
+          "9e8c+",
+          "9b8a",
+          "7i7b+",
+          "8a9a",
+          "7b8b"
+        ]
+      }
     },
     {
       "id": "seimyo-024",
@@ -744,7 +1027,10 @@
       "intended_source": "NDL PID:861217 R0000008 第24番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・g-f9痕跡の是非・種別の相違(飛/銀・龍/銀)・玉方法の升(なし)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-025",
@@ -775,7 +1061,38 @@
       "intended_source": "NDL PID:861217 R0000008 第25番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香6候補が上限超過で未裁定→先後未確定・種別の相違が多い・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "G*7b",
+          "7d7b",
+          "6a7b+",
+          "7a7b",
+          "9f6c",
+          "7b8b",
+          "R*7b",
+          "8b9c",
+          "7b9b",
+          "9c8d",
+          "P*8e",
+          "8d7c",
+          "9b7b",
+          "7c6d",
+          "7b7d+",
+          "6d5e",
+          "7d5d",
+          "5e4f",
+          "5d4e",
+          "4f3g",
+          "4e4g",
+          "3g2f",
+          "4g2g",
+          "2f3e",
+          "G*4e"
+        ]
+      }
     },
     {
       "id": "seimyo-026",
@@ -806,7 +1123,26 @@
       "intended_source": "NDL PID:861217 R0000008 第26番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定→先後未確定・種別の相違(龍/金)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "5c1c",
+          "2a1c",
+          "P*1b",
+          "1a1b",
+          "G*2c",
+          "1b1a",
+          "2c2b",
+          "1a2b",
+          "3e2c+",
+          "2b1a",
+          "P*1b",
+          "1a2a",
+          "4a3b+"
+        ]
+      }
     },
     {
       "id": "seimyo-027",
@@ -837,7 +1173,10 @@
       "intended_source": "NDL PID:861217 R0000008 第27番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香2枚(a段)・桂4候補が上限超過で種別/先後未裁定・種別の相違(と/歩・龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-028",
@@ -868,7 +1207,10 @@
       "intended_source": "NDL PID:861217 R0000008 第28番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般(b-f8/c-f8の香)・種別の相違(龍/銀・飛/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-029",
@@ -899,7 +1241,10 @@
       "intended_source": "NDL PID:861217 R0000009 第29番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香4候補が上限超過で未裁定(a-f1は歩裁定)・先後全般・種別の相違(と/歩・龍/金)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-030",
@@ -930,7 +1275,10 @@
       "intended_source": "NDL PID:861217 R0000009 第30番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3・香3候補が上限超過で種別/先後未裁定・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-031",
@@ -961,7 +1309,10 @@
       "intended_source": "NDL PID:861217 R0000009 第31番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定→先後未確定・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-032",
@@ -992,7 +1343,34 @@
       "intended_source": "NDL PID:861217 R0000009 第32番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(龍/銀・飛/銀・金/と)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "P*9b",
+          "9a9b",
+          "6a8c",
+          "9b8b",
+          "8c7b+",
+          "8b9a",
+          "P*9b",
+          "9a9b",
+          "8d8c+",
+          "9b9a",
+          "8c8b",
+          "9c8b",
+          "P*9b",
+          "9a9b",
+          "6d9d",
+          "8b9c",
+          "N*8d",
+          "9b9a",
+          "9d9c+",
+          "8a9c",
+          "S*9b"
+        ]
+      }
     },
     {
       "id": "seimyo-033",
@@ -1023,7 +1401,44 @@
       "intended_source": "NDL PID:861217 R0000010 第33番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・d-f3の種別(金/香)・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 31,
+        "pv": [
+          "S*1d",
+          "1c1d",
+          "G*2d",
+          "3d2d",
+          "2e2d",
+          "1d1c",
+          "2d1d",
+          "1c2c",
+          "1d1c",
+          "2c3b",
+          "G*3c",
+          "3b3a",
+          "3c4b",
+          "3a4b",
+          "1c4c",
+          "4b3a",
+          "P*3b",
+          "3a3b",
+          "N*2d",
+          "3b3a",
+          "4c3c+",
+          "3a4a",
+          "2d3b+",
+          "4a5b",
+          "3b4b",
+          "5b6a",
+          "3c3a",
+          "P*4a",
+          "3a4a",
+          "G*5a",
+          "4a5a"
+        ]
+      }
     },
     {
       "id": "seimyo-034",
@@ -1054,7 +1469,22 @@
       "intended_source": "NDL PID:861217 R0000010 第34番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・c-f8の種別・種別の相違(金/香・龍/と)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "5d6d",
+          "7d7e",
+          "6d7d",
+          "7c7d",
+          "5e9a+",
+          "G*6e",
+          "B*9c",
+          "8c8d",
+          "9c8d+"
+        ]
+      }
     },
     {
       "id": "seimyo-035",
@@ -1085,7 +1515,10 @@
       "intended_source": "NDL PID:861217 R0000010 第35番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般(b-f9/e-f8の香)・種別の相違(龍/銀・飛/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-036",
@@ -1116,7 +1549,22 @@
       "intended_source": "NDL PID:861217 R0000010 第36番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "2b3c+",
+          "4c3c",
+          "2d3b+",
+          "3c2d",
+          "7e4b+",
+          "S*3c",
+          "4b3c",
+          "2d2e",
+          "1b1e+"
+        ]
+      }
     },
     {
       "id": "seimyo-037",
@@ -1147,7 +1595,32 @@
       "intended_source": "NDL PID:861217 R0000010 第37番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・c-f6/h-f7の種別・種別の相違(龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "5f6e",
+          "7f6e",
+          "N*5f",
+          "6e5f",
+          "4d5c",
+          "6d5c",
+          "4b4c",
+          "5c6d",
+          "4c4d",
+          "6d7c",
+          "4d7d",
+          "7c8c",
+          "7d8d",
+          "8c9b",
+          "P*9c",
+          "9b9c",
+          "9e9d",
+          "9c9b",
+          "8d8c+"
+        ]
+      }
     },
     {
       "id": "seimyo-038",
@@ -1178,7 +1651,10 @@
       "intended_source": "NDL PID:861217 R0000011 第38番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: b段の筋±1・先後全般・種別の相違(香/歩・桂/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-039",
@@ -1209,7 +1685,26 @@
       "intended_source": "NDL PID:861217 R0000011 第39番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香4候補・桂3候補が上限超過で未裁定・先後全般・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "2b3c+",
+          "4a3c",
+          "1a2b+",
+          "2c2b",
+          "1d1b",
+          "2b2c",
+          "1b1d+",
+          "2c2b",
+          "P*2c",
+          "2b3a",
+          "1d1a",
+          "3a3b",
+          "1a2b"
+        ]
+      }
     },
     {
       "id": "seimyo-040",
@@ -1240,7 +1735,10 @@
       "intended_source": "NDL PID:861217 R0000011 第40番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: Muse単独読取が不成立(横罫線薄)・第1段の筋は f5/f6 の幅あり・先後全般・種別全般・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-041",
@@ -1271,7 +1769,10 @@
       "intended_source": "NDL PID:861217 R0000011 第41番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定→先後未確定・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-042",
@@ -1302,7 +1803,10 @@
       "intended_source": "NDL PID:861217 R0000012 第42番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(龍/銀・飛/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-043",
@@ -1333,7 +1837,10 @@
       "intended_source": "NDL PID:861217 R0000012 第43番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(と/歩・龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-044",
@@ -1364,7 +1871,30 @@
       "intended_source": "NDL PID:861217 R0000012 第44番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 末尾2駒の段(h/i)・先後全般・種別の相違(香/歩・龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "8c8a+",
+          "8h8a+",
+          "P*9b",
+          "8a9b",
+          "9c9b",
+          "9a9b",
+          "P*9c",
+          "9b9c",
+          "N*8e",
+          "9c8b",
+          "R*7b",
+          "8b8a",
+          "7b7a+",
+          "8a9b",
+          "P*9c",
+          "9b8c",
+          "7a7b"
+        ]
+      }
     },
     {
       "id": "seimyo-045",
@@ -1395,7 +1925,10 @@
       "intended_source": "NDL PID:861217 R0000013 第45番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(龍/銀・金/香)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-046",
@@ -1426,7 +1959,10 @@
       "intended_source": "NDL PID:861217 R0000013 第46番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(龍/銀・金/香)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-047",
@@ -1457,7 +1993,10 @@
       "intended_source": "NDL PID:861217 R0000013 第47番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-048",
@@ -1488,7 +2027,10 @@
       "intended_source": "NDL PID:861217 R0000013 第48番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(香/金・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-049",
@@ -1519,7 +2061,38 @@
       "intended_source": "NDL PID:861217 R0000013 第49番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 25,
+        "pv": [
+          "7a8b+",
+          "8a8b",
+          "7d7c+",
+          "7b7c",
+          "4d7a",
+          "8b8a",
+          "9f6c",
+          "5d6c",
+          "P*8b",
+          "8a9b",
+          "P*9c",
+          "9b9c",
+          "8b8a+",
+          "9c8d",
+          "7a9c+",
+          "8d9c",
+          "N*8e",
+          "9c9b",
+          "8a8b",
+          "9b8b",
+          "7e7c+",
+          "8b9b",
+          "P*9c",
+          "9b8a",
+          "7c7a"
+        ]
+      }
     },
     {
       "id": "seimyo-050",
@@ -1550,7 +2123,10 @@
       "intended_source": "NDL PID:861217 R0000014 第50番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・c段3升目の筋(±1)・種別の相違(龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-051",
@@ -1581,7 +2157,10 @@
       "intended_source": "NDL PID:861217 R0000014 第51番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3・香4候補が上限超過で種別/先後未裁定・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-052",
@@ -1612,7 +2191,20 @@
       "intended_source": "NDL PID:861217 R0000014 第52番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(龍/金・香/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 7,
+        "pv": [
+          "5c6d+",
+          "6c6d",
+          "8b6d+",
+          "6e5f",
+          "5e4f",
+          "B*5e",
+          "5a5e"
+        ]
+      }
     },
     {
       "id": "seimyo-053",
@@ -1643,7 +2235,26 @@
       "intended_source": "NDL PID:861217 R0000014 第53番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂が持駒込みで上限超過のため未裁定・先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "1b3b+",
+          "2a1a",
+          "3b3a",
+          "1a1b",
+          "P*1c",
+          "1b1c",
+          "3a1a",
+          "1c2d",
+          "9g4b+",
+          "2d3d",
+          "1a1d",
+          "L*2d",
+          "1d2d"
+        ]
+      }
     },
     {
       "id": "seimyo-054",
@@ -1674,7 +2285,36 @@
       "intended_source": "NDL PID:861217 R0000014 第54番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 右端列の段±1・香4候補超過で未裁定分・先後全般・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "4b3c",
+          "2b3c",
+          "6b3b",
+          "3c4c",
+          "3b3e+",
+          "2c2a",
+          "P*4d",
+          "4c4b",
+          "6e5c+",
+          "4b5c",
+          "3e3c",
+          "5c6d",
+          "S*6e",
+          "6d7e",
+          "3c7c",
+          "B*7d",
+          "7c7d",
+          "7e6f",
+          "7d7f",
+          "6f5g",
+          "P*5h",
+          "4g5h",
+          "7f5f"
+        ]
+      }
     },
     {
       "id": "seimyo-055",
@@ -1705,7 +2345,10 @@
       "intended_source": "NDL PID:861217 R0000015 第55番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香の段(d/e)・先後全般・種別の相違(角/金)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-056",
@@ -1736,7 +2379,30 @@
       "intended_source": "NDL PID:861217 R0000015 第56番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定→先後未確定・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 17,
+        "pv": [
+          "4f4e",
+          "6e4e",
+          "3h4f",
+          "4e4f",
+          "3e2c",
+          "N*3f",
+          "P*3e",
+          "3d2d",
+          "P*2e",
+          "2d1d",
+          "2c1a+",
+          "1d1c",
+          "3b1d+",
+          "1c1d",
+          "2f1e",
+          "1d1c",
+          "1e2d"
+        ]
+      }
     },
     {
       "id": "seimyo-057",
@@ -1767,7 +2433,36 @@
       "intended_source": "NDL PID:861217 R0000015 第57番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 持駒の未帰属3字(桂角角・片側上限超過)・先後全般・種別の相違(と/歩・飛/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "N*9c",
+          "9b9c",
+          "B*9b",
+          "8a9b",
+          "8d8c+",
+          "9a8c",
+          "N*8d",
+          "9b8b",
+          "B*9a",
+          "8b9a",
+          "7c7a",
+          "B*8a",
+          "P*9b",
+          "9a8b",
+          "8d7b+",
+          "8a7b",
+          "7a9a+",
+          "8b7c",
+          "P*7d",
+          "7c6b",
+          "9a5a",
+          "6b5a",
+          "G*5b"
+        ]
+      }
     },
     {
       "id": "seimyo-058",
@@ -1798,7 +2493,10 @@
       "intended_source": "NDL PID:861217 R0000015 第58番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 下段の段±1・先後全般・種別の相違(龍/銀・香/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-059",
@@ -1829,7 +2527,16 @@
       "intended_source": "NDL PID:861217 R0000015 第59番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定・先後全般・種別の相違(龍/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "5e4e",
+          "6f5f",
+          "3c5e+"
+        ]
+      }
     },
     {
       "id": "seimyo-060",
@@ -1860,7 +2567,32 @@
       "intended_source": "NDL PID:861217 R0000016 第60番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: c段1升の筋±1・先後全般・種別の相違(龍/銀・金/香)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "P*1b",
+          "1a1b",
+          "B*2c",
+          "1b1a",
+          "P*1b",
+          "1a2b",
+          "N*1d",
+          "1c1d",
+          "2c3b+",
+          "3c3b",
+          "B*4d",
+          "2b1b",
+          "3e2c+",
+          "3b2c",
+          "2d2c+",
+          "1b2c",
+          "4d3c+",
+          "2c1b",
+          "G*1a"
+        ]
+      }
     },
     {
       "id": "seimyo-061",
@@ -1891,7 +2623,10 @@
       "intended_source": "NDL PID:861217 R0000016 第61番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-062",
@@ -1922,7 +2657,10 @@
       "intended_source": "NDL PID:861217 R0000016 第62番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 右端列の筋±1(要原本照合)・先後全般・種別の相違(桂/銀・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-063",
@@ -1953,7 +2691,10 @@
       "intended_source": "NDL PID:861217 R0000017 第63番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香・桂/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-064",
@@ -1984,7 +2725,10 @@
       "intended_source": "NDL PID:861217 R0000017 第64番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香・桂/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-065",
@@ -2015,7 +2759,10 @@
       "intended_source": "NDL PID:861217 R0000017 第65番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定・持駒の種別(金/香)・先後全般・種別の相違(龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-066",
@@ -2046,7 +2793,10 @@
       "intended_source": "NDL PID:861217 R0000017 第66番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂3候補が上限超過で未裁定・先後全般・種別の相違(金/香・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-067",
@@ -2077,7 +2827,16 @@
       "intended_source": "NDL PID:861217 R0000018 第67番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂4候補が上限超過で未裁定・末尾升の段±1・先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "2f3e",
+          "4e3e",
+          "G*3f"
+        ]
+      }
     },
     {
       "id": "seimyo-068",
@@ -2108,7 +2867,10 @@
       "intended_source": "NDL PID:861217 R0000018 第68番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 先後全般・種別の相違(金/香・飛/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-069",
@@ -2139,7 +2901,24 @@
       "intended_source": "NDL PID:861217 R0000018 第69番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂が持駒込みで上限超過のため未裁定・先後全般・種別の相違(と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "7a7c",
+          "8c9d",
+          "7c7d",
+          "9d8c",
+          "P*8d",
+          "8c9d",
+          "N*8f",
+          "9d9c",
+          "7d7c+",
+          "8b8c",
+          "7c8c"
+        ]
+      }
     },
     {
       "id": "seimyo-070",
@@ -2170,7 +2949,34 @@
       "intended_source": "NDL PID:861217 R0000018 第70番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: g段1升の段±1・先後全般・種別の相違(金/香・と/歩)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "8c8b+",
+          "9a8b",
+          "6b7b",
+          "8b9c",
+          "P*9d",
+          "9c8d",
+          "7a8a+",
+          "P*8c",
+          "6f7e",
+          "8d8e",
+          "8a8c",
+          "8e9f",
+          "L*9i",
+          "3h9h+",
+          "9i9h",
+          "9f8g",
+          "8f7d",
+          "8g9h",
+          "R*7h",
+          "L*8h",
+          "8c8h"
+        ]
+      }
     },
     {
       "id": "seimyo-071",
@@ -2201,7 +3007,10 @@
       "intended_source": "NDL PID:861217 R0000019 第71番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 桂が持駒込みで上限超過のため未裁定・先後全般・種別の相違(金/香・龍/銀)・玉方駒箱・手順列対応・solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-072",
@@ -2232,7 +3041,22 @@
       "intended_source": "NDL PID:861217 R0000019 第72番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 龍/銀・と/歩の駒種相違、密字形2升(a-f9/b-f9)の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 9,
+        "pv": [
+          "P*8b",
+          "8a8b",
+          "7d7c+",
+          "8b8a",
+          "6c7b",
+          "7a7b",
+          "P*8b",
+          "8a7a",
+          "6h6b+"
+        ]
+      }
     },
     {
       "id": "seimyo-073",
@@ -2263,7 +3087,10 @@
       "intended_source": "NDL PID:861217 R0000019 第73番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: f9列5升の密字形同定、金/桂・香/歩の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-074",
@@ -2294,7 +3121,28 @@
       "intended_source": "NDL PID:861217 R0000020 第74番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 密字形(b-f9)・と/歩(b-f6)・と/銀(d-f5)の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "7c8d+",
+          "8c8d",
+          "7d7c",
+          "B*6d",
+          "5d6d",
+          "8d8c",
+          "6d7d",
+          "8c9c",
+          "P*9d",
+          "9c8b",
+          "7c7b+",
+          "8b9a",
+          "7b8a",
+          "9a8a",
+          "7d7a"
+        ]
+      }
     },
     {
       "id": "seimyo-075",
@@ -2325,7 +3173,10 @@
       "intended_source": "NDL PID:861217 R0000020 第75番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 密字形6升の駒種、と/歩・と/金の相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-076",
@@ -2356,7 +3207,14 @@
       "intended_source": "NDL PID:861217 R0000020 第76番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 金/と・飛/銀・と/歩の駒種相違、密字形(b-f8)の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 1,
+        "pv": [
+          "G*7a"
+        ]
+      }
     },
     {
       "id": "seimyo-077",
@@ -2387,7 +3245,26 @@
       "intended_source": "NDL PID:861217 R0000020 第77番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・と/桂・飛/銀の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 13,
+        "pv": [
+          "2c2b+",
+          "2a2b",
+          "2e1c+",
+          "2b3c",
+          "1d2c+",
+          "3c4d",
+          "1f4f",
+          "4d5d",
+          "7f6e",
+          "5d6c",
+          "G*6d",
+          "6c5b",
+          "L*5c"
+        ]
+      }
     },
     {
       "id": "seimyo-078",
@@ -2418,7 +3295,10 @@
       "intended_source": "NDL PID:861217 R0000020 第78番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 飛/密字形(a-f8)・と/歩(c段3升)の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-079",
@@ -2449,7 +3329,10 @@
       "intended_source": "NDL PID:861217 R0000021 第79番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀の駒種相違、密字形4升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-080",
@@ -2480,7 +3363,36 @@
       "intended_source": "NDL PID:861217 R0000021 第80番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 香/密字形・銀/密字形・飛/銀・と/歩・金/密字形の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "9c7a",
+          "8g9h",
+          "P*9c",
+          "9b8c",
+          "P*8d",
+          "8c7b",
+          "5b6c",
+          "7b6c",
+          "2b6b+",
+          "6c5d",
+          "6b5c",
+          "5d4e",
+          "5c4d",
+          "4e3f",
+          "4d3e",
+          "3f2g",
+          "L*2i",
+          "R*2h",
+          "3e2f",
+          "2g3h",
+          "2f2h",
+          "3h4i",
+          "R*4h"
+        ]
+      }
     },
     {
       "id": "seimyo-081",
@@ -2511,7 +3423,34 @@
       "intended_source": "NDL PID:861217 R0000021 第81番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀の駒種相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 21,
+        "pv": [
+          "4e5c+",
+          "4b5c",
+          "4i4c",
+          "5c6d",
+          "4c6c",
+          "6d7e",
+          "P*7f",
+          "7e7d",
+          "6c6a+",
+          "7d8c",
+          "6a8a",
+          "N*8b",
+          "S*7d",
+          "8c9c",
+          "9e9d",
+          "9c9d",
+          "7d8e",
+          "9d8c",
+          "5b7d+",
+          "8c9c",
+          "7d8d"
+        ]
+      }
     },
     {
       "id": "seimyo-082",
@@ -2542,7 +3481,10 @@
       "intended_source": "NDL PID:861217 R0000021 第82番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/金・飛/銀の駒種相違、密字形5升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-083",
@@ -2573,7 +3515,28 @@
       "intended_source": "NDL PID:861217 R0000022 第83番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/金・と/歩・飛/銀の駒種相違、密字形4升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "5a6b+",
+          "7c6b",
+          "N*4d",
+          "5b6a",
+          "1b1a+",
+          "S*5a",
+          "4d5b+",
+          "6a5b",
+          "G*6c",
+          "6b6c",
+          "3b4a+",
+          "5b6b",
+          "4a5a",
+          "6b7b",
+          "L*7c"
+        ]
+      }
     },
     {
       "id": "seimyo-084",
@@ -2604,7 +3567,48 @@
       "intended_source": "NDL PID:861217 R0000022 第84番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 飛/銀・と/歩の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 35,
+        "pv": [
+          "4a5b+",
+          "5a5b",
+          "1b5b+",
+          "6a5b",
+          "4c4b+",
+          "5b6a",
+          "S*6b",
+          "6a6b",
+          "1g5c",
+          "6b5c",
+          "4h4c",
+          "5c6d",
+          "P*6e",
+          "6d5d",
+          "4c4e+",
+          "5d5c",
+          "4e4c",
+          "5c6b",
+          "4b5b",
+          "6b7a",
+          "4c4a",
+          "7a8b",
+          "4a9a",
+          "8b9a",
+          "9e8c+",
+          "R*9g",
+          "9i9g",
+          "P*9e",
+          "9g9e",
+          "R*9d",
+          "9e9d",
+          "B*9c",
+          "9d9c",
+          "9a8a",
+          "R*9a"
+        ]
+      }
     },
     {
       "id": "seimyo-085",
@@ -2635,7 +3639,16 @@
       "intended_source": "NDL PID:861217 R0000022 第85番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀の駒種相違、密字形4升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 3,
+        "pv": [
+          "5f3d",
+          "4d5f",
+          "9f5f"
+        ]
+      }
     },
     {
       "id": "seimyo-086",
@@ -2666,7 +3679,10 @@
       "intended_source": "NDL PID:861217 R0000023 第86番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 飛/銀・と/歩の駒種相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-087",
@@ -2697,7 +3713,10 @@
       "intended_source": "NDL PID:861217 R0000023 第87番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・と/香・飛/銀の駒種相違、密字形4升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-088",
@@ -2728,7 +3747,32 @@
       "intended_source": "NDL PID:861217 R0000023 第88番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 密字形2升の同定、と/歩・飛/銀の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 19,
+        "pv": [
+          "8d8c+",
+          "9a8c",
+          "8b9c+",
+          "9b9c",
+          "7e8d",
+          "9c8b",
+          "7c7b+",
+          "7a7b",
+          "7d7b",
+          "8b9a",
+          "P*9b",
+          "9a8a",
+          "P*8b",
+          "8a9b",
+          "P*9c",
+          "9b9a",
+          "7b7a+",
+          "B*8a",
+          "7a8a"
+        ]
+      }
     },
     {
       "id": "seimyo-089",
@@ -2759,7 +3803,36 @@
       "intended_source": "NDL PID:861217 R0000023 第89番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/金・と/銀・飛/銀の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 23,
+        "pv": [
+          "2a1b",
+          "1a1b",
+          "3e2c+",
+          "1b2c",
+          "1e2d",
+          "2c1b",
+          "1c3a",
+          "S*1g",
+          "2d1c",
+          "1b1a",
+          "P*1b",
+          "1a2a",
+          "4d3b+",
+          "2a3b",
+          "4c4b+",
+          "3c4b",
+          "3a2b+",
+          "3b4c",
+          "2b4d",
+          "4c5b",
+          "5f6d",
+          "6c6d",
+          "7c6b"
+        ]
+      }
     },
     {
       "id": "seimyo-090",
@@ -2790,7 +3863,10 @@
       "intended_source": "NDL PID:861217 R0000024 第90番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/金・と/歩・龍/銀の駒種相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-091",
@@ -2821,7 +3897,10 @@
       "intended_source": "NDL PID:861217 R0000024 第91番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・と/金の駒種相違、密字形4升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-092",
@@ -2852,7 +3931,24 @@
       "intended_source": "NDL PID:861217 R0000024 第92番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/飛の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 11,
+        "pv": [
+          "2b2a+",
+          "2h2a+",
+          "P*1b",
+          "2a1b",
+          "1c1b",
+          "1a1b",
+          "4e3c+",
+          "1b1a",
+          "P*1b",
+          "1a2a",
+          "R*1a"
+        ]
+      }
     },
     {
       "id": "seimyo-093",
@@ -2883,7 +3979,10 @@
       "intended_source": "NDL PID:861217 R0000024 第93番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・と/飛・と/銀の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-094",
@@ -2914,7 +4013,10 @@
       "intended_source": "NDL PID:861217 R0000025 第94番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀・香/密字形の相違、右上「と」の筋±1、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-095",
@@ -2945,7 +4047,28 @@
       "intended_source": "NDL PID:861217 R0000025 第95番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩の相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 15,
+        "pv": [
+          "2c2b+",
+          "1b2b",
+          "G*2c",
+          "2b2a",
+          "L*2b",
+          "2a1a",
+          "P*1b",
+          "1f1b",
+          "2c1b",
+          "1a1b",
+          "B*2c",
+          "1b1c",
+          "R*1b",
+          "1c2d",
+          "1b1d+"
+        ]
+      }
     },
     {
       "id": "seimyo-096",
@@ -2976,7 +4099,10 @@
       "intended_source": "NDL PID:861217 R0000025 第96番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀・龍/銀の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-097",
@@ -3007,7 +4133,40 @@
       "intended_source": "NDL PID:861217 R0000026 第97番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 飛/銀・と/歩・と/香・と/銀の駒種相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 27,
+        "pv": [
+          "5c6b+",
+          "5b6b",
+          "B*5c",
+          "6b5b",
+          "7a7b",
+          "5b5c",
+          "P*5d",
+          "5c6c",
+          "6e7d",
+          "6c7b",
+          "6h6c+",
+          "7b8b",
+          "G*7b",
+          "8b9a",
+          "P*9b",
+          "9a9b",
+          "7d8c+",
+          "9b8c",
+          "6c7c",
+          "8c9b",
+          "9f8d",
+          "9b9a",
+          "7b8b",
+          "9c8b",
+          "P*9b",
+          "9a8a",
+          "7c7b"
+        ]
+      }
     },
     {
       "id": "seimyo-098",
@@ -3038,7 +4197,54 @@
       "intended_source": "NDL PID:861217 R0000026 第98番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: 飛/銀・と/歩・密字形の相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "mate",
+        "proof": 41,
+        "pv": [
+          "3b2c+",
+          "1b2c",
+          "9d1d",
+          "2c1d",
+          "1e3c",
+          "2i1i",
+          "P*1e",
+          "1d2c",
+          "7b2b+",
+          "2c3d",
+          "2b2d",
+          "3d4e",
+          "2d4d",
+          "4e5f",
+          "4d5e",
+          "5f6g",
+          "5e6f",
+          "6g7h",
+          "6f7g",
+          "7h8i",
+          "G*9i",
+          "8i9i",
+          "7g7i",
+          "9i9h",
+          "7i9i",
+          "9h8g",
+          "9i8h",
+          "8g7f",
+          "8h7g",
+          "7f6e",
+          "7g6f",
+          "6e5d",
+          "6f5e",
+          "5d4c",
+          "5e4d",
+          "4c3b",
+          "4d4b",
+          "3b2c",
+          "S*1d",
+          "2c3d",
+          "4b4d"
+        ]
+      }
     },
     {
       "id": "seimyo-099",
@@ -3069,7 +4275,10 @@
       "intended_source": "NDL PID:861217 R0000026 第99番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・龍/金・龍/銀の駒種相違、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     },
     {
       "id": "seimyo-100",
@@ -3100,7 +4309,10 @@
       "intended_source": "NDL PID:861217 R0000026 第100番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
       "gap": "gap: と/歩・飛/銀の駒種相違、密字形3升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
       "solver": "未試行",
-      "solver_detail": ""
+      "solver_detail": "",
+      "mate": {
+        "status": "no_mate"
+      }
     }
   ]
 }
