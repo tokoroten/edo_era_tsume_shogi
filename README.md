@@ -117,11 +117,11 @@ edo_era_tsume_shogi/
 ├── collections/taisho/
 │   ├── meijin/collection.json + drafts/001.json … (100, staging;
 │   │   名人詰将棋百番, PID 935873; all 100 boards read, 0 `?`,
-│   │   57 mates proved — docs/meijin-mate-scan-all.txt)
+│   │   95 mates proved — docs/meijin-dfpn.txt)
 │   └── shiroto/collection.json + drafts/001.json … (100, staging;
-│       素人詰将棋, PID 963746; 96 boards read (4 blocked by ink
-│       blots), 63 mates proved, 42 of them unique first move —
-│       docs/shiroto-mate-scan.txt, docs/shiroto-unique.txt)
+│       素人詰将棋, PID 963746; 97 boards read (3 blocked by ink
+│       blots), 85 mates proved, 59 of them unique first move —
+│       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt)
 ├── schema/problem.schema.json    # JSON Schema (incl. intended_* fields)
 ├── tools/
 │   ├── validate.py               # stdlib-only validator (schema/SFEN/solution/mate/draft checks)

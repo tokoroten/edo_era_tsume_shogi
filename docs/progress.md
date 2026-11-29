@@ -198,7 +198,7 @@
 | seimyo（将棋精妙 上巻） | staging drafts | 100 | 0 | 72/100（下巻の手順側は別途） | 0/100 | 100/100 |
 | kanju（将棋貫珠 本編） | staging drafts | 50 | 15 | 38/50（殘り12圖に各1〜2升の ?。詰手側は番号対応のみ） | 0/50 | 50/50 |
 | meijin（名人詰将棋百番） | staging drafts | 100 | 0 | 100/100（全升読了。初期の転置読み9図は 2026-11-29 に全盘再読） | 0/100 | 0/100（走査は docs/meijin-mate-scan-all.txt、57圖詰み） |
-| shiroto（素人詰将棋） | staging drafts | 100 | 166 | 96/100（殘る4圖は墨染み・頁取り違えの再讀み待ち） | 0/100 | 0/100（引擎證明の詰みは docs/shiroto-mate-scan.txt に71圖分） |
+| shiroto（素人詰将棋） | staging drafts | 100 | 85 | 97/100（殘る3圖は墨染み） | 0/100 | 0/100（DF-PN の詰み證明は docs/shiroto-dfpn.txt に85圖） |
 
 - seimyo の `?` は 1785→1762 に削減（玉の同定6件・死駒禁則9件・五十九番の飛/角2件。履歴は
   `docs/seimyo-transcription.md`）。
