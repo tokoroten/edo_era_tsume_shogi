@@ -4,7 +4,7 @@
   3  NO_MATE  nodes=163292   
   4  NO_MATE  nodes=1017042  
   5  NO_MATE  nodes=106      
-  6  NO_MATE  nodes=333580   
+  6  HISSHI
   7  MATE     proof=9  nodes=468       7g6h 6g7f G*8f 7f8f 8h9g 8f7f G*8f 7f6f G*7f
   8  MATE     proof=27 nodes=3288      S*3g 2f3g S*1g 2h1g 2d3e 1g2h 3e1g 2h1g 1c3e+ 1g2h G*3i 2h1i 3i2h 1i2h G*1i 1h1i 3e1g 2h1g 4i1i 1g2f 1i1e 2f3e 2e3d N*2e 1e2e 3e4f 2e4e
   9  MATE     proof=19 nodes=6931      1e1i 6h5i G*6h 6i6h 7e8f G*7g 8f7g 6h7i 1i5i 4h5i 7g8h 7i6h G*7i 6h5g G*6h 5g4h G*3h 4h4i R*3i

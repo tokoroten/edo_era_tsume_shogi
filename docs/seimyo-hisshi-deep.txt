@@ -1,7 +1,7 @@
-# hisshi scan: seimyo  found=34
+# hisshi scan: seimyo  found=42
   1  NONE   
   2  NONE   
-  3  TIMEOUT 
+  3  NONE   
   4  HISSHI B*8a
   5  NONE   
   6  HISSHI P*7e
@@ -10,65 +10,65 @@
   9  HISSHI 3d3c+
  10  HISSHI 3d4c+
  11  HISSHI P*1b
- 12  TIMEOUT 
+ 12  NONE   
  13  NONE   
  14  HISSHI 6i6e
  15  HISSHI P*1g
  16  TIMEOUT 
- 17  TIMEOUT 
- 18  TIMEOUT 
+ 17  NONE   
+ 18  NONE   
  19  TIMEOUT 
  20  HISSHI P*6c
  21  TIMEOUT 
- 22  TIMEOUT 
- 23  TIMEOUT 
+ 22  HISSHI 2f2e
+ 23  NONE   
  24  HISSHI 3b3e+
  25  HISSHI 6a8c+
  26  HISSHI 4a3b+
  27  NONE   
  28  HISSHI 7d4a+
- 29  TIMEOUT 
+ 29  NONE   
  30  HISSHI 6b7a+
- 31  TIMEOUT 
+ 31  NONE   
  32  NONE   
- 33  TIMEOUT 
+ 33  NONE   
  34  HISSHI 6b6c
- 35  TIMEOUT 
- 36  TIMEOUT 
- 37  TIMEOUT 
- 38  TIMEOUT 
+ 35  HISSHI 1g2f
+ 36  NONE   
+ 37  NONE   
+ 38  NONE   
  39  HISSHI 1i1e
  40  NONE   
- 41  TIMEOUT 
+ 41  HISSHI 1c6c+
  42  TIMEOUT 
  43  NONE   
- 44  TIMEOUT 
- 45  TIMEOUT 
+ 44  HISSHI 2h2d
+ 45  NONE   
  46  NONE   
- 47  TIMEOUT 
+ 47  NONE   
  48  HISSHI P*4f
  49  HISSHI 7e8e
  50  HISSHI 7c7b+
  51  NONE   
  52  HISSHI 5h5g
  53  HISSHI P*1c
- 54  TIMEOUT 
+ 54  HISSHI 6b6a+
  55  TIMEOUT 
  56  HISSHI 5g6e
- 57  TIMEOUT 
+ 57  HISSHI P*9c
  58  NONE   
  59  NONE   
  60  TIMEOUT 
  61  NONE   
- 62  TIMEOUT 
+ 62  NONE   
  63  NONE   
  64  HISSHI 5i5g
  65  NONE   
  66  NONE   
- 67  TIMEOUT 
+ 67  NONE   
  68  NONE   
  69  HISSHI N*8f
- 70  TIMEOUT 
+ 70  HISSHI N*7c
  71  NONE   
  72  NONE   
  73  NONE   
@@ -76,14 +76,14 @@
  75  NONE   
  76  HISSHI P*8c
  77  HISSHI P*3c
- 78  TIMEOUT 
- 79  TIMEOUT 
- 80  TIMEOUT 
- 81  TIMEOUT 
- 82  TIMEOUT 
+ 78  NONE   
+ 79  NONE   
+ 80  HISSHI 7i8g
+ 81  NONE   
+ 82  NONE   
  83  HISSHI N*7d
  84  HISSHI 6d6c+
- 85  TIMEOUT 
+ 85  NONE   
  86  NONE   
  87  TIMEOUT 
  88  HISSHI 8b7a+
@@ -96,6 +96,6 @@
  95  HISSHI P*1d
  96  TIMEOUT 
  97  TIMEOUT 
- 98  TIMEOUT 
+ 98  NONE   
  99  NONE   
 100  NONE   
