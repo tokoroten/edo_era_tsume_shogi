@@ -195,7 +195,7 @@
 | zukou（将棋図巧） | 正本 problems | 100 | 0 | 100/100 | 100（解答再生） | — |
 | musou（将棋無双） | 正本 problems | 100 | 0 | 100/100 | 100（解答再生） | — |
 | gyokuzu（将棋玉図） | staging drafts | 100 | 0 | 100/100 | 52 | 38 |
-| kinza（将棊絹篩） | staging drafts | 54 | 4,374 | 0/54 | 0 | 0 |
+| kinza（将棊絹篩） | staging drafts | 54 | 4,374（圖なし。手合割の初形＋文字譜） | 0/54 | 0 | 0 |
 | seimyo（将棋精妙 上巻） | staging drafts | 100 | 0 | 100/100 | 52 | 47 |
 | kanju（将棋貫珠 本編） | staging drafts | 50 | 14 | 38/50 | 27 | 20 |
 | meijin（名人詰将棋百番） | staging drafts | 100 | 0 | 100/100 | 95 | 61 |
