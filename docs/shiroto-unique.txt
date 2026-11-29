@@ -1,0 +1,66 @@
+collection: shiroto
+unique: 42  multiple: 21  broken: 0  skip: 37
+
+  1  5 mating first moves: 5b5a 5b7b 7c7b G*6a R*6a
+  2  4 mating first moves: 5b4a 5b6a G*4b G*6b
+  6  2 mating first moves: 7c8b 8c8b
+  7  unique first move: 2c1b+ (depth 3)
+ 10  unique first move: 2f3g (depth 3)
+ 11  unique first move: R*6a (depth 3)
+ 12  unique first move: 1b2b (depth 5)
+ 13  6 mating first moves: B*3c B*5e B*6f B*7g B*8h B*9i
+ 14  unique first move: 6b7c+ (depth 3)
+ 15  unique first move: B*3c (depth 3)
+ 16  unique first move: 4b4a (depth 3)
+ 17  unique first move: 3b2c+ (depth 5)
+ 18  6 mating first moves: 7c8d 8c9d 9e8d 9e9d S*8d S*9d
+ 19  2 mating first moves: G*9h R*9h
+ 21  3 mating first moves: 5c8f 6b9e 8e9e
+ 22  unique first move: 1c2b (depth 7)
+ 23  unique first move: 4i1f (depth 3)
+ 24  unique first move: 2a1a+ (depth 1)
+ 26  10 mating first moves: 4b3a 4b4a 4b5a R*1a R*2a R*3a R*4a R*5a R*6a R*7a
+ 27  6 mating first moves: 6b7a 7b7a 7b8b 9b8b 9c8b N*7c
+ 28  2 mating first moves: 2b1a 2b2a
+ 29  unique first move: 7b8c (depth 5)
+ 30  2 mating first moves: 7c8b 8c8b
+ 32  unique first move: R*9c (depth 1)
+ 33  9 mating first moves: 7c8d 7d8d B*3i B*4h B*5g B*6f B*7e B*8d S*8d
+ 34  unique first move: 5d9d (depth 3)
+ 35  5 mating first moves: 3c2b 3c3b 5b3b 5b5a 5b6a
+ 36  unique first move: P*9b (depth 1)
+ 37  unique first move (with/without 成): 9a8b 9a8b+ (depth 7)
+ 38  4 mating first moves: R*1f R*1g R*1h R*1i
+ 39  6 mating first moves: R*1a R*1b R*1f R*1g R*1h R*1i
+ 40  unique first move: L*2e (depth 5)
+ 42  unique first move: P*9h (depth 1)
+ 43  2 mating first moves: 5c7a 6d7b
+ 44  unique first move: P*1b (depth 1)
+ 45  unique first move: P*9b (depth 1)
+ 46  unique first move: 7c7b+ (depth 3)
+ 49  3 mating first moves: L*1c L*1d L*1e
+ 50  unique first move: 9h9i (depth 11, re-run with 20s budget)
+ 51  unique first move: 2c3b+ (depth 7)
+ 53  unique first move: P*5b (depth 1)
+ 54  6 mating first moves: R*4a R*5a R*6a R*7a R*8a R*9a
+ 55  4 mating first moves: B*6d B*7e B*8f B*9g
+ 56  6 mating first moves: R*1d R*1e R*1f R*1g R*1h R*1i
+ 57  unique first move: 6b5b+ (depth 7)
+ 59  unique first move: 3e2c (depth 3)
+ 60  unique first move: 4h5h (depth 11)
+ 61  unique first move: 8c9b (depth 3)
+ 63  unique first move: 9c8b+ (depth 7)
+ 64  unique first move: B*4d (depth 3)
+ 66  unique first move: P*9f (depth 1)
+ 67  unique first move: P*1b (depth 1)
+ 70  unique first move: 5c4d+ (depth 5)
+ 73  4 mating first moves: 7a6a 7b6a N*4c N*6c
+ 74  unique first move: 2g1h (depth 9)
+ 75  unique first move: 4b3c+ (depth 7)
+ 76  unique first move: 3h4h (depth 7)
+ 78  unique first move: 3c4c+ (depth 3)
+ 80  unique first move: 8g9f (depth 1)
+ 86  unique first move: 9e7g (depth 3)
+ 88  unique first move (with/without 成): 5b4c 5b4c+ (depth 5)
+ 89  unique first move: 6f5f (depth 3)
+ 92  unique first move: R*7c (depth 11)
