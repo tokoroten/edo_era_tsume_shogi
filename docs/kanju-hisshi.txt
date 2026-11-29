@@ -1,0 +1,51 @@
+# hisshi scan: kanju  found=4
+  1  HISSHI R*1b
+  2  NONE   
+  3  SKIP   
+  4  NONE   
+  5  SKIP   
+  6  NONE   
+  7  NONE   
+  8  NONE   
+  9  NONE   
+ 10  NONE   
+ 11  NONE   
+ 12  NONE   
+ 13  HISSHI 9c8a+
+ 14  NONE   
+ 15  NONE   
+ 16  NONE   
+ 17  NONE   
+ 18  NONE   
+ 19  HISSHI 1g3i
+ 20  NONE   
+ 21  NONE   
+ 22  NONE   
+ 23  NONE   
+ 24  NONE   
+ 25  NONE   
+ 26  NONE   
+ 27  NONE   
+ 28  NONE   
+ 29  NONE   
+ 30  SKIP   
+ 31  NONE   
+ 32  SKIP   
+ 33  HISSHI 7h6g
+ 34  NONE   
+ 35  NONE   
+ 36  NONE   
+ 37  SKIP   
+ 38  SKIP   
+ 39  SKIP   
+ 40  SKIP   
+ 41  SKIP   
+ 42  NONE   
+ 43  NONE   
+ 44  NONE   
+ 45  NONE   
+ 46  NONE   
+ 47  NONE   
+ 48  SKIP   
+ 49  SKIP   
+ 50  SKIP   

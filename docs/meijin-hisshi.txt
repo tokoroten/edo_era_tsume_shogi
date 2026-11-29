@@ -1,0 +1,101 @@
+# hisshi scan: meijin  found=19
+  1  HISSHI G*7d
+  2  HISSHI G*9b
+  3  NONE   
+  4  NONE   
+  5  NONE   
+  6  NONE   
+  7  NONE   
+  8  HISSHI S*1a
+  9  NONE   
+ 10  NONE   
+ 11  NONE   
+ 12  NONE   
+ 13  NONE   
+ 14  NONE   
+ 15  HISSHI S*8c
+ 16  HISSHI S*8c
+ 17  NONE   
+ 18  NONE   
+ 19  HISSHI 3b3c
+ 20  NONE   
+ 21  NONE   
+ 22  NONE   
+ 23  HISSHI 1e1b+
+ 24  NONE   
+ 25  NONE   
+ 26  NONE   
+ 27  HISSHI 2d2c+
+ 28  NONE   
+ 29  NONE   
+ 30  NONE   
+ 31  HISSHI B*5a
+ 32  HISSHI P*1g
+ 33  NONE   
+ 34  NONE   
+ 35  NONE   
+ 36  HISSHI P*1c
+ 37  HISSHI 8d6d
+ 38  HISSHI G*4b
+ 39  NONE   
+ 40  HISSHI P*6b
+ 41  HISSHI B*1i
+ 42  NONE   
+ 43  NONE   
+ 44  NONE   
+ 45  NONE   
+ 46  NONE   
+ 47  NONE   
+ 48  NONE   
+ 49  NONE   
+ 50  NONE   
+ 51  NONE   
+ 52  NONE   
+ 53  NONE   
+ 54  NONE   
+ 55  HISSHI N*3g
+ 56  NONE   
+ 57  NONE   
+ 58  NONE   
+ 59  NONE   
+ 60  NONE   
+ 61  NONE   
+ 62  NONE   
+ 63  NONE   
+ 64  NONE   
+ 65  NONE   
+ 66  NONE   
+ 67  NONE   
+ 68  NONE   
+ 69  HISSHI 8a9b+
+ 70  NONE   
+ 71  NONE   
+ 72  NONE   
+ 73  NONE   
+ 74  HISSHI 8h2h
+ 75  NONE   
+ 76  NONE   
+ 77  NONE   
+ 78  NONE   
+ 79  NONE   
+ 80  NONE   
+ 81  NONE   
+ 82  NONE   
+ 83  NONE   
+ 84  NONE   
+ 85  NONE   
+ 86  NONE   
+ 87  NONE   
+ 88  NONE   
+ 89  HISSHI R*3b
+ 90  NONE   
+ 91  NONE   
+ 92  NONE   
+ 93  NONE   
+ 94  NONE   
+ 95  NONE   
+ 96  NONE   
+ 97  NONE   
+ 98  NONE   
+ 99  NONE   
+100  NONE   

@@ -65,7 +65,7 @@
  64  MATE     proof=3  nodes=0         B*4d 2b1c B*2b
  65  MATE     proof=21 nodes=86        3e1e 1f1e 5c1c+ 1b1c 4d3c+ 3b3c 6b2f+ 1e1d 2f2e 1d2c 2e2d 2c1b 2d1c 1b1c L*1e R*1d 1a2b 1c1b 1e1d R*1c R*1a
  66  MATE     proof=11 nodes=74        6d8f 8e8f P*9f 8f9f 7f9f 9e9f 7h8g 9f8e R*8f 8e7e 8g7f
- 67  NO_MATE  nodes=4599     
+ 67  HISSHI (not a mate problem)
  68  MATE     proof=7  nodes=19        S*6e 6d6e G*6d 5c6d 7b5b+ G*5c 3b4c+
  69  MATE     proof=9  nodes=129       3e2e 1e2e G*3e 2e1e 1c1d 1e1d G*2d 1d1e 2d2e
  70  MATE     proof=5  nodes=10        5c4d+ 5e4d 3c6c 5d5e 6c6d

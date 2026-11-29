@@ -1,0 +1,101 @@
+# hisshi scan: shiroto  found=26
+  1  HISSHI R*6b
+  2  HISSHI R*1a
+  3  SKIP   
+  4  SKIP   
+  5  SKIP   
+  6  HISSHI S*1a
+  7  NONE   
+  8  NONE   
+  9  SKIP   
+ 10  NONE   
+ 11  NONE   
+ 12  HISSHI 1c4c+
+ 13  NONE   
+ 14  NONE   
+ 15  NONE   
+ 16  HISSHI 6d6c+
+ 17  NONE   
+ 18  HISSHI S*1a
+ 19  NONE   
+ 20  NONE   
+ 21  NONE   
+ 22  HISSHI 1c1b
+ 23  NONE   
+ 24  HISSHI P*2g
+ 25  NONE   
+ 26  NONE   
+ 27  NONE   
+ 28  HISSHI P*1d
+ 29  NONE   
+ 30  HISSHI 7d6c+
+ 31  NONE   
+ 32  HISSHI R*8a
+ 33  HISSHI S*1a
+ 34  NONE   
+ 35  HISSHI L*1b
+ 36  HISSHI 9i8i
+ 37  NONE   
+ 38  HISSHI P*1b
+ 39  HISSHI P*1b
+ 40  NONE   
+ 41  HISSHI 4d3b+
+ 42  NONE   
+ 43  NONE   
+ 44  NONE   
+ 45  NONE   
+ 46  NONE   
+ 47  HISSHI 9i3c+
+ 48  NONE   
+ 49  NONE   
+ 50  HISSHI 7f7g
+ 51  NONE   
+ 52  NONE   
+ 53  HISSHI 2b1a+
+ 54  NONE   
+ 55  NONE   
+ 56  NONE   
+ 57  HISSHI 2c2b+
+ 58  NONE   
+ 59  NONE   
+ 60  HISSHI 6i7h
+ 61  NONE   
+ 62  NONE   
+ 63  NONE   
+ 64  NONE   
+ 65  NONE   
+ 66  NONE   
+ 67  HISSHI 3c3b+
+ 68  NONE   
+ 69  NONE   
+ 70  HISSHI 6f6a+
+ 71  HISSHI 9c6c+
+ 72  NONE   
+ 73  NONE   
+ 74  NONE   
+ 75  NONE   
+ 76  NONE   
+ 77  NONE   
+ 78  NONE   
+ 79  NONE   
+ 80  NONE   
+ 81  NONE   
+ 82  NONE   
+ 83  NONE   
+ 84  NONE   
+ 85  NONE   
+ 86  NONE   
+ 87  NONE   
+ 88  NONE   
+ 89  NONE   
+ 90  NONE   
+ 91  NONE   
+ 92  NONE   
+ 93  HISSHI 6a7b
+ 94  NONE   
+ 95  NONE   
+ 96  NONE   
+ 97  NONE   
+ 98  NONE   
+ 99  NONE   
+100  NONE   
