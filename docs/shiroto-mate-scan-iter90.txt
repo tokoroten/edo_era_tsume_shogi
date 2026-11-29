@@ -4,3 +4,7 @@
  77  unknown (timeout at depth 13, 90s)
  79  unknown (timeout at depth 11, 90s)
  81  unknown (timeout at depth 11, 90s)
+ 82  unknown (timeout at depth 13, 90s)
+ 83  unknown (timeout at depth 11, 90s)
+ 87  no mate <= 13 plies (proved)
+ 90  unknown (timeout at depth 11, 90s)
