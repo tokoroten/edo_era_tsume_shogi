@@ -80,6 +80,11 @@ def wins(sfen, usi, draw_ply, max_nodes):
         return False
     child = board.copy()
     child.push(mv)
+    if not child.is_check():
+        # A tsume first move must give check.  cshogi's AND-node search also
+        # requires the defender to be in check; calling it on a quiet position
+        # crashes the native solver (found 2026-11-29).
+        return False
     d = cshogi.DfPn(max(draw_ply, 1), max_nodes, max(draw_ply, 1))
     return bool(d.search_andnode(child))
 
