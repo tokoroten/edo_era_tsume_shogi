@@ -98,9 +98,12 @@ edo_era_tsume_shogi/
 │   └── kinza/collection.json ＋ drafts/001.json …（54件・staging。problemsなし）
 ├── collections/taisho/
 │   ├── meijin/collection.json ＋ drafts/001.json …（100件・staging。
-│   │   名人詰将棋百番・PID 935873。SFENは全升?）
+│   │   名人詰将棋百番・PID 935873。100圖すべて讀了で ? は0、
+│   │   詰み證明57圖。docs/meijin-mate-scan-all.txt）
 │   └── shiroto/collection.json ＋ drafts/001.json …（100件・staging。
-│       素人詰将棋・PID 963746。SFENは全升?）
+│       素人詰将棋・PID 963746。96圖讀了（4圖は墨染みで不可）、
+│       詰み證明63圖・うち初手一意42圖。
+│       docs/shiroto-mate-scan.txt, docs/shiroto-unique.txt）
 ├── schema/problem.schema.json    # 問題レコードのJSON Schema（intended_*含む）
 ├── tools/
 │   ├── validate.py               # 検証器（スキーマ/SFEN/解答/詰み/draft・詰手の構造）
