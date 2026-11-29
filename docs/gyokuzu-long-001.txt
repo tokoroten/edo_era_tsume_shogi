@@ -1,0 +1,3 @@
+1 plies limit=9 st=False pv= (4s) timeout=False
+1 plies limit=11 st=False pv= (12s) timeout=False
+1 plies limit=13 st=False pv= (34s) timeout=False
