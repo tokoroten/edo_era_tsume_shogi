@@ -45,3 +45,5 @@
 45 none up to 13 plies (106s)
 46 none up to 13 plies (98s)
 47 none up to 13 plies (103s)
+48 none up to 13 plies (106s)
+49 none up to 13 plies (89s)
