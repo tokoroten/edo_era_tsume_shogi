@@ -236,7 +236,7 @@ Because these records carry no board, legality is not checked here
   round-trips; adopt a df-pn based OSS tsume solver (cf. tanuki-tsume-shogi)
   for yozume / longest-defense proofs. See `docs/research.md` §5.2.
 
-## Suite coverage (2026-11-30, 187 tests)
+## Suite coverage (2026-11-30, 188 tests)
 
 `tests/run_tests.py` is the executable form of this document. Groups:
 
@@ -389,6 +389,7 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 | `tools/build_solutions_doc.py` | docs/<coll>-dfpn.txt から手順表（docs/<coll>-solutions.md）を生成。`all --check` で陳腐化を檢出。 |
 | `tools/verify_pv.py` | 公開した DF-PN の主變化を stdlib の検證器で再生し、全手合法・最終局が詰み・深さ以内を確認する（CI で実行）。 |
 | `tools/build_mate_index.py` | 各走査レポートを `docs/mate-index.json` に統合（mate / no_mate / skipped / hisshi / unique / multiple）。`--check` で陳腐化を檢出。 |
+| `tools/replay_solutions.py` | 正本（図巧・無双）の解答を獨立に再生し、最終局が詰み（無駄合い含む）かを確認する。`--check` で失敗時に exit 1。 |
 
 運用上の決まり:
 

@@ -3145,6 +3145,26 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestHonSolutions(unittest.TestCase):
+    """The 正本 solution lines must replay to mate (無駄合い included)."""
+
+    def test_every_solution_replays(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import replay_solutions as r
+        bad = []
+        total = 0
+        for coll in r.COLLS:
+            for path in sorted(glob.glob(os.path.join(
+                    ROOT, "collections", coll, "problems", "*.json"))):
+                rec = load_json(path)
+                total += 1
+                problem = r.replay(rec)
+                if problem:
+                    bad.append((coll, rec["number"], problem))
+        self.assertEqual(total, 200)
+        self.assertEqual(bad, [], bad[:5])
+
+
 class TestFirstMoveRecheck(unittest.TestCase):
     """docs/first-move-recheck.md counts must match the boards."""
 

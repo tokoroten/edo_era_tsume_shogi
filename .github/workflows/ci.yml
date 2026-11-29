@@ -27,6 +27,9 @@ jobs:
       - name: Material audit
         run: |
           python3 tools/material_audit.py --check
+      - name: Replay 正本 solution lines
+        run: |
+          python3 tools/replay_solutions.py --check
       - name: Check mate index in sync
         run: |
           python3 tools/build_mate_index.py --check
