@@ -94,3 +94,5 @@
 94 mate limit=5 plies=5 pv=3f4g 5h4h 6g5h 4i5i B*6h (1s)
 95 none up to 13 plies (82s)
 96 none up to 13 plies (85s)
+97 none up to 13 plies (83s)
+98 none up to 13 plies (106s)
