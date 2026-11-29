@@ -29,4 +29,3 @@
 | gyokuzu | 100 | 0 | 総数超過 金5枚（印字） |
 | meijin | 60 | 0 | 総数超過 金5枚 |
 | meijin | 90 | 0 | 総数超過 金5枚 |
-| meijin | 92 | 0 | BAD SFEN |
