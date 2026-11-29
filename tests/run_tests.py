@@ -3114,6 +3114,31 @@ class TestShirotoLayoutTable(unittest.TestCase):
                     rows[int(m.group(1))] = line
         return rows
 
+    def _scan_depths(self):
+        depths = {}
+        for rel in ("docs/shiroto-mate-scan.txt",
+                    "docs/shiroto-mate-scan-long.txt"):
+            path = os.path.join(ROOT, rel)
+            if not os.path.exists(path):
+                continue
+            with io.open(path, encoding="utf-8") as f:
+                for line in f:
+                    m = re.match(r"\s*(\d+)\s+mate proven at depth (\d+)", line)
+                    if m:
+                        depths[int(m.group(1))] = int(m.group(2))
+        return depths
+
+    def test_mate_depth_matches_scan(self):
+        rows = self._rows()
+        depths = self._scan_depths()
+        bad = []
+        for n, depth in depths.items():
+            row = rows.get(n, "")
+            m = re.search(r"確定（(\d+)手詰", row)
+            if m and int(m.group(1)) != depth:
+                bad.append((n, int(m.group(1)), depth))
+        self.assertEqual(bad, [], "docs mate depth disagrees with the scan")
+
     def test_state_matches_board_and_mate(self):
         rows = self._rows()
         bad = []
