@@ -382,6 +382,7 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 | `tools/hisshi_check.py` | 必死の候補手を、玉方の全合法手について詰みかどうか檢查する（初手が王手でなくてよい）。 |
 | `tools/mate_scan.py` | コレクションの drafts を深さ1,3,5,…で走査し、詰み／詰みなし證明／時間切れを區別して報告。 |
 | `tools/mate_unique.py` | 詰みの初手が一つに定まるか（unique / multiple / broken）を檢查。multiple は盤面誤りの手掛かり。 |
+| `tools/board_montage.py` | 盤の四隅を與えて9×9の升モンタージュを作る。升目ラベル付きで全81升を見比べられる。 |
 
 運用上の決まり:
 
