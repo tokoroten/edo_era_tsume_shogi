@@ -6,7 +6,7 @@
   "author": null,
   "published_year": 1922,
   "period": "Meiji",
-  "sfen": "?????????/?????????/?????????/?????????/?????????/?????????/?????????/?????????/????????? b - 1",
+  "sfen": "9/9/7R1/9/9/9/4R2+B1/6PS1/4P2k1 b - 1",
   "corrected_sfen": null,
   "correction_note": null,
   "solution_usi": [],
@@ -21,9 +21,9 @@
     "intended_solution_verified": false
   },
   "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
+    "method": "NDL scan reading (staging); board transcribed; mate_search proves a 9-ply mate 2g1h 2i1h 5g1g 1h2i 1g1i 2i3h 2c2g+ 3h4h 2g3g (all gote replies covered); staging keeps solution_usi empty by policy",
     "tool": "tools/validate.py --draft",
-    "checked_date": null,
+    "checked_date": "2026-11-29",
     "transcribed_by": null,
     "transcribed_from": "NDL PID:963746 R0000043左 第七十四図（素人詰将棋・盤面図）",
     "transcribed_date": null,
@@ -45,7 +45,9 @@
   "features": {},
   "notes": [
     "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "頁は R7右=第一図、以降2図ずつ（奇数=右頁、偶数=左頁、RID = 7+(k-1)//2）。"
+    "頁は R7右=第一図、以降2図ずつ（奇数=右頁、偶数=左頁、RID = 7+(k-1)//2）。",
+    "2026-11-29 向き再讀: R43左 第七十四図。盤面: 2三飛・5七飛・2七馬・3八歩・2八銀・5九歩・2九玉。持駒ナシ。向き: 後手=2九玉、先手=2三飛・5七飛・2七馬・3八歩・2八銀・5九歩。9手詰（2g1h 2i1h 5g1g 1h2i 1g1i 2i3h 2c2g+ 3h4h 2g3g）を確認。\\?\\ 81→0。",
+    "9手詰を mate_search で確認（深さ9、全応手詰み）。解の列とは未突合。"
   ],
   "needs_manual_review": true
 }
