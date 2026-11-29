@@ -1,10 +1,10 @@
 collection: meijin
-unique: 26  multiple: 29  broken: 2  skip: 43
+unique: 28  multiple: 29  broken: 0  skip: 43
 
   1  3 mating first moves: G*6b G*8b G*8c
   2  4 mating first moves: 6b7c 6c7c 8e9d 9e9d
   3  7 mating first moves: 5f4e B*1h B*2g B*3f B*4e B*5d B*6c
-  4  no mating first move at depth 9
+  4  unique first move: 4c3b (depth 9, re-run with 20s budget)
   6  6 mating first moves: 7b6c B*1g B*2f B*3e B*4d B*7a
   8  15 mating first moves: 3c2a 3c4a 4f4e 5e4e B*1f B*2c B*2e B*4e B*5f B*6g B*7h B*8i S*2c S*2e S*4e
   9  unique first move: 3c3b+ (depth 5)
@@ -53,7 +53,7 @@ unique: 26  multiple: 29  broken: 2  skip: 43
  83  3 mating first moves: B*6g B*7h B*8i
  85  unique first move: R*7g (depth 5)
  87  unique first move: R*4h (depth 3)
- 88  no mating first move at depth 11
+  88  unique first move: 8c8a+ (depth 11, re-run with 20s budget)
  89  unique first move: R*1c (depth 5)
  91  unique first move: P*4c (depth 1)
  92  4 mating first moves: 7h8g 9h8g G*7f G*8g
