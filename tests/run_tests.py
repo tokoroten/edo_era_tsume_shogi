@@ -2418,6 +2418,23 @@ class TestOpenIssues(unittest.TestCase):
                or not isinstance(x.get("problem"), int)]
         self.assertEqual(bad, [])
 
+    def test_board_q_matches_the_current_draft(self):
+        d = load_json(os.path.join(ROOT, "docs", "open-issues.json"))
+        bad = []
+        for it in d["items"]:
+            if it.get("board_q") is None:
+                continue
+            hits = glob.glob(os.path.join(
+                ROOT, "collections", "*", it["collection"], "drafts",
+                "%03d.json" % it["problem"]))
+            if not hits:
+                bad.append((it["id"], "no draft"))
+                continue
+            cur = load_json(hits[0])["sfen"].count("?")
+            if cur != it["board_q"]:
+                bad.append((it["id"], it["board_q"], cur))
+        self.assertEqual(bad, [])
+
 
 class TestReplayLine(unittest.TestCase):
     """tools/replay_line.py: transcribed lines must replay to a mate."""
