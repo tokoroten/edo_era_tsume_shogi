@@ -292,7 +292,7 @@ def main(argv=None):
             if d["digital"]:
                 ndl_links.append(f'<a href="{html.escape(d["digital"])}">NDLデジタル（書誌ID検索）</a>')
             cards.append(
-                f'<div class="card" id="{html.escape(d["id"])}" data-cid="{html.escape(cid)}" data-q="{d["q"]}">'
+                f'<div class="card" id="{html.escape(d["id"])}" data-cid="{html.escape(cid)}" data-q="{d["q"]}" data-mate="{html.escape((d.get("mate") or {}).get("status", ""))}">'
                 f'<h3>{html.escape(d["id"])}（第{d["number"]}番） '
                 f'<span class="badge">？残 {d["q"]}</span> '
                 f'<span class="badge">{html.escape(d["solver"])}</span> '
@@ -365,6 +365,8 @@ solver候補の表示は未検証の参考情報であり、原典照合を代�
   <button data-f="all">すべて</button>
 {collection_buttons}
   <button data-f="solved-candidate">solver候補あり</button>
+  <button data-f="mate">詰みあり（DF-PN）</button>
+  <button data-f="no_mate">詰み無し（DF-PN）</button>
 </div>
 {"".join(cards)}
 <script>
@@ -373,7 +375,8 @@ document.querySelectorAll(".filter button").forEach((b)=>{{
     const f = b.dataset.f;
     document.querySelectorAll(".card").forEach((c)=>{{
       const show = f === "all" || c.dataset.cid === f ||
-        (f === "solved-candidate" && /solver候補/.test(c.textContent));
+        (f === "solved-candidate" && /solver候補/.test(c.textContent)) ||
+        ((f === "mate" || f === "no_mate") && c.dataset.mate === f);
       c.style.display = show ? "" : "none";
     }});
   }});
