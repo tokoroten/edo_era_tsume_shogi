@@ -99,6 +99,24 @@ checked by software validation.
   transcriptions (board facts + main lines only, no commentary); see
   `docs/provenance.md`, `docs/data-policy.md`, `docs/data-acquisition.md`.
 
+## Current verification status (2026-11-30)
+
+| collection | boards | mate proofs | hisshi (quiet win) | no mate |
+|---|---:|---:|---:|---:|
+| Gyokuzu | 100 | 52 | 6 | 42 |
+| Seimyo | 100 | 52 | 8 | 40 |
+| Meijin | 100 | 95 | 1 | 4 |
+| Shiroto | 96 | 84 | 9 | 3 |
+| Kanju | 38 | 27 | 2 | 9 |
+| Zuko / Muso | 100 + 100 | 200 (solution replay) | — | — |
+
+- Mate proofs and first-move uniqueness: `docs/mate-index.json` (generated from
+  `docs/<collection>-dfpn.txt` / `-unique-dfpn.txt`).
+- 必死 (hisshi) = positions won by a quiet move, not by a checking tsume:
+  `docs/hisshi.md`.
+- Every published mate line is replayed with the stdlib validator
+  (`tools/verify_pv.py`): 310/310.
+
 ## Repository layout
 
 ```text
