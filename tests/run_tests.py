@@ -3101,5 +3101,37 @@ class TestMateScanReports(unittest.TestCase):
             self.assertEqual(dup, [], "%s repeats figures" % rel)
 
 
+class TestShirotoLayoutTable(unittest.TestCase):
+    """docs/shiroto-layout.md must agree with the drafts it describes."""
+
+    def _rows(self):
+        path = os.path.join(ROOT, "docs", "shiroto-layout.md")
+        rows = {}
+        with io.open(path, encoding="utf-8") as f:
+            for line in f:
+                m = re.match(r"\| (\d+) \|", line)
+                if m:
+                    rows[int(m.group(1))] = line
+        return rows
+
+    def test_state_matches_board_and_mate(self):
+        rows = self._rows()
+        bad = []
+        pattern = os.path.join(ROOT, "collections", "taisho", "shiroto",
+                               "drafts", "*.json")
+        for path in sorted(glob.glob(pattern)):
+            rec = load_json(path)
+            n = rec["number"]
+            row = rows.get(n, "")
+            full = "?" not in (rec.get("sfen") or "")
+            has_mate = any(re.search(r"\d+手詰|で詰み證明", x)
+                           for x in rec.get("notes") or [])
+            if full != (u"確定" in row):
+                bad.append((n, "board")) 
+            if has_mate != bool(re.search(r"確定（\d+手詰", row)):
+                bad.append((n, "mate"))
+        self.assertEqual(bad, [], "shiroto-layout rows disagree with drafts")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
