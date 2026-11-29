@@ -389,3 +389,25 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 - 手數は**證明深さ**（全応手を覆った深さ）で書く。主變化の長さではない。
 - 走査の「時間切れ」は unknown と書き、詰みなしと混同しない。
 - `?` が残る升は、初手や合駒の行き先として空升が確定した場合を除き、推測で埋めない。
+
+## 一括チェック（手元で回す順序・2026-11-29）
+
+CI（.github/workflows/ci.yml）と同じ順で、ローカルでも次を通すと安全。
+
+```
+python tools/validate.py "collections/*/*/problems/*.json"
+python tools/validate.py "collections/*/*/collection.json"
+python tools/validate.py --draft
+python tools/validate.py --procedures
+python tools/material_audit.py --check
+python tests/run_tests.py
+python tools/build_web.py --check
+python tools/build_drafts_page.py --check
+python tools/build_procedures_page.py --check
+python tools/build_review_page.py --check
+```
+
+- 盤面を1枚でも直したら、`material_audit.py --write` と `--squares --write` を
+  先に流してから `--check`（材數・升の臺帳を更新する）。
+- docs の表（手數・`?` 合計）はテストが機械照合するので、データを直したら
+  同じ回で docs も直す。
