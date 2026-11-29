@@ -68,14 +68,28 @@ def peaks(v, offset, need):
             for g in out]
 
 
-def borders(cands, minsep, maxsep):
-    """Strongest pair of candidates that is one board wide."""
-    best, score = None, -1.0
-    for i, (p1, s1) in enumerate(cands):
-        for p2, s2 in cands[i + 1:]:
+def borders(cands, minsep, maxsep, n=10, tol=8.0):
+    """Best pair of candidates that is one board wide.
+
+    A pair is scored first by how many of its evenly spaced interior
+    positions land on a real detection, and only then by run strength: a
+    strong line of caption text below the board would otherwise win.
+    """
+    best, score = None, None
+    for i, (p1, _) in enumerate(cands):
+        for p2, _ in cands[i + 1:]:
             gap = p2 - p1
-            if minsep <= gap <= maxsep and s1 + s2 > score:
-                best, score = (p1, p2), s1 + s2
+            if not (minsep <= gap <= maxsep):
+                continue
+            step = gap / (n - 1)
+            fit = [p1 + step * k for k in range(n)]
+            hits = sum(1 for f in fit
+                       if min(abs(f - q) for q, _ in cands) <= tol)
+            strength = sum(s for q, s in cands
+                           if min(abs(q - f) for f in fit) <= tol)
+            sc = (hits, strength)
+            if score is None or sc > score:
+                best, score = (p1, p2), sc
     return best
 
 
