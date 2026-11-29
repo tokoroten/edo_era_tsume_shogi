@@ -9,3 +9,7 @@
 19 mate depth=11 pv=3b2b (0s)
 22 none up to 13 plies (50s)
 33 none up to 13 plies (50s)
+34 none up to 13 plies (50s)
+39 none up to 13 plies (50s)
+43 none up to 13 plies (50s)
+45 none up to 13 plies (50s)
