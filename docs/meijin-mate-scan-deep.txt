@@ -7,3 +7,5 @@
 11 mate depth=11 pv=4a8a 8c7c 8a7b 7c7b 3d6a 7b8a 2h8h 8a9a 7e6d 9a9b 8h8c (17s)
 12 mate depth=11 pv=7b8c+ (0s)
 19 mate depth=11 pv=3b2b (0s)
+22 none up to 13 plies (50s)
+33 none up to 13 plies (50s)
