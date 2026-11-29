@@ -48,7 +48,7 @@
 | kanju | 5 | R0000007左 | 9五 | と。側のみ。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/7 |
 | kanju | 13 | R0000011左 | 8五 | 香。側のみ。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/11 |
 | kanju | 32 | R0000021右 | 1三 | と。側のみ。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/21 |
-| kanju | 37 | R0000023左 | 9六・5六 | と。側のみ。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/23 |
+| kanju | 37 | R0000023左 | 5六 | と。側のみ（9六 は +P で確定）。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/23 |
 | kanju | 39 | R0000024左 | 2五 | 桂だが材数5枚で保留。draft の桂のどれかが誤り | https://dl.ndl.go.jp/pid/861191/1/24 |
 | kanju | 40 | R0000025右 | 4九 | 草書（と/香クラス）。種類と側。draft は空だった | https://dl.ndl.go.jp/pid/861191/1/25 |
 | kanju | 48 | R0000029右 | 2五 | 草書（馬/鳥クラス）。種類と側。draft は空だった（1一 の香は実在を確認） | https://dl.ndl.go.jp/pid/861191/1/29 |
