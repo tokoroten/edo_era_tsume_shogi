@@ -124,3 +124,9 @@
 - 素人の殘りは墨染みの4圖、貫珠は「と」の側が字形で決まらない15升（詰手卷で決める）。
 - 検証の道具は tools/ に6つ追加（grid_lines / sfen_from_cells / hisshi_check /
   mate_scan / mate_unique / board_montage）。手數はすべて**證明深さ（plies）**。
+
+## 詰み證明の最新値（2026-11-29・DF-PN）
+
+上の表の「詰み證明」欄は Python 搜索時點の古い値。現在は
+`docs/<collection>-dfpn.txt` が正本で、名人91・素人80・精妙52・玉図52・貫珠26 が
+MATE。打ち歩詰めを許していた舊證明が數件あり、詳細は docs/dfpn-acceleration.md。

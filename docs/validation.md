@@ -383,6 +383,7 @@ alidate.is_attacked は全駒について pseudo_targets（走査線）を呼ん
 | `tools/mate_scan.py` | コレクションの drafts を深さ1,3,5,…で走査し、詰み／詰みなし證明／時間切れを區別して報告。 |
 | `tools/mate_unique.py` | 詰みの初手が一つに定まるか（unique / multiple / broken）を檢查。multiple は盤面誤りの手掛かり。 |
 | `tools/board_montage.py` | 盤の四隅を與えて9×9の升モンタージュを作る。升目ラベル付きで全81升を見比べられる。 |
+| `tools/dfpn_scan.py` | cshogi の DF-PN で詰みを高速に走査する（任意依存。未導入でも `--help` は通る）。證明深さは `draw_ply` の最小値で測る。docs/dfpn-acceleration.md。 |
 
 運用上の決まり:
 
