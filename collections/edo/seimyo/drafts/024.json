@@ -3,7 +3,9 @@
   "collection_id": "seimyo",
   "correction_note": null,
   "corrected_sfen": null,
-  "features": {},
+  "features": {
+    "problem_kind": "hisshi"
+  },
   "id": "seimyo-024",
   "intended_solution_moves": null,
   "intended_solution_source": "NDL PID:861217 R0000008 第24番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
@@ -21,7 +23,8 @@
     "多数決SFEN: 5B1nk/3+P2R2/3?1s1p1/7P1/6?2/9/9/9/9 b P 1 (?=2)。二歩・死駒・初手前王手なし。初手 二一歩 は持駒の歩を1二へ打つ/1三歩→1二 で、1一玉への直接王手。",
     "status.position_verified は false のまま、needs_manual_review: true 維持。Muse 未回答・2升未決を notes に明記。",
     "2026-11-25 撤回: 「1手詰 歩打12」は打ち歩詰め（反則）を詰みと数えた誤り。着手生成を修正した結果、この盤面に1手詰は無い。",
-    "2026-11-25 盤面のみ採用 (? 2→0): cellsheet（罫線較正つき原寸）で 6三=R・3五=g を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。"
+    "2026-11-25 盤面のみ採用 (? 2→0): cellsheet（罫線較正つき原寸）で 6三=R・3五=g を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
+    "2026-11-30 必死問題として分類: hisshi_check --all で 6c4c（王手でない靜かな手）の後、玉方の全9應手が7手以内に詰むことを確認。したがって詰将棋ではなく必死。記錄の初手 二一歩 は打ち歩詰めで無效。features.problem_kind=hisshi。"
   ],
   "number": 24,
   "period": "Meiji",

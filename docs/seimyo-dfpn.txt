@@ -22,7 +22,7 @@
  21  MATE     proof=17 nodes=1494      S*8b 9c9b 8c9a+ 9b8b 6b7c+ 8b7c 8f7e 6e7e 3b7b 7c6c 6g7e 6c6d G*6c 6d5d 7b7d+ R*6d 7d6d
  22  MATE     proof=23 nodes=1773      2c3d+ 2e3d 9g4b 3c4b 2f2b S*3b 2b3b+ 4b5c 3b5b 5c6d 5b5d 6d7e 5d7d 7e8f 7d8e 8f9g S*8h 9g9h P*9i 8i9i 8h9i 9h9i G*8i
  23  MATE     proof=11 nodes=125       4c8c+ 8b9a 8c9d 8a9c P*9b 9a9b 9e8c+ 9b8a 7i7b+ 8a9a 7b8b
- 24  NO_MATE  nodes=6402     
+ 24  HISSHI (not a mate problem)
  25  MATE     proof=25 nodes=1560      G*7b 7d7b 6a7b+ 7a7b 9f6c 7b8b R*7b 8b9c 7b9b 9c8d P*8e 8d7c 9b7b 7c6d 7b7d+ 6d5e 7d5d 5e4f 5d4e 4f3g 4e4g 3g2f 4g2g 2f3e G*4e
  26  MATE     proof=13 nodes=739       5c1c 2a1c P*1b 1a1b G*2c 1b1a 2c2b 1a2b 3e2c+ 2b1a P*1b 1a2a 4a3b+
  27  NO_MATE  nodes=3        
