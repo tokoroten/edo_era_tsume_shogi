@@ -3260,6 +3260,23 @@ class TestMateIndex(unittest.TestCase):
             self.assertEqual(total, 100 if coll != "kanju" else 50, coll)
 
 
+    def test_hisshi_flag_matches_the_scan(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_mate_index as b
+        data = b.build()["collections"]
+        bad = []
+        for coll, block in data.items():
+            flagged = set(block.get("hisshi", []))
+            for path in glob.glob(os.path.join(ROOT, "collections", "*", coll,
+                                               "drafts", "*.json")):
+                rec = load_json(path)
+                is_hisshi = ((rec.get("features") or {}).get("problem_kind")
+                             == "hisshi")
+                if is_hisshi != (rec["number"] in flagged):
+                    bad.append((coll, rec["number"]))
+        self.assertEqual(bad, [])
+
+
 class TestVerifyPv(unittest.TestCase):
     """Every published DF-PN line must replay to a mate with the validator."""
 
