@@ -3181,6 +3181,27 @@ class TestFirstMoveRecheck(unittest.TestCase):
             self.assertEqual(int(m.group(2)), total - ok, cid)
 
 
+    def test_flags_match_failures(self):
+        """Every record that no longer checks is flagged needs_recheck."""
+        for cid, coll in (("seimyo", "edo/seimyo"), ("kanju", "meiji/kanju")):
+            moves = load_json(os.path.join(ROOT, "docs",
+                                           "%s-first-moves.json" % cid))["moves"]
+            for m in moves:
+                rec = load_json(os.path.join(
+                    ROOT, "collections", coll, "drafts",
+                    "%03d.json" % m["number"]))
+                if "?" in rec["sfen"]:
+                    continue
+                bd, errs = validate.parse_sfen(rec["sfen"])
+                kw = validate.find_king(bd, "w")
+                pos = bd.clone()
+                pos.sq[(m["file"], m["rank"])] = ["b", m["piece"],
+                                                  bool(m["promoted"])]
+                ok = kw is not None and validate.is_attacked(pos, kw, "b")
+                self.assertEqual(bool(m.get("needs_recheck")), not ok,
+                                 (cid, m["number"]))
+
+
 class TestMateIndex(unittest.TestCase):
     """docs/mate-index.json must equal what the generator produces."""
 
