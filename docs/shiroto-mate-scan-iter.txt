@@ -2,3 +2,7 @@
  31  unknown (timeout at depth 9, 30s)
  41  no mate <= 13 plies (proved)
  47  no mate <= 13 plies (proved)
+ 48  unknown (timeout at depth 9, 30s)
+ 52  no mate <= 13 plies (proved)
+ 58  unknown (timeout at depth 11, 30s)
+ 65  no mate <= 13 plies (proved)
