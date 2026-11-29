@@ -6,3 +6,8 @@
  52  no mate <= 13 plies (proved)
  58  unknown (timeout at depth 11, 30s)
  65  no mate <= 13 plies (proved)
+ 72  mate proven at depth 9: 4c3a+ 2b3a 5c3c 3b2a 4b3a+ 2a1a 3a2b
+ 77  unknown (timeout at depth 11, 30s)
+ 79  unknown (timeout at depth 9, 30s)
+ 81  unknown (timeout at depth 11, 30s)
+ 82  unknown (timeout at depth 11, 30s)
