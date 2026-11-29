@@ -3368,6 +3368,16 @@ class TestQuietWin(unittest.TestCase):
             self.assertEqual(sorted(expected), sorted(got), coll)
 
 
+class TestDocLinks(unittest.TestCase):
+    """Every local Markdown link must point at a file that exists."""
+
+    def test_links_resolve(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import check_doc_links
+        bad = check_doc_links.check()
+        self.assertEqual(bad, [], bad[:10])
+
+
 class TestVerifyPv(unittest.TestCase):
     """Every published DF-PN line must replay to a mate with the validator."""
 

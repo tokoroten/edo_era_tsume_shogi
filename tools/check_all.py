@@ -33,6 +33,7 @@ CHECKS = [
     ("drafts page", ["tools/build_drafts_page.py", "--check"]),
     ("procedures page", ["tools/build_procedures_page.py", "--check"]),
     ("review page", ["tools/build_review_page.py", "--check"]),
+    ("doc links", ["tools/check_doc_links.py", "--check"]),
     ("test suite", ["tests/run_tests.py"]),
 ]
 
