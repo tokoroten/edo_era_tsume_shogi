@@ -380,6 +380,10 @@ docs/meijin-mate-scan-all.txt の "limit"（全応手を覆った證明深さ）
 
 ## 初手の一意性（2026-11-29・docs/meijin-unique.txt）
 
+> **2026-11-30 追記**: 現在の正本は DF-PN 版 `docs/meijin-unique-dfpn.txt`。
+> 詰み證明は **95圖**、初手一意は **unique 61 / multiple 34**。以下の 57圖
+> は 2026-11-29 時點（純 Python 走査）の記錄。
+
 詰みを證明した57圖について、初手が一つに定まるかを檢查した（成/不成は同一手）。
 
 - **unique 28 / multiple 29 / broken 0**（broken は豫算切れの見かけで、20秒で unique と確認）。
