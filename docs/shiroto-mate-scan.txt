@@ -179,3 +179,33 @@ mates: 60  none: 16  unknown: 21  skipped: 3
  68  mate proven at depth 7: S*6e 6d6e G*6d 5c6d 7b5b+ 4d5c 3b4c+
  69  mate proven at depth 9: 3e2e 1d2e G*1d
  71  mate proven at depth 7: 7e6d 5e6d 9c6c+ 6d5e 5c5d 4e5d 4c5d
+
+## iterative pass (1..13, 30s each, iterative deepening)
+# working file: 反復深化（1..13・各30秒）。結果は shiroto-mate-scan.txt に統合する。
+ 25  no mate <= 13 plies (proved)
+ 31  unknown (timeout at depth 9, 30s)
+ 41  no mate <= 13 plies (proved)
+ 47  no mate <= 13 plies (proved)
+ 48  unknown (timeout at depth 9, 30s)
+ 52  no mate <= 13 plies (proved)
+ 58  unknown (timeout at depth 11, 30s)
+ 65  no mate <= 13 plies (proved)
+ 72  mate proven at depth 9: 4c3a+ 2b3a 5c3c 3b2a 4b3a+ 2a1a 3a2b
+ 77  unknown (timeout at depth 11, 30s)
+ 79  unknown (timeout at depth 9, 30s)
+ 81  unknown (timeout at depth 11, 30s)
+ 82  unknown (timeout at depth 11, 30s)
+ 83  unknown (timeout at depth 11, 30s)
+ 84  no mate <= 13 plies (proved)
+ 85  no mate <= 13 plies (proved)
+ 87  unknown (timeout at depth 13, 30s)
+ 90  unknown (timeout at depth 11, 30s)
+ 91  no mate <= 13 plies (proved)
+ 93  no mate <= 13 plies (proved)
+ 94  no mate <= 13 plies (proved)
+ 95  unknown (timeout at depth 13, 30s)
+ 96  unknown (timeout at depth 9, 30s)
+ 97  unknown (timeout at depth 9, 30s)
+ 98  unknown (timeout at depth 7, 30s)
+ 99  unknown (timeout at depth 9, 30s)
+100  unknown (timeout at depth 13, 30s)
