@@ -1853,6 +1853,22 @@ class TestDraftProvenance(unittest.TestCase):
                     bad.append(os.path.basename(path))
         self.assertEqual(bad, [], "drafts not flagged: %s" % bad[:5])
 
+    def test_draft_kings_are_not_in_check_at_the_start(self):
+        bad = []
+        for path in glob.glob(os.path.join(
+                ROOT, "collections", "*", "*", "drafts", "*.json")):
+            rec = load_json(path)
+            sfen = rec.get("sfen", "")
+            if "?" in sfen:
+                continue
+            bd, errs = validate.parse_sfen(sfen)
+            if errs:
+                continue
+            k = validate.find_king(bd, "w")
+            if k is not None and validate.is_attacked(bd, k, "b"):
+                bad.append((rec.get("collection_id"), rec.get("number")))
+        self.assertEqual(bad, [], "gote king in check at the start: %s" % bad)
+
     def test_summary_q_totals_match(self):
         import re
         with open(os.path.join(ROOT, "docs", "progress.md"),
