@@ -3145,6 +3145,45 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestPrintedFirstMoveReports(unittest.TestCase):
+    """docs/*-first-move-check.txt: figures exist and totals match rows."""
+
+    def _paths(self):
+        return sorted(glob.glob(os.path.join(ROOT, "docs",
+                                             "*-first-move-check.txt")))
+
+    def _numbers(self):
+        nums = set()
+        for path in glob.glob(os.path.join(ROOT, "collections", "*", "*",
+                                           "drafts", "*.json")):
+            nums.add(load_json(path)["number"])
+        return nums
+
+    def test_only_existing_figures(self):
+        self.assertTrue(self._paths(), "no first-move reports found")
+        have = self._numbers()
+        for path in self._paths():
+            with io.open(path, encoding="utf-8") as f:
+                for line in f:
+                    m = re.match(r"\s*(\d+)\s+([A-Z_]+)\s", line)
+                    if m:
+                        self.assertIn(int(m.group(1)), have, path)
+
+    def test_header_totals_match_rows(self):
+        for path in self._paths():
+            with io.open(path, encoding="utf-8") as f:
+                lines = f.read().splitlines()
+            head = lines[0]
+            declared = {k: int(v) for k, v in re.findall(r"(\w+)=(\d+)", head)}
+            declared.pop("MATCH", None)
+            rows = {}
+            for line in lines[1:]:
+                m = re.match(r"\s*(\d+)\s+([A-Z_]+)\s", line)
+                if m:
+                    rows[m.group(2)] = rows.get(m.group(2), 0) + 1
+            self.assertEqual(declared, rows, path)
+
+
 class TestShirotoLayoutTable(unittest.TestCase):
     """docs/shiroto-layout.md must agree with the drafts it describes."""
 

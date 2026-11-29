@@ -92,6 +92,7 @@ def main(argv):
     ap.add_argument('--max-nodes', type=int, default=3000000)
     ap.add_argument('--allow-drop-fallback', action='store_true',
                     help='if no piece can reach, also try the move as a drop')
+    ap.add_argument('--out', help='also write the text report here')
     args = ap.parse_args(argv)
     if '--help' in argv or '-h' in argv:
         print(__doc__.strip())
@@ -143,10 +144,21 @@ def main(argv):
               % (args.collection,
                  '  '.join('%s=%d' % (k, v)
                            for k, v in sorted(counts.items()))))
+        lines = []
         for num, status, raw, extra in rows:
             if status != 'MATCH':
-                print('%3d  %-22s printed=%-9s %s'
-                      % (num, status, raw or '?', extra))
+                lines.append('%3d  %-22s printed=%-9s %s'
+                             % (num, status, raw or '?', extra))
+        if args.out:
+            with io.open(args.out, 'w', encoding='utf-8',
+                         newline='\n') as f:
+                f.write('# printed first move: %s  %s\n'
+                        % (args.collection,
+                           '  '.join('%s=%d' % (k, v)
+                                     for k, v in sorted(counts.items()))))
+                f.write('\n'.join(lines) + '\n')
+        for line in lines:
+            print(line)
     return 0
 
 
