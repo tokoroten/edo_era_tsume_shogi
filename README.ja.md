@@ -101,8 +101,8 @@ edo_era_tsume_shogi/
 │   │   名人詰将棋百番・PID 935873。100圖すべて讀了で ? は0、
 │   │   詰み證明95圖。docs/meijin-dfpn.txt）
 │   └── shiroto/collection.json ＋ drafts/001.json …（100件・staging。
-│       素人詰将棋・PID 963746。97圖讀了（3圖は墨染みで不可）、
-│       詰み證明85圖・うち初手一意59圖。
+│       素人詰将棋・PID 963746。96圖讀了（4圖は墨染みで不可）、
+│       詰み證明84圖・うち初手一意58圖。
 │       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt）
 ├── schema/problem.schema.json    # 問題レコードのJSON Schema（intended_*含む）
 ├── tools/

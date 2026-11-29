@@ -119,8 +119,8 @@ edo_era_tsume_shogi/
 │   │   名人詰将棋百番, PID 935873; all 100 boards read, 0 `?`,
 │   │   95 mates proved — docs/meijin-dfpn.txt)
 │   └── shiroto/collection.json + drafts/001.json … (100, staging;
-│       素人詰将棋, PID 963746; 97 boards read (3 blocked by ink
-│       blots), 85 mates proved, 59 of them unique first move —
+│       素人詰将棋, PID 963746; 96 boards read (4 blocked by ink
+│       blots), 84 mates proved, 58 of them unique first move —
 │       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt)
 ├── schema/problem.schema.json    # JSON Schema (incl. intended_* fields)
 ├── tools/
