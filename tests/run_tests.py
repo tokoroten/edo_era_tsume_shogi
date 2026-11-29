@@ -3145,6 +3145,42 @@ class TestDfpnUniqueReports(unittest.TestCase):
             self.assertEqual(declared, rows, path)
 
 
+class TestFirstMoveRecheck(unittest.TestCase):
+    """docs/first-move-recheck.md counts must match the boards."""
+
+    def _ok(self, cid, coll):
+        moves = load_json(os.path.join(ROOT, "docs",
+                                       "%s-first-moves.json" % cid))["moves"]
+        ok = 0
+        total = 0
+        for m in moves:
+            rec = load_json(os.path.join(ROOT, "collections", coll, "drafts",
+                                         "%03d.json" % m["number"]))
+            if "?" in rec["sfen"]:
+                continue
+            total += 1
+            bd, errs = validate.parse_sfen(rec["sfen"])
+            self.assertEqual(errs, [])
+            kw = validate.find_king(bd, "w")
+            pos = bd.clone()
+            pos.sq[(m["file"], m["rank"])] = ["b", m["piece"],
+                                              bool(m["promoted"])]
+            if kw is not None and validate.is_attacked(pos, kw, "b"):
+                ok += 1
+        return ok, total
+
+    def test_doc_counts_match(self):
+        text = io.open(os.path.join(ROOT, "docs", "first-move-recheck.md"),
+                       encoding="utf-8").read()
+        for cid, coll, label in (("seimyo", "edo/seimyo", "精妙"),
+                                 ("kanju", "meiji/kanju", "貫珠")):
+            ok, total = self._ok(cid, coll)
+            m = re.search(r"\| %s \| (\d+) \| (\d+) \| (\d+)" % label, text)
+            self.assertIsNotNone(m, cid)
+            self.assertEqual(int(m.group(1)), ok, cid)
+            self.assertEqual(int(m.group(2)), total - ok, cid)
+
+
 class TestMateIndex(unittest.TestCase):
     """docs/mate-index.json must equal what the generator produces."""
 
