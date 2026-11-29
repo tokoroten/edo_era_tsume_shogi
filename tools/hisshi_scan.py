@@ -84,8 +84,11 @@ def job(args):
                     if max_seconds else None)
         move, n = find_hisshi(rec["sfen"], max_nodes, max_draw=draw,
                               mode=mode, deadline=deadline)
-        out.update({"status": "HISSHI" if move else "NONE",
-                    "move": move, "replies": n})
+        if move == "TIMEOUT":
+            out.update({"status": "TIMEOUT", "move": None})
+        else:
+            out.update({"status": "HISSHI" if move else "NONE",
+                        "move": move, "replies": n})
     except Exception as exc:
         out.update({"status": "ERROR", "error": str(exc)})
     return out
