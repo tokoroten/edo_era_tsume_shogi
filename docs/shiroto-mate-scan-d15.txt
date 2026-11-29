@@ -1,3 +1,4 @@
+# working file: 第3走査（深さ15）。結果は shiroto-mate-scan.txt に統合済み。
   8  unknown (timeout at depth 15)
  20  unknown (timeout at depth 15)
  31  unknown (timeout at depth 15)

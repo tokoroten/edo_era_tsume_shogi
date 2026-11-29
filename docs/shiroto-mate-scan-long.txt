@@ -1,3 +1,4 @@
+# working file: 深さ13・180秒の走査（打ち切り）。豫算切れの記録用。
   8  unknown (timeout at depth 13, 180s)
  20  unknown (timeout at depth 13, 180s)
  31  unknown (timeout at depth 13, 180s)

@@ -1,3 +1,4 @@
+# working file: 反復深化（1..13・各30秒）。結果は shiroto-mate-scan.txt に統合する。
  25  no mate <= 13 plies (proved)
  31  unknown (timeout at depth 9, 30s)
  41  no mate <= 13 plies (proved)
@@ -11,3 +12,11 @@
  79  unknown (timeout at depth 9, 30s)
  81  unknown (timeout at depth 11, 30s)
  82  unknown (timeout at depth 11, 30s)
+ 83  unknown (timeout at depth 11, 30s)
+ 84  no mate <= 13 plies (proved)
+ 85  no mate <= 13 plies (proved)
+ 87  unknown (timeout at depth 13, 30s)
+ 90  unknown (timeout at depth 11, 30s)
+ 91  no mate <= 13 plies (proved)
+ 93  no mate <= 13 plies (proved)
+ 94  no mate <= 13 plies (proved)
