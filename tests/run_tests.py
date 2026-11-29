@@ -3349,6 +3349,25 @@ class TestQuietWin(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
+    def test_quiet_wins_match_the_drafts(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_mate_index as b
+        data = b.build()["collections"]
+        for coll, block in data.items():
+            expected = []
+            for path in glob.glob(os.path.join(
+                    ROOT, "collections", b.COLL_PATHS[coll], "drafts",
+                    "*.json")):
+                rec = load_json(path)
+                f = rec.get("features") or {}
+                if f.get("quiet_win"):
+                    expected.append((rec["number"], f["quiet_win"],
+                                     f.get("quiet_win_depth", 1)))
+            got = [(q["number"], q["move"], q["depth"])
+                   for q in block["quiet_wins"]]
+            self.assertEqual(sorted(expected), sorted(got), coll)
+
+
 class TestVerifyPv(unittest.TestCase):
     """Every published DF-PN line must replay to a mate with the validator."""
 

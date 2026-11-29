@@ -2049,7 +2049,8 @@
       "S*5d"
      ]
     }
-   ]
+   ],
+   "quiet_wins": []
   },
   "shiroto": {
    "mate": [
@@ -3752,6 +3753,13 @@
       "S*7b"
      ]
     }
+   ],
+   "quiet_wins": [
+    {
+     "number": 67,
+     "move": "3c3b+",
+     "depth": 1
+    }
    ]
   },
   "gyokuzu": {
@@ -4971,6 +4979,33 @@
       "P*1d",
       "S*1d"
      ]
+    }
+   ],
+   "quiet_wins": [
+    {
+     "number": 1,
+     "move": "G*7c",
+     "depth": 1
+    },
+    {
+     "number": 23,
+     "move": "B*5c",
+     "depth": 15
+    },
+    {
+     "number": 54,
+     "move": "2g3h",
+     "depth": 15
+    },
+    {
+     "number": 82,
+     "move": "2d2c",
+     "depth": 15
+    },
+    {
+     "number": 91,
+     "move": "6b6a+",
+     "depth": 1
     }
    ]
   },
@@ -6326,6 +6361,38 @@
       "N*2c"
      ]
     }
+   ],
+   "quiet_wins": [
+    {
+     "number": 24,
+     "move": "6c4c",
+     "depth": 1
+    },
+    {
+     "number": 28,
+     "move": "7d4a+",
+     "depth": 15
+    },
+    {
+     "number": 30,
+     "move": "6b7a+",
+     "depth": 15
+    },
+    {
+     "number": 48,
+     "move": "P*4f",
+     "depth": 15
+    },
+    {
+     "number": 50,
+     "move": "7c7b+",
+     "depth": 15
+    },
+    {
+     "number": 64,
+     "move": "5i5g",
+     "depth": 15
+    }
    ]
   },
   "kanju": {
@@ -7020,6 +7087,18 @@
       "R*2c",
       "R*4d"
      ]
+    }
+   ],
+   "quiet_wins": [
+    {
+     "number": 14,
+     "move": "2e1d",
+     "depth": 15
+    },
+    {
+     "number": 15,
+     "move": "9b7d+",
+     "depth": 15
     }
    ]
   }

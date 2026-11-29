@@ -26,6 +26,7 @@ Usage:
     python tools/build_mate_index.py --check
 """
 import argparse
+import glob
 import io
 import json
 import os
@@ -81,6 +82,27 @@ def parse_unique(path):
     return out
 
 
+COLL_PATHS = {
+    "meijin": "taisho/meijin", "shiroto": "taisho/shiroto",
+    "gyokuzu": "edo/gyokuzu", "seimyo": "edo/seimyo",
+    "kanju": "meiji/kanju",
+}
+
+
+def quiet_wins(coll):
+    """[{number, move, depth}] for drafts whose features carry a quiet win."""
+    out = []
+    pattern = os.path.join(ROOT, "collections", COLL_PATHS.get(coll, ""),
+                           "drafts", "*.json")
+    for path in sorted(glob.glob(pattern)):
+        rec = json.load(open(path, encoding="utf-8"))
+        f = rec.get("features") or {}
+        if f.get("quiet_win"):
+            out.append({"number": rec["number"], "move": f["quiet_win"],
+                        "depth": f.get("quiet_win_depth", 1)})
+    return out
+
+
 def build():
     data = {"generated_with": "docs/<coll>-dfpn.txt + "
                              "docs/<coll>-unique-dfpn.txt",
@@ -92,6 +114,7 @@ def build():
             continue
         block = parse_scan(scan)
         block.update(parse_unique(uniq))
+        block["quiet_wins"] = quiet_wins(coll)
         data["collections"][coll] = block
     return data
 
