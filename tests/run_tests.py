@@ -3239,6 +3239,28 @@ class TestFirstMoveRecheck(unittest.TestCase):
                                  (cid, m["number"]))
 
 
+class TestProgressCounts(unittest.TestCase):
+    """The progress table's 詰み證明 column must match the mate index."""
+
+    def test_mate_column_matches_index(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_mate_index as b
+        data = b.build()["collections"]
+        text = io.open(os.path.join(ROOT, "docs", "progress.md"),
+                       encoding="utf-8").read()
+        for line in text.splitlines():
+            if "staging drafts" not in line or not line.startswith("| "):
+                continue
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            m = re.match(r"([a-z]+)", cells[0])
+            if not m:
+                continue
+            cid = m.group(1)
+            if cid not in data:
+                continue
+            self.assertEqual(int(cells[5]), len(data[cid]["mate"]), cid)
+
+
 class TestMateIndex(unittest.TestCase):
     """docs/mate-index.json must equal what the generator produces."""
 
