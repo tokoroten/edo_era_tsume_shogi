@@ -209,3 +209,7 @@ mates: 60  none: 16  unknown: 21  skipped: 3
  98  unknown (timeout at depth 7, 30s)
  99  unknown (timeout at depth 9, 30s)
 100  unknown (timeout at depth 13, 30s)
+
+## iter90 pass (1..13, 90s each)
+ 31  mate proven at depth 9: S*3b 3a2b B*3a 2b1b 3b2a 1b2a G*2b
+ 48  unknown (timeout at depth 11, 90s)
