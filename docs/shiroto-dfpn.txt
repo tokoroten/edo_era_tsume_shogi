@@ -1,4 +1,4 @@
-# dfpn scan: taisho/shiroto  (max_plies=63, max_nodes=5000000)
+# dfpn scan: taisho/shiroto  (max_plies=63, max_nodes=50000000)
   1  MATE     proof=1  nodes=0         R*6a
   2  MATE     proof=3  nodes=0         5b4a+ 5a4a G*4b
   3  SKIP (?=3)

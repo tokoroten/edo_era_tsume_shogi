@@ -1,4 +1,4 @@
-# dfpn scan: meiji/kanju  (max_plies=63, max_nodes=5000000)
+# dfpn scan: meiji/kanju  (max_plies=63, max_nodes=50000000)
   1  MATE     proof=9  nodes=654       R*5c 5a4b B*3a 4b3a 5c3c+ B*3b N*2c 3a2a G*1a
   2  MATE     proof=3  nodes=0         G*3c 2b1b B*2c
   3  SKIP (?=2)
@@ -12,8 +12,8 @@
  11  MATE     proof=39 nodes=11675     7b8c+ 8b8c 1b9b 9c8d R*8e 8d7c 9b8b+ 7c6d 8e6e 6d5c 8b5b 5c4d 6e4e 4d3c 5b2b 3c2d 4e2e 2d1d 1f1e 2f1e 2b1c 1d1c 2e1e 1c2d 1e1c+ 2d3e 1c1e 3e4d S*5e 5d5e 5f5e 4d3c 3g2e 3c4b G*5b 4b3b 1e1b R*2b 1b2b
  12  MATE     proof=21 nodes=1975      1d1c 1b2a P*2b 2a2b 4d3c 2b2a 3c2b 2a2b 2f4d 2b2a N*3c 4a3c P*2b 2a2b 4d3c+ 2b2a 3c2b 2a2b N*1d 2b2a 2e3c
  13  MATE     proof=17 nodes=4529      8b8a 9b9c 8a9b+ 9c9b 7c8b+ 9b8b 5c8c 8b9a P*9b 9a9b N*8d 9b9a 8c9c+ 7a9c P*9b 9a8a 6a7b+
- 14  HISSHI
- 15  HISSHI
+ 14  HISSHI (not a mate problem)
+ 15  HISSHI (not a mate problem)
  16  MATE     proof=5  nodes=4         2b2a 1b2a 4c3b 2a1b 3c2c
  17  NO_MATE  nodes=3        
  18  NO_MATE  nodes=473      
