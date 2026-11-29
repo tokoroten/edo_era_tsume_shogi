@@ -96,3 +96,5 @@
 96 none up to 13 plies (85s)
 97 none up to 13 plies (83s)
 98 none up to 13 plies (106s)
+99 none up to 13 plies (104s)
+100 none up to 13 plies (104s)
