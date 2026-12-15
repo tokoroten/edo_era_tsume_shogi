@@ -1,52 +1,56 @@
 {
-  "id": "shiroto-004",
-  "collection_id": "shiroto",
-  "number": 4,
-  "title": null,
-  "author": null,
-  "published_year": 1922,
-  "period": "Meiji",
-  "sfen": "9/2k6/2?6/3S5/1P7/9/9/9/9 b G 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": null,
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:963746 R0000008左 第四図（素人詰将棋・盤面図）",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "素人詰将棋",
-    "repository": "国立国会図書館",
-    "identifier": "NDL PID:963746",
-    "page": "NDL PID:963746 R0000008左 第四図（素人詰将棋・盤面図）",
-    "url": "https://dl.ndl.go.jp/pid/963746",
-    "edition": null
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "盤面読取 (2026-11-21・R8左 第四図): 図は正立。2段目玉(7二)、3段目?(7三)、4段目銀(6四)、5段目歩(8五)。持駒は「銀」。sheet は --flip、SFENの筋は 10-ラベル。",
-    "先後の裁定: 銀・歩は先手、玉は玉方。3段目7筋は判別できず ? のまま。持駒銀は先手の持ち駒として計上。規則ベースの暫定で要原寸再読。"
-  ],
+ "id": "shiroto-004",
+ "collection_id": "shiroto",
+ "number": 4,
+ "title": null,
+ "author": null,
+ "published_year": 1922,
+ "period": "Meiji",
+ "sfen": "6k2/9/5S3/7P1/9/9/9/9/9 b S 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": null,
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "NDL scan reading (grid-measured, cell by cell)",
+  "tool": "tools/validate.py --draft",
+  "checked_date": "2026-12-16",
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:963746 R0000008左 第四図（素人詰将棋・盤面図）",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "素人詰将棋",
+  "repository": "国立国会図書館",
+  "identifier": "NDL PID:963746",
+  "page": "NDL PID:963746 R0000008左 第四図（素人詰将棋・盤面図）",
+  "url": "https://dl.ndl.go.jp/pid/963746",
+  "edition": null
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {},
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "盤面再讀 (2026-12-16・R8左 第四図): 罫線を投影で實測し (x 23.57–46.97%、y 47.12–86.91%、升 2.60×4.42%) 、升を1升ずつ原寸で確認した。確定した駒: 3一 王(玉方)・4三 銀(先手・正立)・2四 歩(先手・正立)。持駒は盤の左に「持駒 銀」と印字 (先手)。",
+  "駒としない升: 3二 (濃い書き入れ、墨0.37)・2三 (墨の塊、0.65)・2二 (書き入れの曲線、0.15)・1一 (小點、0.05)・3九/1九 (0.07/0.01)。いずれも盤面の駒ではない。鉛筆注記・墨染みは駒として數えない (方針)。",
+  "3二・2三を空升とする根拠: (1) 解の列の初手が「三二銀打」(打＝盤上に無い升への打ち込み) である。(2) 3二に後手の駒を置くと DF-PN は NO_MATE、2三に後手の歩を置くと別の7手の詰になり、解の列の主變化 (三二銀打 二二玉 二三歩成 一一玉) と合わない。",
+  "解の列 (同頁上・右から左へ六列): 「三二銀打 二二玉 二三歩ナル 一一玉 此トキ 三二銀カ成銀ナラハ 二一成銀ニテ詰ムモ 打チタルバカリニテ未タ成ラサルヲ以テ 二一成銀ノ手段ナシ 依ッテ此含ヲ以テ … 銀ヲ捨テル同玉 三二銀ナル … 一一玉 二一成銀ニテ詰ム也」。升の2桁は左右に並び、右が筋・左が段 (第三圖の「一三角」＝筋1段3 で較正)。",
+  "DF-PN 檢證 (2026-12-16): 9手詰 (證明深さ9)。主變化は S*3b 3a2b 2d2c+ 2b1a 3b2a+ 1a2a 4c3b+ 2a1a 2c2b (三二銀打 二二玉 二三歩成 一一玉 二一銀成 同玉 三二銀成 一一玉 二二と)。王手になる初手を全列舉すると、詰むのは 3b への銀打 (S*3b) だけで一意。他の王手 (S*2b・S*4b・4c3b+・4c3b・4c4b+・4c4b) は詰まない。",
+  "向き: 正立＝先手、倒立＝後手。玉(王)は正立で玉方。盤上の銀・歩は正立なので先手。舊讀み (2026-11-21 の 10-列 flip 枠、持駒 金) は左右反轉の枠に依るもので、この讀みと一致しない。"
+ ],
+ "needs_manual_review": true
 }

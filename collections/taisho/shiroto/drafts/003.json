@@ -1,52 +1,57 @@
 {
-  "id": "shiroto-003",
-  "collection_id": "shiroto",
-  "number": 3,
-  "title": null,
-  "author": null,
-  "published_year": 1922,
-  "period": "Meiji",
-  "sfen": "9/1?nkB4/1?7/2S1S4/2?6/9/9/9/9 b - 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": null,
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:963746 R0000008右 第三図（素人詰将棋・盤面図）",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "素人詰将棋",
-    "repository": "国立国会図書館",
-    "identifier": "NDL PID:963746",
-    "page": "NDL PID:963746 R0000008右 第三図（素人詰将棋・盤面図）",
-    "url": "https://dl.ndl.go.jp/pid/963746",
-    "edition": null
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "盤面読取 (2026-11-21・R8右 第三図): 図は正立。2段目?(8二)・桂(7二)・玉(6二)・角(5二)、3段目?(8三)、4段目銀(7四)・銀(5四)、5段目?(7五)。持駒は判読できず（- として計上せず）。sheet は --flip、SFENの筋は 10-ラベル。",
-    "先後の裁定: 桂は先手だと死駒のため玉方、銀は先手、角は先手。2段目8筋・3段目8筋・5段目7筋は判別できず ? のまま。持駒不明のため玉方駒箱も未計上。規則ベースの暫定で要原寸再読。"
-  ],
+ "id": "shiroto-003",
+ "collection_id": "shiroto",
+ "number": 3,
+ "title": null,
+ "author": null,
+ "published_year": 1922,
+ "period": "Meiji",
+ "sfen": "4B1knR/9/4S2?1/7B1/9/9/9/9/9 b - 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": null,
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "NDL scan reading (grid-measured, cell by cell)",
+  "tool": "tools/validate.py --draft",
+  "checked_date": "2026-12-16",
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:963746 R0000008右 第三図（素人詰将棋・盤面図）",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "素人詰将棋",
+  "repository": "国立国会図書館",
+  "identifier": "NDL PID:963746",
+  "page": "NDL PID:963746 R0000008右 第三図（素人詰将棋・盤面図）",
+  "url": "https://dl.ndl.go.jp/pid/963746",
+  "edition": null
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {},
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "盤面再読 (2026-12-16・R8右 第三図): 罫線を投影で実測し (x 57.70–81.01%、y 45.81–85.73%、升 2.59×4.44%) 、升目ラベル付きのモンタージュで81升を1升ずつ確認した。彫は縦長で、2026-11-29 の「62×75px」の実測と一致する。",
+  "確定した駒: 5一 角(先手)・3一 王(玉方)・2一 桂(後手)・5三 銀(先手)・2四 角(先手)・1一 飛(先手)。1一 は濃い汚れで字画が見えないが、解の列「同桂ニテハ飛車ノ明王手ナル故」と、1一 を空にすると詰まないこと(DF-PN)の両方から飛と決まる。",
+  "2三 は手書きの字があるが、字形が歩とも銀とも決まらないため ? のまま。詰みは 2三 の駒に依らない(空・後手歩・後手桂・後手銀のいずれでも同じ3手で詰む)。",
+  "3二・2二・3三 の墨染みと鉛筆の点は空升(3二 は王の逃げ道、2二 は合駒の地點、解の列がどちらも空であることを要求する)。4一 の小點・1一 の汚れ・1六〜1九・6八 の汚れは盤面の駒ではない。",
+  "解の列(同頁「解」)の要約: 「四二銀ナラス 二二王 三三銀ナル…」「最初ノ一三角ナル(妙手)ト指ス同桂ニテハ飛車ノ明王手ナル故 二二合又ハ三三王…四二角ナルニテ詰也」。初手は一三角。",
+  "DF-PN 檢證 (2026-12-16): この盤面は3手で詰む（證明深さ3）。主變化は 2d1c+ 3a3b 5a4b+ (一三角 三二王 四二角)。王手になる初手を全列挙すると、詰むのは 2d1c (一三角) だけで、四二銀 (5c4b) と四二角 (5a4b) は詰まない — 解の列の「四二銀ナラス」と一致する。1一 の飛を除くと NO_MATE。飛を1二に置くと1手で詰み、解の列と合わない。",
+  "向き: 先手(正立)と後手(倒立)の別は、桂2一の倒立・王3一の正立、および解の列の「同桂」(2一の桂が1三の角を取る)で確定。舊讀み(5二角・6二王・7二桂・5四銀・7四銀)は左右反轉の枠に依るもので、この讀みと一致しない。"
+ ],
+ "needs_manual_review": true
 }
