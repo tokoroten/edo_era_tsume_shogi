@@ -27,14 +27,13 @@
   {
    "number": 3,
    "piece": "R",
-   "promoted": false,
-   "file": 5,
+   "promoted": true,
+   "file": 8,
    "rank": 1,
-   "raw": "五一飛",
+   "raw": "八一飛成",
    "board_q": 2,
    "confidence": "board-good",
-   "head_unassigned": true,
-   "note": "2026-11-25 盤面は複数モデル一致で採用 (?=0)。--keep-head 指定だが現盤面では NO CHECK のため初手は未決。"
+   "note": "2026-12-16 詰手R4右・三番の列頭「八一飛成」を確認。2一の飛が8一へ成って王手。盤面は 9四=後手と に訂正 (?=2)。"
   },
   {
    "number": 4,
