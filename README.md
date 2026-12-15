@@ -103,7 +103,7 @@ checked by software validation.
 
 | collection | boards | mate proofs | hisshi (quiet win) | no mate |
 |---|---:|---:|---:|---:|
-| Gyokuzu | 100 | 52 | 9 | 39 |
+| Gyokuzu | 100 | 52 | 11 | 37 |
 | Seimyo | 100 | 52 | 11 | 37 |
 | Meijin | 100 | 95 | 2 | 3 |
 | Shiroto | 98 | 86 | 9 | 3 |

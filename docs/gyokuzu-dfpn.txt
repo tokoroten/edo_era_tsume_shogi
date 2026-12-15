@@ -1,7 +1,7 @@
 # dfpn scan: edo/gyokuzu  (max_plies=63, max_nodes=50000000)
   1  HISSHI (not a mate problem)
   2  HISSHI
-  3  NO_MATE  nodes=163292   
+  3  HISSHI
   4  NO_MATE  nodes=1017042  
   5  NO_MATE  nodes=106      
   6  HISSHI
@@ -63,7 +63,7 @@
  62  NO_MATE  nodes=128424   
  63  MATE     proof=31 nodes=445       R*3i 3h3i+ 4i3i 2i1h G*2i 1i2i 3f2g 1h2g G*3h 2g1h 3i2i 1h2i 3h3i 2i1h P*1i 1h2g 2e1f 2g2f 2h3g 2f3g 5i4h 3g2f 1f2g 2f2g 3i3h 2g2f 4h3g 4f3g P*2g 3g2g 3e3f
  64  HISSHI
- 65  NO_MATE  nodes=75377    
+ 65  HISSHI
  66  MATE     proof=11 nodes=1170      2c3d+ 3c3d R*2d 3d4e 2d2e S*3e G*5f 4e3d N*4f 3e4f 1e2d
  67  NO_MATE  nodes=2495     
  68  MATE     proof=1  nodes=0         9c8d
