@@ -37,7 +37,7 @@
  36  MATE     proof=9  nodes=79        R*2c 2d3d B*6a 3d4d S*5e 4d5c 2c3c+ 4b4c S*6d
  37  SKIP (?=2)
  38  SKIP (?=2)
- 39  SKIP (?=1)
+ 39  MATE     proof=9  nodes=89        6f7f 7g8g 7f8f 8g9g 7i8h 9g9h 8h9i 9h9i G*8i
  40  SKIP (?=1)
  41  SKIP (?=1)
  42  MATE     proof=45 nodes=8101      3f3g 2g2f N*1h 1i1h 3g2g 2f2g B*6c R*5d 6c5d+ N*3f 5d3f 2g1g 2i1h 1g2h P*2i 2h3h P*3i 3h4i 3f5h 4i5h G*5i 5h6g 5i6h 6g7f 6h7g 7f8e 7g8f 8e9d 8f9e 9d9c 9e8d 9c9b R*9c 9b8b 9c7c+ 8b9a 7c9c 8a9b N*8c 9a8a 9c9b 8a9b G*9a 9b8b R*9b

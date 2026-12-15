@@ -29,6 +29,7 @@
 | 34 | R0000022右 | 5 | ○ | G*2e 3d2e 3f2e 1d1e G*1d |
 | 35 | R0000022左 | 9 | ○ | P*9e 9d8c 6c7d+ 8c7d 5f6e 7d8d 6e7e 8d7c S*7d |
 | 36 | R0000023右 | 9 | 複 | R*2c 2d3d B*6a 3d4d S*5e 4d5c 2c3c+ 4b4c S*6d |
+| 39 | R0000024左 | 9 | 複 | 6f7f 7g8g 7f8f 8g9g 7i8h 9g9h 8h9i 9h9i G*8i |
 | 42 | R0000026右 | 45 | ○ | 3f3g 2g2f N*1h 1i1h 3g2g 2f2g B*6c R*5d 6c5d+ N*3f 5d3f 2g1g 2i1h 1g2h P*2i 2h3h P*3i 3h4i 3f5h 4i5h G*5i 5h6g 5i6h 6g7f 6h7g 7f8e 7g8f 8e9d 8f9e 9d9c 9e8d 9c9b R*9c 9b8b 9c7c+ 8b9a 7c9c 8a9b N*8c 9a8a 9c9b 8a9b G*9a 9b8b R*9b |
 | 43 | R0000026左 | 11 | ○ | P*8h 9g8h 5h7f 7e7f 7g7f 8g8f P*8g 8h8g 7f7e 8f8e 3h7d |
 | 44 | R0000027右 | 5 | ○ | 1g2h 3h4g 2h4h 4g3f 4h3g |
