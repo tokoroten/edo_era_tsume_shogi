@@ -56,18 +56,29 @@ def find_hisshi(sfen, max_nodes, max_draw=31, mode="mate1",
         replies = list(child.legal_moves)
         if not replies:
             continue
-        ok = 0
+        # Test the most promising refutations first and stop at the first
+        # reply that is not mated: a candidate quiet move is rejected as soon
+        # as ONE defence survives, so the order only affects speed.
+        scored = []
         for r in replies:
+            cap = child.piece(cshogi.move_to(r)) != 0
             nxt = child.copy()
             nxt.push(r)
+            score = (4 if cap else 0) + (2 if nxt.is_check() else 0)
+            scored.append((score, nxt))
+        scored.sort(key=lambda x: -x[0])
+        ok = 0
+        for _, nxt in scored:
             if mode == "mate1":
-                if nxt.mate_move_in_1ply():
-                    ok += 1
+                if not nxt.mate_move_in_1ply():
+                    ok = -1
+                    break
             else:
                 d = cshogi.DfPn(max_draw, max_nodes, max_draw)
-                if d.search(nxt):
-                    ok += 1
-        if ok == len(replies):
+                if not d.search(nxt):
+                    ok = -1
+                    break
+        if ok == 0:
             return cshogi.move_to_usi(mv), len(replies)
     return None, 0
 

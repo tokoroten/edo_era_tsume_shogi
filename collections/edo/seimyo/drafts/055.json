@@ -1,64 +1,69 @@
 {
-  "author": "八世伊藤宗印",
-  "collection_id": "seimyo",
-  "correction_note": null,
-  "corrected_sfen": null,
-  "features": {},
-  "id": "seimyo-055",
-  "intended_solution_moves": null,
-  "intended_solution_source": "NDL PID:861217 R0000015 第55番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
-  "intended_solution_usi": null,
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
-    "所在確定 (2026-11-16・PID:861216 R0000033 full/full): 上巻R33左頁に題簽「五十五番」+9x9盤面図+盤下持駒「桂 歩 歩 歩」を確認。",
-    "Muse星目較正 (列幅約117px・行高約127px): a: f7=金・f6=角 / b: f9=王 / c: f8=桂・f7=銀・f4=飛 / d: f8=香。計7升。本図は盤上7升と非常に少ない。",
-    "Codex terra精読委託 (2026-11-16・read-only): 7升、玉は file9 rank b。全7升の筋はMuseと一致するが、香の段を terra は e段、Museは d段と読む(星目較正では d段)。",
-    "先後と死駒禁則 (規則ベース・向き不問): b-f9玉=玉方(k)。a段は金・角、i段は空、d-f8香は死段外のため追加確定なし。持駒の桂1枚は盤上に桂が1枚(c-f8)あるため計2枚で上限に一致するが、いずれも死段外で先後不明。",
-    "SFEN: 2??5/k8/1??2?3/1?7/9/9/9/9/9 b N3P 1。持駒は盤下4字(桂1歩3)を攻方持として計上。玉方駒箱は未計上。needs_manual_review:true維持。",
-    "gap: 香の段(d/e)・先後全般・種別の相違(角/金)・玉方駒箱・手順列対応・solution全手。",
-    "先後裁定(2026-11-17・NDL IIIF PID:861216 R0000033 画像左頁 1400px): a段7列目(7一)の歩は死駒禁則（先手の生歩が1段目→玉方）により p と確定。SFEN の a段 f7 を `?` から `p` に更新（?6→5）。盤面の他の駒は 角(a-f6)・桂(c-f8)・銀(c-f7)・飛(c-f4)・香(d-f8) で、いずれも死駒禁則が適用できないため `?` を維持。持駒「歩歩歩桂」は N3P と一致。",
-    "2026-11-24 3モデル多数決+原寸再読 (Opus/Codex/muse): 五十五番(左盤)を再読。玉=(2,1)=9二・持駒N3P で一致。星目(交点)基準で枠を検算し直し、7升の座標は a-f7,g / a-f6,B / b-f9,k / c-f8,N / c-f7,S / c-f4,R を確定。a-f7 は1000px単升クロップで**逆さの金** (下端に人脚が開く/用の縦突起なし) と確認し、Opus/Codex の「角」(隣の正立角に引かれた誤読) を採らず g とした (Muse較正の「金」と一致)。q=5→1。",
-    "2026-11-24 BLOCK相当の注記: 列頭の初手 三九飛 は 4三(3,6)の先手飛から 9三 へ届かず、同段の 7三(3,3)銀・8三(3,2)桂 が遮る (段筋・筋段いずれの読みでも不可)。盤面は2モデル一致+格子検算で確定しているため転記は採用するが、初手は詰手列頭の帰属疑い (要人間再確認)。",
-    "2026-11-24 未決1升: 8五(5,2) の逆さ駒は 香/銀・先後とも判別不能 (Opus/Codex=s、Muse較正=香) のため `?` を維持。",
-    "多数決SFEN: 2gB5/k8/1NS2R3/9/1?7/9/9/9/9 b N3P 1 (?=1)。二歩なし。status.position_verified は false、needs_manual_review: true 維持。",
-    "2026-11-25 盤面のみ採用 (? 1→0): 5段目を原寸で確認: 9五 に**駒がある**（draft は空としていた）。字は 馬/龍 クラスの崩し字で、材数から +b を採用。8五（? の升）は空。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
-    "2026-11-25 盤面のみ採用 (? 0→0): 9五 の字を700pxで再読: **立（上）+ 月（右）+ 三（下）** の構成で **龍**。馬は 目+四点 で、この字には無い。前回は材数だけで +b を先に通したため誤った。+r でも材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。さらに列頭 三九飛（9三へ）を指せるのは 9五 の駒だけで、4三の飛は 8三桂・7三銀 に遮られ、6一の角は 9三 に届かない。 ※既読升の訂正: 95",
-    "2026-11-25 5段目の龍を 9五 → 8五 に訂正: 枠を実測（13.0,32.75-45.51,78.76）して升ごとのインク率を測ると、+r の升（9五）は 0.00 で、隣の 8五 が 0.41。原寸で切ると龍は 8五 の升に中心がある。他の8枚は全て記録どおりの升で一致。"
-  ],
-  "number": 55,
-  "period": "Meiji",
-  "published_year": 1883,
-  "rights": {
-    "dataset_record": "CC0-1.0",
-    "original_work": "Public Domain"
-  },
-  "sfen": "2gB5/k8/1NS2R3/9/1+r7/9/9/9/9 b N3P 1",
-  "solution_moves": 0,
-  "solution_usi": [],
-  "source": {
-    "edition": null,
-    "identifier": "NDLBibID:000000493929 / 請求記号:183-242",
-    "page": "NDL PID:861216 R0000033左 五十五番 (盤面図・盤下持駒「桂歩三枚」)",
-    "repository": "国立国会図書館",
-    "title": "将棋精妙・将棋精妙 下",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493929"
-  },
-  "status": {
-    "intended_solution_verified": false,
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false
-  },
-  "title": null,
-  "verification": {
-    "checked_date": null,
-    "method": "draft transcription from NDL scans (board PID:861216 R0000033左); tools/validate.py --draft; Muse hoshi calibration and delegated reading agree on all 7 squares and king at b-f9 (the lance rank differs by one and is recorded); no dead-rank pieces so only the king could be fixed; mochigoma N3P read; procedure not yet located The dragon on rank 5 was moved from 9-5 to 8-5 on 2026-11-25: its cell read 0.00 while 8-5 read 0.41, and the glyph is centred in 8-5 at full size.",
-    "needs_manual_review": true,
-    "reference_urls": [],
-    "tool": "tools/validate.py --draft",
-    "transcribed_by": null,
-    "transcribed_date": null,
-    "transcribed_from": "NDL PID:861216 R0000033左 五十五番 (盤面図・盤下持駒「桂歩三枚」) direct image reading full/full + IIIF pixel crops; no external sites"
-  },
-  "needs_manual_review": true
+ "author": "八世伊藤宗印",
+ "collection_id": "seimyo",
+ "correction_note": null,
+ "corrected_sfen": null,
+ "features": {
+  "problem_kind": "hisshi",
+  "quiet_win": "8c7a+",
+  "quiet_win_depth": 9
+ },
+ "id": "seimyo-055",
+ "intended_solution_moves": null,
+ "intended_solution_source": "NDL PID:861217 R0000015 第55番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
+ "intended_solution_usi": null,
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "所在確定 (2026-11-16・PID:861216 R0000033 full/full): 上巻R33左頁に題簽「五十五番」+9x9盤面図+盤下持駒「桂 歩 歩 歩」を確認。",
+  "Muse星目較正 (列幅約117px・行高約127px): a: f7=金・f6=角 / b: f9=王 / c: f8=桂・f7=銀・f4=飛 / d: f8=香。計7升。本図は盤上7升と非常に少ない。",
+  "Codex terra精読委託 (2026-11-16・read-only): 7升、玉は file9 rank b。全7升の筋はMuseと一致するが、香の段を terra は e段、Museは d段と読む(星目較正では d段)。",
+  "先後と死駒禁則 (規則ベース・向き不問): b-f9玉=玉方(k)。a段は金・角、i段は空、d-f8香は死段外のため追加確定なし。持駒の桂1枚は盤上に桂が1枚(c-f8)あるため計2枚で上限に一致するが、いずれも死段外で先後不明。",
+  "SFEN: 2??5/k8/1??2?3/1?7/9/9/9/9/9 b N3P 1。持駒は盤下4字(桂1歩3)を攻方持として計上。玉方駒箱は未計上。needs_manual_review:true維持。",
+  "gap: 香の段(d/e)・先後全般・種別の相違(角/金)・玉方駒箱・手順列対応・solution全手。",
+  "先後裁定(2026-11-17・NDL IIIF PID:861216 R0000033 画像左頁 1400px): a段7列目(7一)の歩は死駒禁則（先手の生歩が1段目→玉方）により p と確定。SFEN の a段 f7 を `?` から `p` に更新（?6→5）。盤面の他の駒は 角(a-f6)・桂(c-f8)・銀(c-f7)・飛(c-f4)・香(d-f8) で、いずれも死駒禁則が適用できないため `?` を維持。持駒「歩歩歩桂」は N3P と一致。",
+  "2026-11-24 3モデル多数決+原寸再読 (Opus/Codex/muse): 五十五番(左盤)を再読。玉=(2,1)=9二・持駒N3P で一致。星目(交点)基準で枠を検算し直し、7升の座標は a-f7,g / a-f6,B / b-f9,k / c-f8,N / c-f7,S / c-f4,R を確定。a-f7 は1000px単升クロップで**逆さの金** (下端に人脚が開く/用の縦突起なし) と確認し、Opus/Codex の「角」(隣の正立角に引かれた誤読) を採らず g とした (Muse較正の「金」と一致)。q=5→1。",
+  "2026-11-24 BLOCK相当の注記: 列頭の初手 三九飛 は 4三(3,6)の先手飛から 9三 へ届かず、同段の 7三(3,3)銀・8三(3,2)桂 が遮る (段筋・筋段いずれの読みでも不可)。盤面は2モデル一致+格子検算で確定しているため転記は採用するが、初手は詰手列頭の帰属疑い (要人間再確認)。",
+  "2026-11-24 未決1升: 8五(5,2) の逆さ駒は 香/銀・先後とも判別不能 (Opus/Codex=s、Muse較正=香) のため `?` を維持。",
+  "多数決SFEN: 2gB5/k8/1NS2R3/9/1?7/9/9/9/9 b N3P 1 (?=1)。二歩なし。status.position_verified は false、needs_manual_review: true 維持。",
+  "2026-11-25 盤面のみ採用 (? 1→0): 5段目を原寸で確認: 9五 に**駒がある**（draft は空としていた）。字は 馬/龍 クラスの崩し字で、材数から +b を採用。8五（? の升）は空。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
+  "2026-11-25 盤面のみ採用 (? 0→0): 9五 の字を700pxで再読: **立（上）+ 月（右）+ 三（下）** の構成で **龍**。馬は 目+四点 で、この字には無い。前回は材数だけで +b を先に通したため誤った。+r でも材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。さらに列頭 三九飛（9三へ）を指せるのは 9五 の駒だけで、4三の飛は 8三桂・7三銀 に遮られ、6一の角は 9三 に届かない。 ※既読升の訂正: 95",
+  "2026-11-25 5段目の龍を 9五 → 8五 に訂正: 枠を実測（13.0,32.75-45.51,78.76）して升ごとのインク率を測ると、+r の升（9五）は 0.00 で、隣の 8五 が 0.41。原寸で切ると龍は 8五 の升に中心がある。他の8枚は全て記録どおりの升で一致。",
+  "2026-12-16 必死として分類: 王手の詰みは無い（DF-PN NO_MATE）が、靜かな手 8c7a+ の後、玉方の全應手が最大 9 手以内に詰む（hisshi_scan --mode dfpn --draw 15、早期打切りで再走査）。features.problem_kind=hisshi。"
+ ],
+ "number": 55,
+ "period": "Meiji",
+ "published_year": 1883,
+ "rights": {
+  "dataset_record": "CC0-1.0",
+  "original_work": "Public Domain"
+ },
+ "sfen": "2gB5/k8/1NS2R3/9/1+r7/9/9/9/9 b N3P 1",
+ "solution_moves": 0,
+ "solution_usi": [],
+ "source": {
+  "edition": null,
+  "identifier": "NDLBibID:000000493929 / 請求記号:183-242",
+  "page": "NDL PID:861216 R0000033左 五十五番 (盤面図・盤下持駒「桂歩三枚」)",
+  "repository": "国立国会図書館",
+  "title": "将棋精妙・将棋精妙 下",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493929"
+ },
+ "status": {
+  "intended_solution_verified": false,
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false
+ },
+ "title": null,
+ "verification": {
+  "checked_date": null,
+  "method": "draft transcription from NDL scans (board PID:861216 R0000033左); tools/validate.py --draft; Muse hoshi calibration and delegated reading agree on all 7 squares and king at b-f9 (the lance rank differs by one and is recorded); no dead-rank pieces so only the king could be fixed; mochigoma N3P read; procedure not yet located The dragon on rank 5 was moved from 9-5 to 8-5 on 2026-11-25: its cell read 0.00 while 8-5 read 0.41, and the glyph is centred in 8-5 at full size.",
+  "needs_manual_review": true,
+  "reference_urls": [],
+  "tool": "tools/validate.py --draft",
+  "transcribed_by": null,
+  "transcribed_date": null,
+  "transcribed_from": "NDL PID:861216 R0000033左 五十五番 (盤面図・盤下持駒「桂歩三枚」) direct image reading full/full + IIIF pixel crops; no external sites"
+ },
+ "needs_manual_review": true
 }

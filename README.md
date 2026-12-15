@@ -99,13 +99,13 @@ checked by software validation.
   transcriptions (board facts + main lines only, no commentary); see
   `docs/provenance.md`, `docs/data-policy.md`, `docs/data-acquisition.md`.
 
-## Current verification status (2026-11-30)
+## Current verification status (2026-12-16)
 
 | collection | boards | mate proofs | hisshi (quiet win) | no mate |
 |---|---:|---:|---:|---:|
-| Gyokuzu | 100 | 52 | 6 | 42 |
-| Seimyo | 100 | 52 | 8 | 40 |
-| Meijin | 100 | 95 | 1 | 4 |
+| Gyokuzu | 100 | 52 | 9 | 39 |
+| Seimyo | 100 | 52 | 11 | 37 |
+| Meijin | 100 | 95 | 2 | 3 |
 | Shiroto | 98 | 86 | 9 | 3 |
 | Kanju | 39 | 28 | 2 | 9 |
 | Zuko / Muso | 100 + 100 | 200 (solution replay) | — | — |

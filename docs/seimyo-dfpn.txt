@@ -40,7 +40,7 @@
  39  MATE     proof=13 nodes=246       2b3c+ 4a3c 1a2b+ 2c2b 1d1b 2b2c 1b1d+ 2c2b P*2c 2b3a 1d1a 3a3b 1a2b
  40  NO_MATE  nodes=237      
  41  HISSHI
- 42  NO_MATE  nodes=958137   
+ 42  HISSHI
  43  NO_MATE  nodes=722      
  44  MATE     proof=17 nodes=2029      8c8a+ 8h8a+ P*9b 8a9b 9c9b 9a9b P*9c 9b9c N*8e 9c8b R*7b 8b8a 7b7a+ 8a9b P*9c 9b8c 7a7b
  45  NO_MATE  nodes=6791     
@@ -53,7 +53,7 @@
  52  MATE     proof=7  nodes=16        5c6d+ 6c6d 8b6d+ 6e5f 5e4f B*5e 5a5e
  53  MATE     proof=13 nodes=293       1b3b+ 2a1a 3b3a 1a1b P*1c 1b1c 3a1a 1c2d 9g4b+ 2d3d 1a1d L*2d 1d2d
  54  MATE     proof=23 nodes=9284      4b3c 2b3c 6b3b 3c4c 3b3e+ 2c2a P*4d 4c4b 6e5c+ 4b5c 3e3c 5c6d S*6e 6d7e 3c7c B*7d 7c7d 7e6f 7d7f 6f5g P*5h 4g5h 7f5f
- 55  NO_MATE  nodes=115624   
+ 55  HISSHI
  56  MATE     proof=17 nodes=2066      4f4e 6e4e 3h4f 4e4f 3e2c N*3f P*3e 3d2d P*2e 2d1d 2c1a+ 1d1c 3b1d+ 1c1d 2f1e 1d1c 1e2d
  57  MATE     proof=23 nodes=412       N*9c 9b9c B*9b 8a9b 8d8c+ 9a8c N*8d 9b8b B*9a 8b9a 7c7a B*8a P*9b 9a8b 8d7b+ 8a7b 7a9a+ 8b7c P*7d 7c6b 9a5a 6b5a G*5b
  58  NO_MATE  nodes=48       
@@ -94,7 +94,7 @@
  93  NO_MATE  nodes=4006     
  94  NO_MATE  nodes=357      
  95  MATE     proof=15 nodes=2989      2c2b+ 1b2b G*2c 2b2a L*2b 2a1a P*1b 1f1b 2c1b 1a1b B*2c 1b1c R*1b 1c2d 1b1d+
- 96  NO_MATE  nodes=4304485  
+ 96  HISSHI
  97  MATE     proof=27 nodes=3726      5c6b+ 5b6b B*5c 6b5b 7a7b 5b5c P*5d 5c6c 6e7d 6c7b 6h6c+ 7b8b G*7b 8b9a P*9b 9a9b 7d8c+ 9b8c 6c7c 8c9b 9f8d 9b9a 7b8b 9c8b P*9b 9a8a 7c7b
  98  MATE     proof=41 nodes=24746     3b2c+ 1b2c 9d1d 2c1d 1e3c 2i1i P*1e 1d2c 7b2b+ 2c3d 2b2d 3d4e 2d4d 4e5f 4d5e 5f6g 5e6f 6g7h 6f7g 7h8i G*9i 8i9i 7g7i 9i9h 7i9i 9h8g 9i8h 8g7f 8h7g 7f6e 7g6f 6e5d 6f5e 5d4c 5e4d 4c3b 4d4b 3b2c S*1d 2c3d 4b4d
  99  NO_MATE  nodes=447      

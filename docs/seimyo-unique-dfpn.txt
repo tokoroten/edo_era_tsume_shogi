@@ -1,5 +1,5 @@
 # dfpn uniqueness: edo/seimyo
-# HISSHI=8  NO_MATE=40  multiple=5  unique=47
+# HISSHI=11  NO_MATE=37  multiple=5  unique=47
   1  NO_MATE 
   2  NO_MATE 
   3  NO_MATE 
@@ -41,7 +41,7 @@
  39  unique   proof=13  2b3c+
  40  NO_MATE 
  41  HISSHI  
- 42  NO_MATE 
+ 42  HISSHI  
  43  NO_MATE 
  44  unique   proof=17  8c8a+
  45  NO_MATE 
@@ -54,7 +54,7 @@
  52  unique   proof=7   5c6d+
  53  unique   proof=13  1b3b+
  54  unique   proof=23  4b3c+
- 55  NO_MATE 
+ 55  HISSHI  
  56  unique   proof=17  4f4e
  57  unique   proof=23  N*9c
  58  NO_MATE 
@@ -95,7 +95,7 @@
  93  NO_MATE 
  94  NO_MATE 
  95  unique   proof=15  2c2b+
- 96  NO_MATE 
+ 96  HISSHI  
  97  unique   proof=27  5c6b+
  98  unique   proof=41  3b2c
  99  NO_MATE 

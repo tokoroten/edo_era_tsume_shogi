@@ -1,67 +1,72 @@
 {
-  "author": "八世伊藤宗印",
-  "collection_id": "seimyo",
-  "correction_note": null,
-  "corrected_sfen": null,
-  "features": {},
-  "id": "seimyo-096",
-  "intended_solution_moves": null,
-  "intended_solution_source": "NDL PID:861217 R0000025 第96番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
-  "intended_solution_usi": null,
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
-    "所在確定 (2026-11-17・PID:861216 R0000054 full/full): 上巻R54右頁に題簽「九十六番」+9x9盤面図+盤下持駒「歩」を確認。",
-    "升目占有の二重確認: (1)目視読取 (2)Terra精読 が完全一致。a: f8・f6・f4・f3・f2 / b: f9・f7・f6・f5・f2 / c: f9・f7・f4 / d: f9・f8・f7・f6 / e: f6・f5・f4・f3・f2 / f: f9・f1 / g: f9・f5・f4・f2 / h: f8・f6・f4 / i: f7・f4・f3・f2 = 35升。",
-    "格子較正: hoshi間隔から列幅約123px・行高約125px。玉は b-f7。",
-    "Codex terra精読委託 (2026-11-17・read-only): 35升、玉は file7 rank b。駒種は a-f8=桂・a-f6=と・a-f3=と・a-f2=香・b-f9=香・b-f6=歩・b-f5=銀・b-f2=銀・c-f9=銀・c-f7=角・c-f4=歩・d-f9=桂・d-f8=歩・d-f6=と・e-f5=歩・e-f4=歩・e-f3=歩・e-f2=香・f-f9=歩・f-f1=と・g-f9=桂・g-f2=歩・h-f6=金・h-f4=と・i-f7=歩・i-f3=と・i-f2=桂（先後表示付き、不確定2升）。",
-    "目視との相違: b-f6/c-f4/d-f8/e-f5/f-f9 は「と」字形（terraは歩）、b-f2/c-f9 は飛/龍の字形（terraは銀）。a-f2/e-f2 は判読困難な密字形（terraは香）。",
-    "駒数制約: 香候補は b-f9・a-f2・e-f2 の3升で上限（先後各1枚）を超えるため、死段（a段）の a-f2 を歩裁定→p、死段外の e-f2 は ? とした。",
-    "死段裁定: b-f7玉→k。a-f2→p（上記）。a-f8 の桂はa段（先手桂の死段）にあるため玉方桂→n。i-f7 の歩はi段（玉方歩の死段）にあるため先手歩→P。i-f2 の桂はi段（玉方桂の死段）にあるため先手桂→N。",
-    "SFEN: 1n1?1??p1/?1k??2?1/?1?2?3/????5/3?????1/?7?/??3??1?1/1?1?1?3/2P2??N1 b P 1。持駒は盤下1字(歩)を攻方持としてP計上。玉方駒箱は未計上。needs_manual_review:true維持。",
-    "gap: と/歩・飛/銀・龍/銀の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
-    "2026-11-24 3モデル多数決 (Opus/Codex/muse): 九十六番(右盤)を再読。玉=(2,3)=7二・持駒P で一致。30升中25升一致、5升で割れ `?` (1六 龍先後、1七 と先後、2五 銀先後、7六 銀/金、9六 銀/香)。Muse はタイムアウト。q=30→5。",
-    "2026-11-24 初手 一六龍: 6一(1,4) の後手金を取り、龍を置けば7二玉へ斜め王手 (機械確認)。ただし盤上/持駒に先手龍が無く (4一は後手龍/飛)、移動元は詰手側依存 (要確認)。盤面転記を完了扱い。",
-    "多数決SFEN: 1n1g1??l1/L1kp?2R1/s1B2p3/Np+p+P5/3gpPPl1/p7+p/N3g?1P1/1g1G1+p3/2P2?+pN1 b P 1 (?=5)。二歩・死駒・初手前王手なし。status.position_verified は false、needs_manual_review: true 維持。",
-    "2026-11-25 盤面のみ採用 (? 5→3): 駒数監査で金5枚→不可能。原寸で1段目を読むと 6一=全(成銀)・4一=龍・3一=と・2一=杏(成香) で、いずれも成駒を素の駒と読み違えていた。訂正後は金4枚ちょうど・先手玉への王手なし・列頭 一六龍 は4一の龍が6一を取る手として王手（+R61<-41）。",
-    "2026-11-25 盤面のみ採用 (? 3→1): cellsheet（罫線較正つき原寸）で 4九=空・5二=S を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
-    "2026-11-25 盤面のみ採用 (? 1→0): 4七 の字は 5七・6一 と同形の金/全系（王の段＋逆さの人の脚）。金は 6五・5七・8八・6八 で既に4枚（両者合計の上限）なので、この升は金ではない。金形で材数内の駒は成銀だけ。向きは倒立（後手）なので +s。銀は 5二 S・9三 s・6一 +s と合わせて4枚で上限内。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
-    "2026-11-25 4九 を `?` として追加: 枠を実測（51.8,33.5-84.5,79.8）、scale 0.96・dx=-0.2 で 80/81。空升は0.00〜0.01なのに 4九 だけ 0.26。同じ段を原寸で見ると 4九・3九 に別々の字があり、3九 は draft の と（0.16）、4九 は箱と横画をもつ と/杏クラス。draft は 4九 を空としていた。",
-    "2026-11-27 最後の `?`（4九）を **後手 +b（馬）** に確定。字形は横棒＋「3」形＋閉じた輪（馬の崩し）で、玉図44の 6九・51の 3二/5八 の既知 +b、および同書86の 1九 +b と同形・同向き（棒が上・輪が下＝倒立＝後手）。同頁 2一 の +l（杏＝成香）とは別字（杏は木＋口）。材数・二歩・死に駒・初手前王手は0、`?` 0。"
-  ],
-  "number": 96,
-  "period": "Meiji",
-  "published_year": 1883,
-  "rights": {
-    "dataset_record": "CC0-1.0",
-    "original_work": "Public Domain"
-  },
-  "sfen": "1n1+s1+R+P+l1/L1kpS2R1/s1B2p3/Np+p+P5/3gpPPl1/p7+p/N3g+s1P1/1g1G1+p3/2P2+b+pN1 b P 1",
-  "solution_moves": 0,
-  "solution_usi": [],
-  "source": {
-    "edition": null,
-    "identifier": "NDLBibID:000000493929 / 請求記号:183-242",
-    "page": "NDL PID:861216 R0000054右 九十六番 (盤面図・盤下持駒「歩」)",
-    "repository": "国立国会図書館",
-    "title": "将棋精妙・将棋精妙 下",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493929"
-  },
-  "status": {
-    "intended_solution_verified": false,
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false
-  },
-  "title": null,
-  "verification": {
-    "checked_date": null,
-    "method": "draft transcription from NDL scans (board PID:861216 R0000054右); tools/validate.py --draft; occupied squares confirmed independently by delegated reading and by direct image reading (35 squares); three lance candidates exceed the limit so the dead-rank one is recorded as a pawn; knight and pawn on dead ranks assigned by the dead-piece rule; species differ on promoted-pawn, dragon/silver and dense glyphs; mochigoma P read; procedure not yet located An unknown square at 4-9 was added on 2026-11-25: ink 0.26 against a 0.00-0.01 blank baseline, and the full-size row shows two separate glyphs at 4-9 and the recorded tokin at 3-9, so this is not a glyph tail.",
-    "needs_manual_review": true,
-    "reference_urls": [],
-    "tool": "tools/validate.py --draft",
-    "transcribed_by": null,
-    "transcribed_date": null,
-    "transcribed_from": "NDL PID:861216 R0000054右 九十六番 (盤面図・盤下持駒「歩」) direct image reading full/full + IIIF pixel crops; no external sites"
-  },
-  "needs_manual_review": true
+ "author": "八世伊藤宗印",
+ "collection_id": "seimyo",
+ "correction_note": null,
+ "corrected_sfen": null,
+ "features": {
+  "problem_kind": "hisshi",
+  "quiet_win": "6d7d",
+  "quiet_win_depth": 9
+ },
+ "id": "seimyo-096",
+ "intended_solution_moves": null,
+ "intended_solution_source": "NDL PID:861217 R0000025 第96番（題簽対応は原寸実見で確定。列範囲とUSI化は未了）",
+ "intended_solution_usi": null,
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "所在確定 (2026-11-17・PID:861216 R0000054 full/full): 上巻R54右頁に題簽「九十六番」+9x9盤面図+盤下持駒「歩」を確認。",
+  "升目占有の二重確認: (1)目視読取 (2)Terra精読 が完全一致。a: f8・f6・f4・f3・f2 / b: f9・f7・f6・f5・f2 / c: f9・f7・f4 / d: f9・f8・f7・f6 / e: f6・f5・f4・f3・f2 / f: f9・f1 / g: f9・f5・f4・f2 / h: f8・f6・f4 / i: f7・f4・f3・f2 = 35升。",
+  "格子較正: hoshi間隔から列幅約123px・行高約125px。玉は b-f7。",
+  "Codex terra精読委託 (2026-11-17・read-only): 35升、玉は file7 rank b。駒種は a-f8=桂・a-f6=と・a-f3=と・a-f2=香・b-f9=香・b-f6=歩・b-f5=銀・b-f2=銀・c-f9=銀・c-f7=角・c-f4=歩・d-f9=桂・d-f8=歩・d-f6=と・e-f5=歩・e-f4=歩・e-f3=歩・e-f2=香・f-f9=歩・f-f1=と・g-f9=桂・g-f2=歩・h-f6=金・h-f4=と・i-f7=歩・i-f3=と・i-f2=桂（先後表示付き、不確定2升）。",
+  "目視との相違: b-f6/c-f4/d-f8/e-f5/f-f9 は「と」字形（terraは歩）、b-f2/c-f9 は飛/龍の字形（terraは銀）。a-f2/e-f2 は判読困難な密字形（terraは香）。",
+  "駒数制約: 香候補は b-f9・a-f2・e-f2 の3升で上限（先後各1枚）を超えるため、死段（a段）の a-f2 を歩裁定→p、死段外の e-f2 は ? とした。",
+  "死段裁定: b-f7玉→k。a-f2→p（上記）。a-f8 の桂はa段（先手桂の死段）にあるため玉方桂→n。i-f7 の歩はi段（玉方歩の死段）にあるため先手歩→P。i-f2 の桂はi段（玉方桂の死段）にあるため先手桂→N。",
+  "SFEN: 1n1?1??p1/?1k??2?1/?1?2?3/????5/3?????1/?7?/??3??1?1/1?1?1?3/2P2??N1 b P 1。持駒は盤下1字(歩)を攻方持としてP計上。玉方駒箱は未計上。needs_manual_review:true維持。",
+  "gap: と/歩・飛/銀・龍/銀の駒種相違、密字形2升の同定、先後全般、玉方駒箱、手順列対応、solution全手。",
+  "2026-11-24 3モデル多数決 (Opus/Codex/muse): 九十六番(右盤)を再読。玉=(2,3)=7二・持駒P で一致。30升中25升一致、5升で割れ `?` (1六 龍先後、1七 と先後、2五 銀先後、7六 銀/金、9六 銀/香)。Muse はタイムアウト。q=30→5。",
+  "2026-11-24 初手 一六龍: 6一(1,4) の後手金を取り、龍を置けば7二玉へ斜め王手 (機械確認)。ただし盤上/持駒に先手龍が無く (4一は後手龍/飛)、移動元は詰手側依存 (要確認)。盤面転記を完了扱い。",
+  "多数決SFEN: 1n1g1??l1/L1kp?2R1/s1B2p3/Np+p+P5/3gpPPl1/p7+p/N3g?1P1/1g1G1+p3/2P2?+pN1 b P 1 (?=5)。二歩・死駒・初手前王手なし。status.position_verified は false、needs_manual_review: true 維持。",
+  "2026-11-25 盤面のみ採用 (? 5→3): 駒数監査で金5枚→不可能。原寸で1段目を読むと 6一=全(成銀)・4一=龍・3一=と・2一=杏(成香) で、いずれも成駒を素の駒と読み違えていた。訂正後は金4枚ちょうど・先手玉への王手なし・列頭 一六龍 は4一の龍が6一を取る手として王手（+R61<-41）。",
+  "2026-11-25 盤面のみ採用 (? 3→1): cellsheet（罫線較正つき原寸）で 4九=空・5二=S を確定。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
+  "2026-11-25 盤面のみ採用 (? 1→0): 4七 の字は 5七・6一 と同形の金/全系（王の段＋逆さの人の脚）。金は 6五・5七・8八・6八 で既に4枚（両者合計の上限）なので、この升は金ではない。金形で材数内の駒は成銀だけ。向きは倒立（後手）なので +s。銀は 5二 S・9三 s・6一 +s と合わせて4枚で上限内。材数・二歩・死に駒・玉1枚・介在王手いずれも無違反。",
+  "2026-11-25 4九 を `?` として追加: 枠を実測（51.8,33.5-84.5,79.8）、scale 0.96・dx=-0.2 で 80/81。空升は0.00〜0.01なのに 4九 だけ 0.26。同じ段を原寸で見ると 4九・3九 に別々の字があり、3九 は draft の と（0.16）、4九 は箱と横画をもつ と/杏クラス。draft は 4九 を空としていた。",
+  "2026-11-27 最後の `?`（4九）を **後手 +b（馬）** に確定。字形は横棒＋「3」形＋閉じた輪（馬の崩し）で、玉図44の 6九・51の 3二/5八 の既知 +b、および同書86の 1九 +b と同形・同向き（棒が上・輪が下＝倒立＝後手）。同頁 2一 の +l（杏＝成香）とは別字（杏は木＋口）。材数・二歩・死に駒・初手前王手は0、`?` 0。",
+  "2026-12-16 必死として分類: 王手の詰みは無い（DF-PN NO_MATE）が、靜かな手 6d7d の後、玉方の全應手が最大 9 手以内に詰む（hisshi_scan --mode dfpn --draw 15、早期打切りで再走査）。features.problem_kind=hisshi。"
+ ],
+ "number": 96,
+ "period": "Meiji",
+ "published_year": 1883,
+ "rights": {
+  "dataset_record": "CC0-1.0",
+  "original_work": "Public Domain"
+ },
+ "sfen": "1n1+s1+R+P+l1/L1kpS2R1/s1B2p3/Np+p+P5/3gpPPl1/p7+p/N3g+s1P1/1g1G1+p3/2P2+b+pN1 b P 1",
+ "solution_moves": 0,
+ "solution_usi": [],
+ "source": {
+  "edition": null,
+  "identifier": "NDLBibID:000000493929 / 請求記号:183-242",
+  "page": "NDL PID:861216 R0000054右 九十六番 (盤面図・盤下持駒「歩」)",
+  "repository": "国立国会図書館",
+  "title": "将棋精妙・将棋精妙 下",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493929"
+ },
+ "status": {
+  "intended_solution_verified": false,
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false
+ },
+ "title": null,
+ "verification": {
+  "checked_date": null,
+  "method": "draft transcription from NDL scans (board PID:861216 R0000054右); tools/validate.py --draft; occupied squares confirmed independently by delegated reading and by direct image reading (35 squares); three lance candidates exceed the limit so the dead-rank one is recorded as a pawn; knight and pawn on dead ranks assigned by the dead-piece rule; species differ on promoted-pawn, dragon/silver and dense glyphs; mochigoma P read; procedure not yet located An unknown square at 4-9 was added on 2026-11-25: ink 0.26 against a 0.00-0.01 blank baseline, and the full-size row shows two separate glyphs at 4-9 and the recorded tokin at 3-9, so this is not a glyph tail.",
+  "needs_manual_review": true,
+  "reference_urls": [],
+  "tool": "tools/validate.py --draft",
+  "transcribed_by": null,
+  "transcribed_date": null,
+  "transcribed_from": "NDL PID:861216 R0000054右 九十六番 (盤面図・盤下持駒「歩」) direct image reading full/full + IIIF pixel crops; no external sites"
+ },
+ "needs_manual_review": true
 }

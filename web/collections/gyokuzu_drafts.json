@@ -67,7 +67,7 @@
       "solver": "未試行",
       "solver_detail": "",
       "mate": {
-        "status": "no_mate"
+        "status": "hisshi"
       }
     },
     {
@@ -503,7 +503,7 @@
       "solver": "未試行",
       "solver_detail": "",
       "mate": {
-        "status": "no_mate"
+        "status": "hisshi"
       }
     },
     {
@@ -2751,7 +2751,7 @@
       "solver": "未試行",
       "solver_detail": "",
       "mate": {
-        "status": "no_mate"
+        "status": "hisshi"
       }
     },
     {

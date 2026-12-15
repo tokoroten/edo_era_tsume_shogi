@@ -1,83 +1,88 @@
 {
-  "id": "gyokuzu-012",
-  "collection_id": "gyokuzu",
-  "number": 12,
-  "title": null,
-  "author": "桑原君仲",
-  "published_year": 1836,
-  "period": "Edo",
-  "sfen": "1l3r1p1/pplL4p/1kn2p2S/1B4p2/l1b1+p4/9/Gn1N5/9/9 b RSN 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": "NDL PID:861198 R0000004 十二番 (十一番・十二番・十三番・十四番級が同コマ収録の見開き、十二番は3列確認・最終仕上げ原寸+juniban-cols高倍率で再確認・列帰属は要原寸再確認、USI化未了・くずし未確定あり)",
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "draft transcription from NDL scans (board PID:861197 R0000012右 + procedure PID:861198 R0000004); tools/validate.py --draft; board sides determined only for k/R/S/N (high-confidence: king glyph + held-kind upright match), rest undetermined; procedure USI化未了; 2026-09-18最終仕上げ原寸full+高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide/juniban-cols, IIIF region pct/size full)+該当升pct切出・5x再読",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:861197 R0000012右 (hi/861197_No12_R0000012_right.jpg + 861197_R0000012_full.jpg + IIIF full/full原寸再読 + board-right/top/mid/bot/row-r3-wide/row-r7-wide高倍率 + 該当升pct切出・5x) / NDL PID:861198 R0000004 (hi/861198_R0000004_full.jpg + IIIF full/full原寸再読 + juniban-cols高倍率) (direct image reading; no external sites)",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "将棋玉図・将棋玉図詰手",
-    "repository": "国立国会図書館",
-    "identifier": "NDLBibID:000000493916 / 請求記号:209-462",
-    "page": "NDL PID:861197 R0000012右 十二番 / NDL PID:861198 R0000004 十二番 (丁6裏・推定)",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493916",
-    "edition": null,
-    "frame": {
-      "pid": "861197",
-      "rid": "R0000012",
-      "corners": [
-        49.37,
-        35.65,
-        83.8,
-        35.65,
-        83.8,
-        75.6,
-        49.37,
-        75.6
-      ],
-      "mirror": true,
-      "note": "board border measured from the printed rules; column and row widths are uneven, so the cells were read on the measured line grid"
-    }
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。上巻 hi/861197_No12_R0000012_right.jpg はhi一覧で実在を確認し同ファイル + 861197_R0000012_full.jpg (対向十三番同時写りで天地・綴じ位置を校正) を読取、手順は下巻 861198_R0000004_full.jpg を読取。推測補完なし。",
-    "81升表 (右=f9仮定・上=r1仮定、画像右=表紙側端=f9、画像左=綴じ側=f1。右端=f9は暫定で±1不確定、先後未確定升は種が読めてもSFEN上は?に倒す。原寸再読で確定要): r1: f8=香状 f3=飛状 f1=歩状、他空 / r2: f9=歩状 f8=歩状 f7=香状? f6=香状? f1=歩状、他空(f7/f6の字種は低解像で香/桂等の判別不可・要拡大再読) / r3: f8=王/玉状(玉側と仮定しk) f6=桂状? f3=歩状 f1=銀状、他空 / r4: f8=角状 f2=歩状、他空 / r5: f9=香状 f6=角状 f4=と状?、他空 / r6: f9=と状?、他空 / r7: f9=金状 f7=桂状? f5=桂状、他空 / r8: 空 / r9: 空。題簽「十二番」明瞭。星目はr4相当・r7相当に各2点目視(印刷位置ずれの可能性あり要原寸確認)。右欄外縦題「将碁王図」状・黒標あり(字形要原寸確認)。丁帰属は丁6裏・推定（右頁に丁数表記なし、前葉表丁との連続による推定）。",
-    "持駒: 盤下に「桂銀飛」明瞭・枚数表記なし。攻方持と仮定しSFEN持駒は RSN (R=飛1・S=銀1・N=桂1、RBGSNLP順) で確定。玉方駒箱は盤面未確定のため未計上。",
-    "SFEN案 (?=未転記升。先後未確定升は種が読めても?に倒し、検証器は ?→1 置換で構文のみ検査): 1?4?1?/????4?/1k1?2?1?/1?5?1/?2?1?3/?8/?1?1?4/9/9 b RSN 1 (?=20)。王/玉=kのみ確定(r3-f8 tent.・王/玉字形・先後は要原寸再読)、他盤上駒の先後・字種は未確定のため?化。空数・字種・file割付けは現行hi crop目視・原寸再読で要確定、file割付け±1。",
-    "下巻No.12手順: R0000004上で十二番を確認。十一番・十二番・十三番・十四番級が同コマに収まる見開きのため列帰属は要原寸確認。十二番は3列見込み。文節・手番・筋の確定は不可のため intended_solution_usi/moves はnull、intended_solution_source に進捗のみ記録。USI化は未了。暫定読の字面列挙を手順として登録しない。",
-    "gap(2026-09-17再読後): 盤面17升? (種確定でも先後未確定は?化)・r1-f8f1/r2-f9f8f7f6f1/r3-f6f3/r4-f8f2/r5-f9f6f4/r6-f9/r7-f9f7の字種先後(持駒字種外の香・角・金・歩・と、または香状?/桂状?/と状?のくずし不確定のため先後不可)・玉方駒箱・solution全手・intended全手(USI化と列帰属)・丁帰属の確定（現時点は丁6裏・推定（右頁に丁数表記なし、前葉表丁との連続による推定））・題簽以外の欄外。下巻R0000004の十二番列範囲の切分け。file枠組み(画像左=f1・画像右=f9)はhi/full目視の範囲で全升整合・r8/r9全空・星の行位置一致により維持(絶対確定は原寸IIIF要)。残件の解決条件は原寸高解像再読・丁帰属確定。",
-    "No.13以降への申送り: hi crop命名(No0X_Rxxxxxx_left/right)とfullの対応を維持し、右=偶数/左=奇数の仮説に依らずRID・左右・題簽をsource.pageに直記すること。下巻は列数・印影有無・USI化状態をintended_solution_sourceに定型記録すること。先後未確定升の安易な大文字化(攻方決め打ち)・個人サイト補完は禁止。012は右頁のため画像左=綴じ・画像右=表紙側端となる。右=f9仮定は暫定であり、盤向き確定時に全draftのSFENを一括見直すこと。R0000004は十一番〜十四番級が同コマ収録の見開きのため列帰属の取違えに注意し、十二番の列範囲を原寸で再確認すること。",
-    "先後適用(2026-09-17・NDL画像のみ・外部サイト不使用): 持駒「桂銀飛」(盤下・正立)を攻方基準に hi/861197_No12_R0000012_right.jpg + 861197_R0000012_full.jpg で各盤上駒の正立/倒立を目視。盤上全駒は持駒と同向き(正立・180度反転なし、full見開き対向十三番で天地校正)。同向き=攻方大文字・逆向き=玉方小文字を適用。玉(r3-f8)はcross-checkでk維持(王/玉字形は低解像で不確定・要原寸再読)。高確信度2升のみ?→駒文字化: r1-f3飛=R・r3-f1銀=S(いずれも持駒字種と字形・向き一致・高)。?=20→18(?削減2)。残?18は持駒字種外(香・角・金・歩・と)または種不確定(香状?/桂状?/と状?・くずし)のため向き単独では確定不可として?維持。推測補完なし。needs_manual_review:true維持。file割付け±1・原寸再読要。",
-    "再読(2026-09-17・NDL画像のみ・外部サイト不使用): NDL PID:861197 R0000012 full見開き(右頁十二番+対向左頁十三番)で天地・綴じ・盤枠を校正、NDL PID:861198 R0000004見開き(十一番2列・十二番3列・十三番級・十四番級)で十二番3列の存在を確認(列帰属・USI化は未了のためintendedはnull維持)。hi crop + fullで81升再確定: r8/r9全空・星はr3/r4境界とr6/r7境界に各2点・持駒「桂銀飛」明瞭・r3-f8字形は王を確認(k維持)。枠組み(画像左=f1・画像右=f9)は全升整合のため維持。高確信度の先後確定1升: r7-f5桂→N(字形桂はcrop+fullで明瞭・正立で持駒桂と同向き、R/S適用済みと同基準)。?=18→17。残?17は持駒字種外または字形不確定のため?維持。推測補完なし。needs_manual_review:true維持。",
-    "再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region/size full)で81升再読、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols)で十二番3列を確認(列帰属・文節・USI化は未了のためintendedはnull維持)。盤面所見: r1-f8香/r1-f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/f3歩/f1銀(S維持)/桂1升(王隣接)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形)/r6-f9と・r7-f9金/f5桂(N維持)/桂1升(金隣接)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)。字種のくずし確定(香状?→香・と状?→と・王/玉→王)をnotesに反映。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は字形・向きは持駒桂と整合するもfile割付け±1(王-桂隣接/Gap1・金-桂隣接/Gap1の不整合)が未解決のため?維持(推測でfile shift・大文字化せず)。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・星・丁6裏推定は維持。needs_manual_review:true維持。",
-    "最終仕上げ(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・5x拡大で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/f7桂隣接(王-桂隣接)/f3歩/f1銀(S維持)・r4-f8角/歩1升・r5-f9香/角1升/f4と(と字形)/r6-f9と(と字形)・r7-f9金/f8桂隣接(金-桂隣接)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升(王隣接・金隣接)は字形・向きとも持駒桂と整合するもfile割付け±1が原寸高倍率でも未解決のため?維持(推測でfile shift・大文字化せず)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
-    "最終仕上げ再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸＋高倍率(board-right/top/mid/bot/low/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・5x相当拡大(r3王-桂隣接/r7金-桂隣接/r5と-角)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/桂隣接(王-桂隣接を切出拡大で確認)/f3歩/f1銀(S維持)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形を切出拡大で確認)/r6-f9と・r7-f9金/桂隣接(金-桂隣接を切出拡大で確認)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は隣接自体は切出拡大で確認するもfile割付け±1(右端f9暫定)が未解決のため?維持(推測でfile shift・大文字化せず)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
-    "最終仕上げ再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・800,拡大(5x/6x相当: r1f8/r1f1/r2right/r2f1/r3king-adj/r3f3/r4f8/r4f2/r5f9/r5mid/r6f9/r7f9f7)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香(f9空・r2f8歩上との縦列整合を切出拡大で確認)/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩(香-香・歩-歩の縦列を切出拡大で確認)・r3-f8王(王を確認・k維持・r2f8歩下との同列を切出拡大で確認)/f7桂隣接(王-桂隣接)/f3歩(6x切出で確認)/f1銀(S維持)・r4-f8角/f2歩(5x切出で歩を確認)・r5-f9香(5xで確認)/f6角/f4と(6x切出で同時確認)/r6-f9と(5xで香上・と下の縦列確認)・r7-f9金/f8桂隣接(5xでと上・金下同列＋桂左隣を確認)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は字形・向きとも持駒桂と整合するもfile割付け±1(右端f9暫定・王-桂隣接/Gap1・金-桂隣接/Gap1の不整合)が原寸高倍率でも絶対確定に至らず推測でfile shift・大文字化せず。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
-    "最終仕上げ再読(2026-09-19・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸＋高倍率(board/r1r2/r3/r4/r5/r6r7、IIIF region pct/size full)＋該当升pct切出・6x拡大(r3王-桂隣接A/B・r7金-桂隣接A/B・r2右・r5中・r1左・r4左の別角度cutout複数)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香(f9空を右枠・縦罫連続で確認)/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩(香香歩歩の縦列を6x羂格子連続で確認)・r3-f8王(王を確認・k維持)/f7桂(王-桂隣接をA/B別角度6xで確認・f9空・f6空) /f3歩/f1銀(S維持)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形を6xで確認)/r6-f9と・r7-f9金/f8桂(金-桂隣接をA/B別角度6xで確認・f7空・f6空)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。桂2升は持駒字種(桂)＋字形一致＋同向き明瞭＋桂数上限整合(盤上3＋持駒1=4)＋右枠基準のfile確定(王f8-桂f7・金f9-桂f8の隣接を縦罫連続で確認しGap1不整合を解消)を満たすためSFENの?→N化2升実施: r3-f7桂→N(r3 rank 1k1?2?1S→1kN12?1S: f7の1→N・f6の?→1)・r7-f8桂→N(r7 rank ?1?1N4→?N11N4: f8の1→N・f7の?→1)。?=17→15(2削減)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。file枠組み(画像左=f1・画像右=f9)・丁6裏推定は維持。needs_manual_review:true維持。",
-    "Wave75b再読(NDL公式IIIFのみ・推測補完なし・SFEN不変・needs_manual_review:true維持): NDL PID:861197 R0000012 full/full原寸を新規取得し直接読取。右頁十二番・左頁十三番の見開き、題簽「十二番」・丁6裏推定・盤下持駒「桂銀飛」(RSN)・対向十三番同時写りによる天地校正を再確認。全盤上駒は持駒と同向き正立で反転群なし。残15升は持駒字種外・file割付け±1のため?維持(桂2升のfile確定はGap1不整合未解消・先行6x別角度所見を覆す材料なし)。?=15→15(削減0)。下巻手順は本波では新規取得せず先行記録(十二番3列・USI化未了・intended null維持)を維持。",
-    "gap: 盤面15升? (持駒字種外の香角金歩と・桂2升のfile割付け±1)・file割付け(右端f9暫定±1)・丁6裏推定・玉方駒箱・solution全手・intended全手(USI化)。原寸高解像での再読・丁帰属の確定が解決条件。",
-    "2026-11-26 盤面を総入れ替え（`?` 15→1、照合80/81）。罫線の投影から盤を 49.37〜83.93 / 35.65〜75.78 と実測して升ごとに読んだ。draft は数升が1筋ずれていた。1八・2七・5九 倒立香 l、1二・2一・2八・2九・3四・4三 倒立歩 p、1四 倒立飛 r、3七・7八 倒立桂 n、5七 倒立角 b、2六 正立香 L、3一 正立銀 S、4八 正立角 B、7六 正立桂 N、7九 正立金 G、3八 玉。持駒 RSN。材数（香4・桂4）・二歩・死に駒・初手前王手は0。残る `?` 1升は と（5五）。",
-    "2026-11-26 残る `?` の1升（5五）を **後手 +p** に確定。玉図の と は同じ字を後手で180度回したもの（+P 正立／+p 倒立）。字形は倒立の「と」（正立は「う」形）。材数・二歩・死に駒・初手前王手は0、`?` 0。"
-  ],
+ "id": "gyokuzu-012",
+ "collection_id": "gyokuzu",
+ "number": 12,
+ "title": null,
+ "author": "桑原君仲",
+ "published_year": 1836,
+ "period": "Edo",
+ "sfen": "1l3r1p1/pplL4p/1kn2p2S/1B4p2/l1b1+p4/9/Gn1N5/9/9 b RSN 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": "NDL PID:861198 R0000004 十二番 (十一番・十二番・十三番・十四番級が同コマ収録の見開き、十二番は3列確認・最終仕上げ原寸+juniban-cols高倍率で再確認・列帰属は要原寸再確認、USI化未了・くずし未確定あり)",
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "draft transcription from NDL scans (board PID:861197 R0000012右 + procedure PID:861198 R0000004); tools/validate.py --draft; board sides determined only for k/R/S/N (high-confidence: king glyph + held-kind upright match), rest undetermined; procedure USI化未了; 2026-09-18最終仕上げ原寸full+高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide/juniban-cols, IIIF region pct/size full)+該当升pct切出・5x再読",
+  "tool": "tools/validate.py --draft",
+  "checked_date": null,
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:861197 R0000012右 (hi/861197_No12_R0000012_right.jpg + 861197_R0000012_full.jpg + IIIF full/full原寸再読 + board-right/top/mid/bot/row-r3-wide/row-r7-wide高倍率 + 該当升pct切出・5x) / NDL PID:861198 R0000004 (hi/861198_R0000004_full.jpg + IIIF full/full原寸再読 + juniban-cols高倍率) (direct image reading; no external sites)",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "将棋玉図・将棋玉図詰手",
+  "repository": "国立国会図書館",
+  "identifier": "NDLBibID:000000493916 / 請求記号:209-462",
+  "page": "NDL PID:861197 R0000012右 十二番 / NDL PID:861198 R0000004 十二番 (丁6裏・推定)",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000493916",
+  "edition": null,
+  "frame": {
+   "pid": "861197",
+   "rid": "R0000012",
+   "corners": [
+    49.37,
+    35.65,
+    83.8,
+    35.65,
+    83.8,
+    75.6,
+    49.37,
+    75.6
+   ],
+   "mirror": true,
+   "note": "board border measured from the printed rules; column and row widths are uneven, so the cells were read on the measured line grid"
+  }
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {
+  "problem_kind": "hisshi",
+  "quiet_win": "8d7e",
+  "quiet_win_depth": 7
+ },
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。上巻 hi/861197_No12_R0000012_right.jpg はhi一覧で実在を確認し同ファイル + 861197_R0000012_full.jpg (対向十三番同時写りで天地・綴じ位置を校正) を読取、手順は下巻 861198_R0000004_full.jpg を読取。推測補完なし。",
+  "81升表 (右=f9仮定・上=r1仮定、画像右=表紙側端=f9、画像左=綴じ側=f1。右端=f9は暫定で±1不確定、先後未確定升は種が読めてもSFEN上は?に倒す。原寸再読で確定要): r1: f8=香状 f3=飛状 f1=歩状、他空 / r2: f9=歩状 f8=歩状 f7=香状? f6=香状? f1=歩状、他空(f7/f6の字種は低解像で香/桂等の判別不可・要拡大再読) / r3: f8=王/玉状(玉側と仮定しk) f6=桂状? f3=歩状 f1=銀状、他空 / r4: f8=角状 f2=歩状、他空 / r5: f9=香状 f6=角状 f4=と状?、他空 / r6: f9=と状?、他空 / r7: f9=金状 f7=桂状? f5=桂状、他空 / r8: 空 / r9: 空。題簽「十二番」明瞭。星目はr4相当・r7相当に各2点目視(印刷位置ずれの可能性あり要原寸確認)。右欄外縦題「将碁王図」状・黒標あり(字形要原寸確認)。丁帰属は丁6裏・推定（右頁に丁数表記なし、前葉表丁との連続による推定）。",
+  "持駒: 盤下に「桂銀飛」明瞭・枚数表記なし。攻方持と仮定しSFEN持駒は RSN (R=飛1・S=銀1・N=桂1、RBGSNLP順) で確定。玉方駒箱は盤面未確定のため未計上。",
+  "SFEN案 (?=未転記升。先後未確定升は種が読めても?に倒し、検証器は ?→1 置換で構文のみ検査): 1?4?1?/????4?/1k1?2?1?/1?5?1/?2?1?3/?8/?1?1?4/9/9 b RSN 1 (?=20)。王/玉=kのみ確定(r3-f8 tent.・王/玉字形・先後は要原寸再読)、他盤上駒の先後・字種は未確定のため?化。空数・字種・file割付けは現行hi crop目視・原寸再読で要確定、file割付け±1。",
+  "下巻No.12手順: R0000004上で十二番を確認。十一番・十二番・十三番・十四番級が同コマに収まる見開きのため列帰属は要原寸確認。十二番は3列見込み。文節・手番・筋の確定は不可のため intended_solution_usi/moves はnull、intended_solution_source に進捗のみ記録。USI化は未了。暫定読の字面列挙を手順として登録しない。",
+  "gap(2026-09-17再読後): 盤面17升? (種確定でも先後未確定は?化)・r1-f8f1/r2-f9f8f7f6f1/r3-f6f3/r4-f8f2/r5-f9f6f4/r6-f9/r7-f9f7の字種先後(持駒字種外の香・角・金・歩・と、または香状?/桂状?/と状?のくずし不確定のため先後不可)・玉方駒箱・solution全手・intended全手(USI化と列帰属)・丁帰属の確定（現時点は丁6裏・推定（右頁に丁数表記なし、前葉表丁との連続による推定））・題簽以外の欄外。下巻R0000004の十二番列範囲の切分け。file枠組み(画像左=f1・画像右=f9)はhi/full目視の範囲で全升整合・r8/r9全空・星の行位置一致により維持(絶対確定は原寸IIIF要)。残件の解決条件は原寸高解像再読・丁帰属確定。",
+  "No.13以降への申送り: hi crop命名(No0X_Rxxxxxx_left/right)とfullの対応を維持し、右=偶数/左=奇数の仮説に依らずRID・左右・題簽をsource.pageに直記すること。下巻は列数・印影有無・USI化状態をintended_solution_sourceに定型記録すること。先後未確定升の安易な大文字化(攻方決め打ち)・個人サイト補完は禁止。012は右頁のため画像左=綴じ・画像右=表紙側端となる。右=f9仮定は暫定であり、盤向き確定時に全draftのSFENを一括見直すこと。R0000004は十一番〜十四番級が同コマ収録の見開きのため列帰属の取違えに注意し、十二番の列範囲を原寸で再確認すること。",
+  "先後適用(2026-09-17・NDL画像のみ・外部サイト不使用): 持駒「桂銀飛」(盤下・正立)を攻方基準に hi/861197_No12_R0000012_right.jpg + 861197_R0000012_full.jpg で各盤上駒の正立/倒立を目視。盤上全駒は持駒と同向き(正立・180度反転なし、full見開き対向十三番で天地校正)。同向き=攻方大文字・逆向き=玉方小文字を適用。玉(r3-f8)はcross-checkでk維持(王/玉字形は低解像で不確定・要原寸再読)。高確信度2升のみ?→駒文字化: r1-f3飛=R・r3-f1銀=S(いずれも持駒字種と字形・向き一致・高)。?=20→18(?削減2)。残?18は持駒字種外(香・角・金・歩・と)または種不確定(香状?/桂状?/と状?・くずし)のため向き単独では確定不可として?維持。推測補完なし。needs_manual_review:true維持。file割付け±1・原寸再読要。",
+  "再読(2026-09-17・NDL画像のみ・外部サイト不使用): NDL PID:861197 R0000012 full見開き(右頁十二番+対向左頁十三番)で天地・綴じ・盤枠を校正、NDL PID:861198 R0000004見開き(十一番2列・十二番3列・十三番級・十四番級)で十二番3列の存在を確認(列帰属・USI化は未了のためintendedはnull維持)。hi crop + fullで81升再確定: r8/r9全空・星はr3/r4境界とr6/r7境界に各2点・持駒「桂銀飛」明瞭・r3-f8字形は王を確認(k維持)。枠組み(画像左=f1・画像右=f9)は全升整合のため維持。高確信度の先後確定1升: r7-f5桂→N(字形桂はcrop+fullで明瞭・正立で持駒桂と同向き、R/S適用済みと同基準)。?=18→17。残?17は持駒字種外または字形不確定のため?維持。推測補完なし。needs_manual_review:true維持。",
+  "再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region/size full)で81升再読、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols)で十二番3列を確認(列帰属・文節・USI化は未了のためintendedはnull維持)。盤面所見: r1-f8香/r1-f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/f3歩/f1銀(S維持)/桂1升(王隣接)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形)/r6-f9と・r7-f9金/f5桂(N維持)/桂1升(金隣接)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)。字種のくずし確定(香状?→香・と状?→と・王/玉→王)をnotesに反映。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は字形・向きは持駒桂と整合するもfile割付け±1(王-桂隣接/Gap1・金-桂隣接/Gap1の不整合)が未解決のため?維持(推測でfile shift・大文字化せず)。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・星・丁6裏推定は維持。needs_manual_review:true維持。",
+  "最終仕上げ(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・5x拡大で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/f7桂隣接(王-桂隣接)/f3歩/f1銀(S維持)・r4-f8角/歩1升・r5-f9香/角1升/f4と(と字形)/r6-f9と(と字形)・r7-f9金/f8桂隣接(金-桂隣接)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升(王隣接・金隣接)は字形・向きとも持駒桂と整合するもfile割付け±1が原寸高倍率でも未解決のため?維持(推測でfile shift・大文字化せず)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
+  "最終仕上げ再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸＋高倍率(board-right/top/mid/bot/low/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・5x相当拡大(r3王-桂隣接/r7金-桂隣接/r5と-角)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩・r3-f8王(王を確認・k維持)/桂隣接(王-桂隣接を切出拡大で確認)/f3歩/f1銀(S維持)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形を切出拡大で確認)/r6-f9と・r7-f9金/桂隣接(金-桂隣接を切出拡大で確認)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は隣接自体は切出拡大で確認するもfile割付け±1(右端f9暫定)が未解決のため?維持(推測でfile shift・大文字化せず)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
+  "最終仕上げ再読(2026-09-18・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸(3251x2949)＋高倍率(board-right/top/mid/bot/row-r3-wide/row-r7-wide、IIIF region pct/size full)＋該当升pct切出・800,拡大(5x/6x相当: r1f8/r1f1/r2right/r2f1/r3king-adj/r3f3/r4f8/r4f2/r5f9/r5mid/r6f9/r7f9f7)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸(3167x3007)＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香(f9空・r2f8歩上との縦列整合を切出拡大で確認)/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩(香-香・歩-歩の縦列を切出拡大で確認)・r3-f8王(王を確認・k維持・r2f8歩下との同列を切出拡大で確認)/f7桂隣接(王-桂隣接)/f3歩(6x切出で確認)/f1銀(S維持)・r4-f8角/f2歩(5x切出で歩を確認)・r5-f9香(5xで確認)/f6角/f4と(6x切出で同時確認)/r6-f9と(5xで香上・と下の縦列確認)・r7-f9金/f8桂隣接(5xでと上・金下同列＋桂左隣を確認)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。SFENの?→駒文字化は高確信度基準(持駒字種＋字形一致＋同向き明瞭＋駒数上限整合＋file確定)を満たす升なしのため実施せず。桂2升は字形・向きとも持駒桂と整合するもfile割付け±1(右端f9暫定・王-桂隣接/Gap1・金-桂隣接/Gap1の不整合)が原寸高倍率でも絶対確定に至らず推測でfile shift・大文字化せず。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。?=17→17(0削減)。file枠組み(画像左=f1・画像右=f9・右端f9暫定±1)・丁6裏推定は維持。needs_manual_review:true維持。",
+  "最終仕上げ再読(2026-09-19・NDL公式IIIFのみ・外部サイト不使用・推測補完なし): NDL PID:861197 R0000012 IIIF full/full原寸＋高倍率(board/r1r2/r3/r4/r5/r6r7、IIIF region pct/size full)＋該当升pct切出・6x拡大(r3王-桂隣接A/B・r7金-桂隣接A/B・r2右・r5中・r1左・r4左の別角度cutout複数)で81升再確定、NDL PID:861198 R0000004 IIIF full/full原寸＋高倍率(juniban-cols、IIIF region pct/size full)で十二番3列を再確認(列帰属・文節・USI化は未了のためintended_solution_usi/movesはnull維持)。盤面所見: r1-f8香(f9空を右枠・縦罫連続で確認)/f3飛(R維持)/f1歩・r2-f9歩/f8歩/f7香/f6香/f1歩(香香歩歩の縦列を6x羂格子連続で確認)・r3-f8王(王を確認・k維持)/f7桂(王-桂隣接をA/B別角度6xで確認・f9空・f6空) /f3歩/f1銀(S維持)・r4-f8角/f2歩・r5-f9香/f6角/f4と(と字形を6xで確認)/r6-f9と・r7-f9金/f8桂(金-桂隣接をA/B別角度6xで確認・f7空・f6空)/f5桂(N維持)・r8/r9全空・持駒「桂銀飛」明瞭・盤上全駒は持駒と同向き(正立・反転群なし)・星はr3/r4境界とr6/r7境界に各2点・題簽「十二番」明瞭。桂2升は持駒字種(桂)＋字形一致＋同向き明瞭＋桂数上限整合(盤上3＋持駒1=4)＋右枠基準のfile確定(王f8-桂f7・金f9-桂f8の隣接を縦罫連続で確認しGap1不整合を解消)を満たすためSFENの?→N化2升実施: r3-f7桂→N(r3 rank 1k1?2?1S→1kN12?1S: f7の1→N・f6の?→1)・r7-f8桂→N(r7 rank ?1?1N4→?N11N4: f8の1→N・f7の?→1)。?=17→15(2削減)。香・角・金・歩・とは持駒字種外のため向き単独では確定不可として?維持。file枠組み(画像左=f1・画像右=f9)・丁6裏推定は維持。needs_manual_review:true維持。",
+  "Wave75b再読(NDL公式IIIFのみ・推測補完なし・SFEN不変・needs_manual_review:true維持): NDL PID:861197 R0000012 full/full原寸を新規取得し直接読取。右頁十二番・左頁十三番の見開き、題簽「十二番」・丁6裏推定・盤下持駒「桂銀飛」(RSN)・対向十三番同時写りによる天地校正を再確認。全盤上駒は持駒と同向き正立で反転群なし。残15升は持駒字種外・file割付け±1のため?維持(桂2升のfile確定はGap1不整合未解消・先行6x別角度所見を覆す材料なし)。?=15→15(削減0)。下巻手順は本波では新規取得せず先行記録(十二番3列・USI化未了・intended null維持)を維持。",
+  "gap: 盤面15升? (持駒字種外の香角金歩と・桂2升のfile割付け±1)・file割付け(右端f9暫定±1)・丁6裏推定・玉方駒箱・solution全手・intended全手(USI化)。原寸高解像での再読・丁帰属の確定が解決条件。",
+  "2026-11-26 盤面を総入れ替え（`?` 15→1、照合80/81）。罫線の投影から盤を 49.37〜83.93 / 35.65〜75.78 と実測して升ごとに読んだ。draft は数升が1筋ずれていた。1八・2七・5九 倒立香 l、1二・2一・2八・2九・3四・4三 倒立歩 p、1四 倒立飛 r、3七・7八 倒立桂 n、5七 倒立角 b、2六 正立香 L、3一 正立銀 S、4八 正立角 B、7六 正立桂 N、7九 正立金 G、3八 玉。持駒 RSN。材数（香4・桂4）・二歩・死に駒・初手前王手は0。残る `?` 1升は と（5五）。",
+  "2026-11-26 残る `?` の1升（5五）を **後手 +p** に確定。玉図の と は同じ字を後手で180度回したもの（+P 正立／+p 倒立）。字形は倒立の「と」（正立は「う」形）。材数・二歩・死に駒・初手前王手は0、`?` 0。",
+  "2026-12-16 必死として分類: 王手の詰みは無い（DF-PN NO_MATE）が、靜かな手 8d7e の後、玉方の全應手が最大 7 手以内に詰む（hisshi_scan --mode dfpn --draw 15、早期打切りで再走査）。features.problem_kind=hisshi。"
+ ],
+ "needs_manual_review": true
 }

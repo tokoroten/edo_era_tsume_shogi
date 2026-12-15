@@ -71,7 +71,7 @@
  70  MATE     proof=9  nodes=6         G*6f 7e8d L*8e 8d9c G*8d 9c9b 8d8c 9b8a 8c8b
  71  MATE     proof=3  nodes=0         7i6i 7a6c 6i6c+
  72  MATE     proof=13 nodes=6819      P*8c 8d8c 7g7b 8b8a 7b7c+ P*7b 6c7b+ 8a9a P*9b 9a9b 7b8c 9b8a R*7a
- 73  NO_MATE  nodes=10100524 
+ 73  HISSHI
  74  MATE     proof=17 nodes=1819      2c2a+ 2h2a+ P*1b 2a1b 1c1b 1a1b P*1c 1b1c R*1a 1c2b 1a3a+ 2b1b N*2d 1b2c 3a2a 2c1c 2a1b
  75  MATE     proof=19 nodes=631       S*1c 1b1c N*2e 3d2e G*2c 2b2c 4a2c 1c2c 3c3b 2c2b 4c3c 2b2a 3c2c 1a2b 4e3c 2a1a P*1b 2b1b 2c2a
  76  MATE     proof=23 nodes=451       N*1c 1b1c B*1b 2a1b 2d2c+ 1a2c N*2d 1b2b B*1a 2b1a 3c3a B*2a P*1b 1a2b 2d3b+ 2a3b 3a1a+ 2b3c P*3d 3c4b 1a5a 4b5a G*5b

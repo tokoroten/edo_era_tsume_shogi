@@ -1,55 +1,60 @@
 {
-  "id": "meijin-073",
-  "collection_id": "meijin",
-  "number": 73,
-  "title": null,
-  "author": null,
-  "published_year": 1912,
-  "period": "Meiji",
-  "sfen": "5+Ppk1/5s1B1/3R2P2/2p2p1p1/7S1/3r5/4+p4/6+B2/7L1 b N2P 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": null,
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:935873 R0000041左 七十三番（名人詰将棋百番・盤面図）",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "名人詰将棋百番",
-    "repository": "国立国会図書館",
-    "identifier": "NDL PID:935873",
-    "page": "NDL PID:935873 R0000041左 七十三番（名人詰将棋百番・盤面図）",
-    "url": "https://dl.ndl.go.jp/pid/935873",
-    "edition": null
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "頁は docs/ndl-collation.md §2.3 と同型の式で充填: R5左=一番、偶数k→R(k/2+5)右、奇数k≥3→R((k+9)/2)左。題番は原寸で R5/R6 を確認済み、以降は式による。",
-    "2026-11-28 NDL 原寸（935873 R0000041左）を読んだ。印字は左右反転（左端の列＝筋1）。読めた駒: 2一王・3一歩・4一と・2二角・4二（詰形）・3三歩・6三飛・2四歩・4四歩・7四歩・2五銀・6六（詰形）・5七と（薄い）・3八馬・2九香。王は 2一。持駒は未読。側は未決。",
-    "2026-11-28 持駒を読んだ: 桂、歩、歩。",
-    "2026-11-29 側を確定して SFEN 化（Codex CLI の向き読み）。4二・6六 は銀/飛。持駒は桂、歩2。材数・二歩・死駒・初手前王手を通過。9手詰（3c3b+ 飛3三→3二成）を確認。",
-    "詰み走査 (meijin scan): 13手以内に詰みなし（證明済み）"
-  ],
+ "id": "meijin-073",
+ "collection_id": "meijin",
+ "number": 73,
+ "title": null,
+ "author": null,
+ "published_year": 1912,
+ "period": "Meiji",
+ "sfen": "5+Ppk1/5s1B1/3R2P2/2p2p1p1/7S1/3r5/4+p4/6+B2/7L1 b N2P 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": null,
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "NDL scan reading (staging); board not yet transcribed",
+  "tool": "tools/validate.py --draft",
+  "checked_date": null,
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:935873 R0000041左 七十三番（名人詰将棋百番・盤面図）",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "名人詰将棋百番",
+  "repository": "国立国会図書館",
+  "identifier": "NDL PID:935873",
+  "page": "NDL PID:935873 R0000041左 七十三番（名人詰将棋百番・盤面図）",
+  "url": "https://dl.ndl.go.jp/pid/935873",
+  "edition": null
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {
+  "problem_kind": "hisshi",
+  "quiet_win": "2e2d",
+  "quiet_win_depth": 11
+ },
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
+  "頁は docs/ndl-collation.md §2.3 と同型の式で充填: R5左=一番、偶数k→R(k/2+5)右、奇数k≥3→R((k+9)/2)左。題番は原寸で R5/R6 を確認済み、以降は式による。",
+  "2026-11-28 NDL 原寸（935873 R0000041左）を読んだ。印字は左右反転（左端の列＝筋1）。読めた駒: 2一王・3一歩・4一と・2二角・4二（詰形）・3三歩・6三飛・2四歩・4四歩・7四歩・2五銀・6六（詰形）・5七と（薄い）・3八馬・2九香。王は 2一。持駒は未読。側は未決。",
+  "2026-11-28 持駒を読んだ: 桂、歩、歩。",
+  "2026-11-29 側を確定して SFEN 化（Codex CLI の向き読み）。4二・6六 は銀/飛。持駒は桂、歩2。材数・二歩・死駒・初手前王手を通過。9手詰（3c3b+ 飛3三→3二成）を確認。",
+  "詰み走査 (meijin scan): 13手以内に詰みなし（證明済み）",
+  "2026-12-16 必死として分類: 王手の詰みは無い（DF-PN NO_MATE）が、靜かな手 2e2d の後、玉方の全應手が最大 11 手以内に詰む（hisshi_scan --mode dfpn --draw 15、早期打切りで再走査）。features.problem_kind=hisshi。"
+ ],
+ "needs_manual_review": true
 }
