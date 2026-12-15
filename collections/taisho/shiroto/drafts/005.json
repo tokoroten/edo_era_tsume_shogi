@@ -1,54 +1,59 @@
 {
-  "id": "shiroto-005",
-  "collection_id": "shiroto",
-  "number": 5,
-  "title": null,
-  "author": null,
-  "published_year": 1922,
-  "period": "Meiji",
-  "sfen": "5+R1Bk/6S?B/6G?1/9/9/9/9/9/9 b - 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": null,
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:963746 R0000009右 第五図（素人詰将棋・盤面図）",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "素人詰将棋",
-    "repository": "国立国会図書館",
-    "identifier": "NDL PID:963746",
-    "page": "NDL PID:963746 R0000009右 第五図（素人詰将棋・盤面図）",
-    "url": "https://dl.ndl.go.jp/pid/963746",
-    "edition": null
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "盤面読取 (2026-11-21・R9左 第五図): 図は正立。2段目玉(1二)、4段目角(5四)・銀(3四)・歩(2四)、5段目歩(1五)。持駒は判読できず（- として計上せず）。sheet は --flip、SFENの筋は 10-ラベル。",
-    "先後の裁定: 角・銀は先手、4段目の歩は玉方、5段目の歩は先手（二歩回避）。初期王手はなし。持駒不明のため玉方駒箱も未計上。規則ベースの暫定で要原寸再読。",
-    "2026-11-29 訂正: 舊SFENは「R9左 第五図」として讀んだが、R9左は第六図の頁で、中身は第六図の盤面だった。第五図はR9右。R9右の可読駒は 4一龍・2一角・1一玉・3二銀・1二角・3三金 だが、この6駒では先手の王手が一つも作れず（探索が根で停止）、2二/2三 の汚れに駒が隠れている可能性が高い。盤面は未確定として ? に戻す（推測で埋めない）。",
-    "2026-11-30 撤回: 2二・2三 を空升として確定したが、原寸で見ると 2二 には墨染みの下に字畫らしき線（横畫と点）がある。2二 に後手の駒があっても初手 二二金（取り）→同玉 で同じ5手で詰むになるため、詰みは「空」の證據にならない。方針どおり 2二・2三 は ? に戻す（? 0→2）。他の79升は原寸で讀めた。"
-  ],
+ "id": "shiroto-005",
+ "collection_id": "shiroto",
+ "number": 5,
+ "title": null,
+ "author": null,
+ "published_year": 1922,
+ "period": "Meiji",
+ "sfen": "5+R1Bk/6S?B/6gS1/9/9/9/9/9/9 b - 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": null,
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "NDL scan reading (grid-measured, cell by cell)",
+  "tool": "tools/validate.py --draft",
+  "checked_date": "2026-12-16",
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:963746 R0000009右 第五図（素人詰将棋・盤面図）",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "素人詰将棋",
+  "repository": "国立国会図書館",
+  "identifier": "NDL PID:963746",
+  "page": "NDL PID:963746 R0000009右 第五図（素人詰将棋・盤面図）",
+  "url": "https://dl.ndl.go.jp/pid/963746",
+  "edition": null
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {},
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "盤面再讀 (2026-12-16・R9右 第五図): 罫線を投影で實測し (x 57.7–81.08%、y 46.42–86.74%、升 2.60×4.48%) 、升を1升ずつ原寸で確認した。盤の左に「持駒 ナシ」。",
+  "確定した駒: 1一 王(玉方)・4一 龍(先手)・2一 角(先手)・1二 角(先手)・3二 銀(先手)・3三 金(後手・倒立)・2三 銀(先手)。",
+  "3三 の字は「平」形に見えるが、同書の後手金 (第26圖 6三の金) と同形 (V字が下) で、先手金 (第11圖 5二の金、人の字が上) とは逆。解の列の「同金」も後手の金の取りを要求する。先手の金とすると1手で詰む (DF-PN) ので、後手の金で確定。",
+  "2三 は墨の塊 (墨0.49) の下で字畫は判別できない。解の列「二二銀ナル」＝2三の銀が2二へ動いて成る手が初手で、2二へ動ける駒は2三の先手銀しかない。よって先手の銀と決まる。",
+  "2二 は墨染みの下に筆畫らしき線 (横畫と斜線) が見えるが、字畫を分離できないので ? のまま。2二 が空でも後手の駒 (歩・銀・金・桂・香) でも DF-PN は同じ9手 (2c2b+ 1a2b 1b2c+ 3c2c 2a1b+ 2b1b 4a2a 1b1c 2a2c) になるため、詰みからは決まらない。",
+  "解の列 (同頁上・右から左へ): 「詰方ノ駒多過キテ却ッテ邪魔ナリ之ヲ滅ラス工夫肝要ナリ」「二二銀ナル同玉 二三角(イ)ナル同金 二一角ナル同玉 二一龍 一三玉 二二龍也」と續き、變化 (イ)(ロ) が附く。升の2桁は左右に並び、右が筋・左が段 (第三圖の「一三角」で較正。例: 左二右一＝一二)。",
+  "DF-PN 檢證 (2二を空とした盤面): 9手 (證明深さ9)、主變化は 2c2b+ 1a2b 1b2c+ 3c2c 2a1b+ 2b1b 4a2a 1b1c 2a2c (二二銀成 同玉 二三角成 同金 一二角成 同玉 二一龍 一三玉 二三龍)。王手になる初手は 2c2b (成・不成) のみで一意。",
+  "向き: 正立＝先手、倒立＝後手。玉(王)は正立で玉方。",
+  "舊讀み (3三 先手金、2二・2三 ?) から、3三 を後手金・2三 を先手銀に訂正 (? 2→1)。"
+ ],
+ "needs_manual_review": true
 }

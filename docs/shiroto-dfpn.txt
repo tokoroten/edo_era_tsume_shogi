@@ -3,7 +3,7 @@
   2  MATE     proof=3  nodes=0         5b4a+ 5a4a G*4b
   3  SKIP (?=3)
   4  MATE     proof=9  nodes=12        S*3b 3a2b 2d2c+ 2b1a 3b2a+ 1a2a 4c3b+ 2a1a 2c2b
-  5  SKIP (?=2)
+  5  SKIP (?=1)
   6  MATE     proof=1  nodes=0         7c8b+
   7  MATE     proof=3  nodes=0         2c1b+ 1c1b 3d2c
   8  MATE     proof=7  nodes=178       R*5a 5b5a L*5c 6a5c B*7c R*6b 7c6b+
