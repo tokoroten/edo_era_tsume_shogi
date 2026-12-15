@@ -1,5 +1,5 @@
 # dfpn uniqueness: taisho/shiroto
-# HISSHI=9  NO_MATE=3  SKIP_Q=3  multiple=26  unique=59
+# HISSHI=9  NO_MATE=3  SKIP_Q=2  multiple=27  unique=59
   1  multiple proof=1  distinct=5  5b5a 5b7b 7c7b+ 7c7b G*6a R*6a
   2  multiple proof=3  distinct=4  5b4a+ 5b6a+ G*4b G*6b
   3  SKIP (?=draft)
@@ -8,7 +8,7 @@
   6  multiple proof=1  distinct=2  7c8b+ 8c8b+
   7  unique   proof=3   2c1b+
   8  unique   proof=7   R*5a
-  9  SKIP (?=draft)
+  9  multiple proof=3  distinct=7  R*4c R*4d R*4e R*4f R*4g R*4h R*4i
  10  unique   proof=3   2f3g
  11  unique   proof=3   R*6a
  12  unique   proof=5   1b2b

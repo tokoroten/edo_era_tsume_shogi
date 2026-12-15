@@ -8,7 +8,7 @@
 - 検証: `python tools/validate.py --draft` **504/504**、`python tools/validate.py --procedures` **5/5**、
   `python tests/run_tests.py` **150 件 green**、ページ生成 4 本すべて `--check` 同期。
 - 盤面 `?` 合計 **14**: 精妙 **0**（100題は `?` なし）・貫珠 **15**（38題は `?` なし）。
-  素人 **83**（97題は `?` なし）・名人 0・玉図 0・絹篩 4,374（2026-12-16 時点）。
+  素人 **2**（98題は `?` なし）・名人 0・玉図 0・絹篩 4,374（2026-12-16 時点）。
   どの升も、字または材数の理由で**1升を読むだけでは決まらない**（`docs/remaining-cells.md`）。
 - 初手（厳密定義 = `head_check` が `OK`/`OK(drop)`）: 精妙 **65/100**・貫珠 **41/50**。
   未決 44 列（精妙 35・貫珠 9）。内訳は MOVER? 31・OWN PIECE 6・NO MOVER 6・NO CHECK 2・PRE-CHECK 1。
@@ -199,7 +199,7 @@
 | seimyo（将棋精妙 上巻） | staging drafts | 100 | 0 | 100/100 | 52 | 47 |
 | kanju（将棋貫珠 本編） | staging drafts | 50 | 15 | 38/50 | 27 | 20 |
 | meijin（名人詰将棋百番） | staging drafts | 100 | 0 | 100/100 | 95 | 61 |
-| shiroto（素人詰将棋） | staging drafts | 100 | 83 | 97/100 | 85 | 59 |
+| shiroto（素人詰将棋） | staging drafts | 100 | 2 | 98/100 | 86 | 59 |
 
 - 詰み證明と初手一意は 2026-11-30 時点の DF-PN 走査
   （`docs/<coll>-dfpn.txt` / `docs/<coll>-unique-dfpn.txt`）。手數は證明深さ。

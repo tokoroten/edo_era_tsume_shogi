@@ -7,7 +7,7 @@
   6  MATE     proof=1  nodes=0         7c8b+
   7  MATE     proof=3  nodes=0         2c1b+ 1c1b 3d2c
   8  MATE     proof=7  nodes=178       R*5a 5b5a L*5c 6a5c B*7c R*6b 7c6b+
-  9  SKIP (?=81)
+  9  MATE     proof=3  nodes=0         R*4c 4a3a R*4a
  10  MATE     proof=3  nodes=0         2f3g 2g2h 3g2h
  11  MATE     proof=3  nodes=0         R*6a 7a8b 6a6b+
  12  MATE     proof=5  nodes=34        1b2b 3a2b 1c2c+ 2b1a S*1b

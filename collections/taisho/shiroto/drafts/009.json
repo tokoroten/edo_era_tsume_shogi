@@ -1,51 +1,58 @@
 {
-  "id": "shiroto-009",
-  "collection_id": "shiroto",
-  "number": 9,
-  "title": null,
-  "author": null,
-  "published_year": 1922,
-  "period": "Meiji",
-  "sfen": "?????????/?????????/?????????/?????????/?????????/?????????/?????????/?????????/????????? b - 1",
-  "corrected_sfen": null,
-  "correction_note": null,
-  "solution_usi": [],
-  "solution_moves": 0,
-  "intended_solution_usi": null,
-  "intended_solution_moves": null,
-  "intended_solution_source": null,
-  "status": {
-    "position_verified": false,
-    "solution_verified": false,
-    "unique_solution_verified": false,
-    "intended_solution_verified": false
-  },
-  "verification": {
-    "method": "NDL scan reading (staging); board not yet transcribed",
-    "tool": "tools/validate.py --draft",
-    "checked_date": null,
-    "transcribed_by": null,
-    "transcribed_from": "NDL PID:963746 R0000011右 第九図（素人詰将棋・盤面図）",
-    "transcribed_date": null,
-    "reference_urls": [],
-    "needs_manual_review": true
-  },
-  "source": {
-    "title": "素人詰将棋",
-    "repository": "国立国会図書館",
-    "identifier": "NDL PID:963746",
-    "page": "NDL PID:963746 R0000011右 第九図（素人詰将棋・盤面図）",
-    "url": "https://dl.ndl.go.jp/pid/963746",
-    "edition": null
-  },
-  "rights": {
-    "original_work": "Public Domain",
-    "dataset_record": "CC0-1.0"
-  },
-  "features": {},
-  "notes": [
-    "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。盤面未転記のためSFENは81升すべて ?。推測補完なし。",
-    "頁は R7右=第一図、以降2図ずつ（奇数=右頁、偶数=左頁、RID = 7+(k-1)//2）。"
-  ],
+ "id": "shiroto-009",
+ "collection_id": "shiroto",
+ "number": 9,
+ "title": null,
+ "author": null,
+ "published_year": 1922,
+ "period": "Meiji",
+ "sfen": "3p1k3/6ps1/4P4/6P2/9/9/9/9/9 b RRP 1",
+ "corrected_sfen": null,
+ "correction_note": null,
+ "solution_usi": [],
+ "solution_moves": 0,
+ "intended_solution_usi": null,
+ "intended_solution_moves": null,
+ "intended_solution_source": null,
+ "status": {
+  "position_verified": false,
+  "solution_verified": false,
+  "unique_solution_verified": false,
+  "intended_solution_verified": false
+ },
+ "verification": {
+  "method": "NDL scan reading (grid-measured, cell by cell)",
+  "tool": "tools/validate.py --draft",
+  "checked_date": "2026-12-16",
+  "transcribed_by": null,
+  "transcribed_from": "NDL PID:963746 R0000011右 第九図（素人詰将棋・盤面図）",
+  "transcribed_date": null,
+  "reference_urls": [],
   "needs_manual_review": true
+ },
+ "source": {
+  "title": "素人詰将棋",
+  "repository": "国立国会図書館",
+  "identifier": "NDL PID:963746",
+  "page": "NDL PID:963746 R0000011右 第九図（素人詰将棋・盤面図）",
+  "url": "https://dl.ndl.go.jp/pid/963746",
+  "edition": null
+ },
+ "rights": {
+  "original_work": "Public Domain",
+  "dataset_record": "CC0-1.0"
+ },
+ "features": {},
+ "notes": [
+  "NDL画像直接読取のみを根拠とするdraft (個人サイト・非政府団体サイト不使用)。推測補完なし。",
+  "盤面再讀 (2026-12-16・R11右 第九図): 罫線を投影で實測し (x 56.52–80.07%、y 46.67–86.49%、升 2.62×4.42%) 、升を1升ずつ原寸で確認した。盤の左に「持駒 飛飛歩」(先手)。",
+  "確定した駒: 4一 王(玉方)・2二 銀(後手・倒立)・6一 歩(後手・倒立)・3二 歩(後手・倒立)・5三 歩(先手)・3四 歩(先手)。",
+  "6一・3二 の「平」形は倒立の歩 (180度回すと 5三・3四 の楷書の歩と一致)。先手の歩を6一に置くと行き所のない駒になり、3二に置くと3一を攻めて解の列の「三一王」と合わない。",
+  "5一・5二・4二 の墨染みは下に字畫がなく (濃淡3層に分けても輪郭だけ)、空升。解の列の打ち先 (5一・5二・4二) とも一致する。2一・4三 の X 印と 3一 の小點は鉛筆の書き入れで駒ではない。",
+  "解の列 (同頁上・右から左へ): 「四三飛 四二合ニテ詰マス」「二一飛 三一合 四三飛 四二合ニテ之亦詰マス」「五一飛（此時四二王ナラバ四一飛ニテ詰ム）故ニ同王 五二飛 四一王 四二歩 三一王 五一飛ナル也」、末に「惣シテ大駒ハ捨テルコトヲ惜ミ遠方ヨリ王手ラスルヲ通習トスルモスクテハ機ヲ逸スルコト屢ナリ」。「ナル」は成 (5一飛成)。升の2桁は右が筋・左が段 (第三圖で較正)。",
+  "DF-PN 檢證 (2026-12-16): 3手詰 (證明深さ3)。主變化は R*4c 4a3a R*4a (四三飛 三一王 四一飛)。王手になる初手のうち四筋への飛打 (R*4c〜R*4i) がいずれも3手で詰み、初手は一意でない (multiple; 本も「四三飛」を解に挙げる)。本の主變化 五一飛 同王 五二飛 四一王 四二歩 三一王 五二飛… は 5一飛成 までで詰む (R*5a 4a5a R*5b 5a4a P*4b 4a3a 5b5a+ で、同王で得た飛を4一に合しても5a4a で詰む)。",
+  "向き: 正立＝先手、倒立＝後手 (玉は正立で玉方)。",
+  "舊讀み (全81升 ?) から全升を確定。2二 の銀、6一・3二 の歩の側、持駒の飛2枚目を補正した (? 81→0)。"
+ ],
+ "needs_manual_review": true
 }
