@@ -65,7 +65,7 @@
 | 46 | 1h | 二八金打 | board-good（?=0） |
 | 47 | 9h | 九八金 | board-good（?=0） |
 | 48 | 3d | 四二銀成 | board-good（?=1） |
-| 49 | 7d | 五七金 | board-good（?=1） |
+| 49 | 7d | 五七金 | board-good（?=0） |
 | 50 | 5a | 三五香 | board-good（?=1） |
 
 ## 将棋精妙 下巻（検証済みのみ）

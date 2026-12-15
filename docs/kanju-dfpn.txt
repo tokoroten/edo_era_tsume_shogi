@@ -47,5 +47,5 @@
  46  MATE     proof=3  nodes=2         6b1b+ 3a1c 1b1c
  47  NO_MATE  nodes=1821     
  48  SKIP (?=1)
- 49  SKIP (?=1)
+ 49  MATE     proof=15 nodes=70        G*7e 7f7e G*6d 7b6d 6a8c+ 7d8c G*7c 8c9b N*8d 9b8a 8e9c 8a7a 4b5c+ B*6b 7c7b
  50  SKIP (?=1)
