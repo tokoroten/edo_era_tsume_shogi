@@ -2083,6 +2083,15 @@
      ]
     },
     {
+     "number": 3,
+     "proof": 3,
+     "pv": [
+      "2d1c+",
+      "3a3b",
+      "5a4b+"
+     ]
+    },
+    {
      "number": 4,
      "proof": 9,
      "pv": [
@@ -3288,7 +3297,6 @@
    ],
    "unknown": [],
    "skipped": [
-    3,
     5
    ],
    "hisshi": [
@@ -3303,6 +3311,10 @@
     100
    ],
    "unique": [
+    {
+     "number": 3,
+     "move": "2d1c+"
+    },
     {
      "number": 4,
      "move": "S*3b"

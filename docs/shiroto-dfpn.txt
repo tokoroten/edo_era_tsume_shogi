@@ -1,7 +1,7 @@
 # dfpn scan: taisho/shiroto  (max_plies=63, max_nodes=50000000)
   1  MATE     proof=1  nodes=0         R*6a
   2  MATE     proof=3  nodes=0         5b4a+ 5a4a G*4b
-  3  SKIP (?=3)
+  3  MATE     proof=3  nodes=0         2d1c+ 3a3b 5a4b+
   4  MATE     proof=9  nodes=12        S*3b 3a2b 2d2c+ 2b1a 3b2a+ 1a2a 4c3b+ 2a1a 2c2b
   5  SKIP (?=1)
   6  MATE     proof=1  nodes=0         7c8b+

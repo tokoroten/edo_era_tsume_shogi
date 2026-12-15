@@ -106,7 +106,7 @@ checked by software validation.
 | Gyokuzu | 100 | 52 | 11 | 37 |
 | Seimyo | 100 | 52 | 11 | 37 |
 | Meijin | 100 | 95 | 2 | 3 |
-| Shiroto | 98 | 86 | 9 | 3 |
+| Shiroto | 99 | 87 | 9 | 3 |
 | Kanju | 39 | 28 | 2 | 9 |
 | Zuko / Muso | 100 + 100 | 200 (solution replay) | — | — |
 
@@ -137,8 +137,8 @@ edo_era_tsume_shogi/
 │   │   名人詰将棋百番, PID 935873; all 100 boards read, 0 `?`,
 │   │   95 mates proved — docs/meijin-dfpn.txt)
 │   └── shiroto/collection.json + drafts/001.json … (100, staging;
-│       素人詰将棋, PID 963746; 98 boards read (2 blocked by ink
-│       blots), 86 mates proved, 59 of them unique first move —
+│       素人詰将棋, PID 963746; 99 boards read (1 blocked by ink
+│       blot), 87 mates proved, 60 of them unique first move —
 │       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt)
 ├── schema/problem.schema.json    # JSON Schema (incl. intended_* fields)
 ├── tools/

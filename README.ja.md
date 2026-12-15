@@ -88,7 +88,7 @@
 | 玉図 | 100 | 52 | 11 | 37 |
 | 精妙 | 100 | 52 | 11 | 37 |
 | 名人 | 100 | 95 | 2 | 3 |
-| 素人 | 98 | 86 | 9 | 3 |
+| 素人 | 99 | 87 | 9 | 3 |
 | 貫珠 | 39 | 28 | 2 | 9 |
 | 図巧・無双 | 各100 | 各100（解答再生） | — | — |
 
@@ -116,8 +116,8 @@ edo_era_tsume_shogi/
 │   │   名人詰将棋百番・PID 935873。100圖すべて讀了で ? は0、
 │   │   詰み證明95圖。docs/meijin-dfpn.txt）
 │   └── shiroto/collection.json ＋ drafts/001.json …（100件・staging。
-│       素人詰将棋・PID 963746。98圖讀了（2圖は墨染みで不可）、
-│       詰み證明86圖・うち初手一意59圖。
+│       素人詰将棋・PID 963746。99圖讀了（1圖は墨染みで不可）、
+│       詰み證明87圖・うち初手一意60圖。
 │       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt）
 ├── schema/problem.schema.json    # 問題レコードのJSON Schema（intended_*含む）
 ├── tools/
