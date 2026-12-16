@@ -34,4 +34,5 @@
 | 43 | R0000026左 | 11 | ○ | P*8h 9g8h 5h7f 7e7f 7g7f 8g8f P*8g 8h8g 7f7e 8f8e 3h7d |
 | 44 | R0000027右 | 5 | ○ | 1g2h 3h4g 2h4h 4g3f 4h3g |
 | 46 | R0000028右 | 3 | ○ | 6b1b+ 3a1c 1b1c |
+| 48 | R0000029右 | 19 | ○ | 1c2d+ 2e2d 2b2d 3c2d G*3e 3d2c 3e2d 2c3b R*2b 3b2b S*2c 2b3a G*3b 4b3b 2c3b+ 3a3b G*2c 3b2a G*2b |
 | 49 | R0000029左 | 15 | ○ | G*7e 7f7e G*6d 7b6d 6a8c+ 7d8c G*7c 8c9b N*8d 9b8a 8e9c 8a7a 4b5c+ B*6b 7c7b |
