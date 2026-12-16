@@ -46,7 +46,7 @@
 | 27 | 5c | 四六金 | board-good（?=0） |
 | 28 | 5d | 二七角 | board-good（?=0） |
 | 29 | 5d | 五四飛成 | board-good（?=0） |
-| 30 | 5b | 三六金 | board-good（?=1） |
+| 30 | 5b | 三六金 | board-good（?=0） |
 | 31 | 5b | 三五角成 | board-good（?=0） |
 | 32 | 4e | 六五角成 | board-good（?=1） |
 | 33 | 6e | 五五金 | board-good（?=0） |

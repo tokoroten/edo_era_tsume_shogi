@@ -1,5 +1,5 @@
 # dfpn uniqueness: meiji/kanju
-# HISSHI=2  NO_MATE=9  SKIP_Q=8  multiple=8  unique=23
+# HISSHI=2  NO_MATE=9  SKIP_Q=7  multiple=8  unique=24
   1  multiple proof=9  distinct=4  B*3c B*7c R*5c R*5e
   2  unique   proof=3   G*3c
   3  SKIP (?=draft)
@@ -29,7 +29,7 @@
  27  NO_MATE 
  28  NO_MATE 
  29  unique   proof=17  4b4e+
- 30  SKIP (?=draft)
+ 30  unique   proof=25  6d6c
  31  multiple proof=5  distinct=3  6b4d+ 6b4d 6b7a+ 6b7a 6b7c+ 6b7c
  32  SKIP (?=draft)
  33  unique   proof=5   5d6d
