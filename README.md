@@ -72,7 +72,7 @@ checked by software validation.
 - *Shogi Kanju* (Kawamura Koshi, 1877): the main volume (PID:861191) has 50 board
   diagrams, drafted as `collections/meiji/kanju/drafts/001.json` … `050.json`.
   The solution volume (PID:861192) is numbered 壹番〜五十番 and matches the main
-  volume by number (`docs/kanju-transcription.md` §5). 12 `?` squares remain (41 of 50 boards have no `?`),
+  volume by number (`docs/kanju-transcription.md` §5). 11 `?` squares remain (42 of 50 boards have no `?`),
   intended-line USI rate is 0%, and all 50 drafts keep `needs_manual_review: true`.
   The first move is confirmed for **42 of 50** problems: `docs/kanju-first-moves.json` and `docs/kanju-procedure-readings.json`.
 - Two-track solutions: `solution_*` = verified canonical line (mate guarantee
@@ -107,7 +107,7 @@ checked by software validation.
 | Seimyo | 100 | 52 | 11 | 37 |
 | Meijin | 100 | 95 | 2 | 3 |
 | Shiroto | 99 | 87 | 9 | 3 |
-| Kanju | 41 | 30 | 2 | 9 |
+| Kanju | 42 | 31 | 2 | 9 |
 | Zuko / Muso | 100 + 100 | 200 (solution replay) | — | — |
 
 - Mate proofs and first-move uniqueness: `docs/mate-index.json` (generated from
