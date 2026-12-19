@@ -32,18 +32,16 @@ checked by software validation.
   identification is future work).
 - *Shogi Gyokuzu* (Kuwahara Kimimasa, 1836): `drafts/` holds 100 drafts
   (`collections/edo/gyokuzu/drafts/001.json` … `100.json`) against the
-  target 100 (`collection.json` `problem_count: 100`). Cho framework is
+  target 100 (`collection.json` `problem_count: 100`). The cho framework is
   fixed (upper 50 cho / lower 28 cho, 100 figures + 100 procedures → 100
   problems; see `docs/research.md` §1.5); individual `source.page` cho fill
   remains pending (`丁未確定` maintained; see
-  `docs/gyokuzu-transcription.md` §4, §7.5残件3). `?` squares remain
-  (no zero-`?` draft; e.g. 099 `?=29`, 100 `?=33`); sengo (sente/gote
-  orientation) first pass completed 2026-09-17 over all 100 drafts
-  (`notes` records per `docs/gyokuzu-transcription.md` §7.4–§7.5, SFEN-unchanged
-  principle with high-confidence-only updates, e.g. 098 `?=21→20`, 099
-  `?=29` unchanged, 100 `?=33` unchanged); intended-line USI rate
-  0% (`intended_solution_usi: null` 100/100) and canonical-line rate 0%
-  (`solution_usi: []` 100/100). Promotion to `problems/` is 0
+  `docs/gyokuzu-transcription.md` §4, §7.5残件3). All 100 boards are read
+  (0 `?` squares remain). The DF-PN scan gives 52 mate proofs, 11 hisshi
+  (quiet wins), 37 no-mate positions, and 38 unique first moves
+  (`docs/gyokuzu-dfpn.txt`, `docs/gyokuzu-unique-dfpn.txt`). Intended-line
+  USI rate is 0% (`intended_solution_usi: null` 100/100) and canonical-line
+  rate is 0% (`solution_usi: []` 100/100). Promotion to `problems/` is 0
   (`problems/` does not exist; `problems_transcribed: []`); drafts are
   staging and never counted as promoted. All 100 drafts keep
   `needs_manual_review: true`. Details: `docs/gyokuzu-transcription.md` §6–§7,
@@ -69,12 +67,32 @@ checked by software validation.
   file-then-rank; the reading is resolved by whether it checks) and
   the verified-prefix convention are documented in `docs/procedures.md` §3.6.
   The first move is confirmed for **72 of 100** problems (`docs/seimyo-first-moves.json`; status in `docs/first-move-status.md`).
+  The DF-PN scan gives 52 mate proofs, 11 hisshi, 37 no-mate positions, and
+  47 unique first moves (`docs/seimyo-dfpn.txt`, `docs/seimyo-unique-dfpn.txt`).
 - *Shogi Kanju* (Kawamura Koshi, 1877): the main volume (PID:861191) has 50 board
   diagrams, drafted as `collections/meiji/kanju/drafts/001.json` … `050.json`.
   The solution volume (PID:861192) is numbered 壹番〜五十番 and matches the main
   volume by number (`docs/kanju-transcription.md` §5). 10 `?` squares remain (43 of 50 boards have no `?`),
   intended-line USI rate is 0%, and all 50 drafts keep `needs_manual_review: true`.
   The first move is confirmed for **42 of 50** problems: `docs/kanju-first-moves.json` and `docs/kanju-procedure-readings.json`.
+  The DF-PN scan gives 32 mate proofs, 2 hisshi, 9 no-mate positions, 7 cases
+  skipped because of `?` squares, and 24 unique first moves
+  (`docs/kanju-dfpn.txt`, `docs/kanju-unique-dfpn.txt`).
+- *Meijin Tsume Shogi Hyakuban* (NDL PID:935873, 1912): `drafts/` holds 100
+  drafts (`collections/taisho/meijin/drafts/001.json` … `100.json`). All 100
+  boards are read (no `?` squares). The DF-PN scan gives 95 mate proofs,
+  2 hisshi, 3 no-mate positions, and 61 unique first moves
+  (`docs/meijin-dfpn.txt`, `docs/meijin-unique-dfpn.txt`). Intended-line and
+  canonical-line USI rates are 0%; promotion to `problems/` is 0; all 100
+  drafts keep `needs_manual_review: true`.
+- *Shiroto Tsume Shogi* (NDL PID:963746, 1922): `drafts/` holds 100 drafts
+  (`collections/taisho/shiroto/drafts/001.json` … `100.json`). 99 of 100
+  boards are read (1 square remains `?`, blocked by an ink blot). The DF-PN
+  scan gives 87 mate proofs, 9 hisshi, 3 no-mate positions, 1 case skipped
+  because of `?` squares, and 60 unique first moves
+  (`docs/shiroto-dfpn.txt`, `docs/shiroto-unique-dfpn.txt`). Intended-line
+  and canonical-line USI rates are 0%; promotion to `problems/` is 0; all 100
+  drafts keep `needs_manual_review: true`.
 - Two-track solutions: `solution_*` = verified canonical line (mate guarantee
   on that line); `intended_*` = historical transcription (原典翻刻, legality
   replay only, `null` USI while pending). E.g. zukou-020 keeps
@@ -92,30 +110,38 @@ checked by software validation.
   series. Until final edition identification, all records keep
   `needs_manual_review: true`.
 - All 200 promoted records (Zuko + Muso) carry `needs_manual_review: true`
-  until collated against national-government archive scans, and all 304
-  drafts (Gyokuzu 100 + Kinza 54 + Seimyo 100 + Kanju 50) likewise keep
-  `needs_manual_review: true`.
+  until collated against national-government archive scans, and all 504
+  drafts (Gyokuzu 100 + Kinza 54 + Seimyo 100 + Kanju 50 + Meijin 100 +
+  Shiroto 100) likewise keep `needs_manual_review: true`.
   Records are Stage-1 reference
   transcriptions (board facts + main lines only, no commentary); see
   `docs/provenance.md`, `docs/data-policy.md`, `docs/data-acquisition.md`.
 
-## Current verification status (2026-12-16)
+## Current verification status (DF-PN scan, 2026-12-16)
 
-| collection | boards | mate proofs | hisshi (quiet win) | no mate |
-|---|---:|---:|---:|---:|
-| Gyokuzu | 100 | 52 | 11 | 37 |
-| Seimyo | 100 | 52 | 11 | 37 |
-| Meijin | 100 | 95 | 2 | 3 |
-| Shiroto | 99 | 87 | 9 | 3 |
-| Kanju | 43 | 32 | 2 | 9 |
-| Zuko / Muso | 100 + 100 | 200 (solution replay) | — | — |
+| collection | boards complete (`?`=0) | `?` squares | mate proofs | hisshi (quiet win) | no mate | unique first move |
+|---|---:|---:|---:|---:|---:|---:|
+| Gyokuzu | 100 / 100 | 0 | 52 | 11 | 37 | 38 |
+| Seimyo | 100 / 100 | 0 | 52 | 11 | 37 | 47 |
+| Meijin | 100 / 100 | 0 | 95 | 2 | 3 | 61 |
+| Shiroto | 99 / 100 | 1 | 87 | 9 | 3 | 60 |
+| Kanju | 43 / 50 | 10 | 32 | 2 | 9 | 24 |
+| Kinza | 0 / 54 | 4,374 | 0 | — | — | — |
+| Zuko / Muso | 200 / 200 | 0 | 200 (solution replay) | — | — | — |
 
 - Mate proofs and first-move uniqueness: `docs/mate-index.json` (generated from
-  `docs/<collection>-dfpn.txt` / `-unique-dfpn.txt`).
+  `docs/<collection>-dfpn.txt` / `-unique-dfpn.txt`). "Unique first move" is
+  the DF-PN uniqueness result, not the printed-head confirmation
+  (Seimyo 72/100, Kanju 42/50).
 - 必死 (hisshi) = positions won by a quiet move, not by a checking tsume:
   `docs/hisshi.md`.
-- Every published mate line is replayed with the stdlib validator
-  (`tools/verify_pv.py`): 310/310.
+- Every published DF-PN mate line is replayed with the stdlib validator
+  (`tools/verify_pv.py`): 318/318. The 200 promoted Zuko/Muso lines are
+  checked by `tools/validate.py`.
+- Kinza has no board diagrams (a text collection of game records); its board
+  SFEN is the all-`?` placeholder (4,374 squares) until the text is decoded.
+- The web draft page exposes every draft's current diagram together with the
+  cited NDL scan images (`web/drafts.html`, `web/images/`).
 
 ## Repository layout
 
@@ -127,25 +153,32 @@ edo_era_tsume_shogi/
 ├── docs/            research.md, methodology.md, copyright.md,
 │                    provenance.md, validation.md,
 │                    data-policy.md, data-acquisition.md
-├── collections/edo/
-│   ├── zukou/collection.json + problems/001.json … (100)
-│   ├── musou/collection.json + problems/001.json … (100)
-│   ├── gyokuzu/collection.json + drafts/001.json … (100, staging; problems/ none)
-│   └── kinza/collection.json + drafts/001.json … (54, staging; problems/ none)
-├── collections/taisho/
-│   ├── meijin/collection.json + drafts/001.json … (100, staging;
-│   │   名人詰将棋百番, PID 935873; all 100 boards read, 0 `?`,
-│   │   95 mates proved — docs/meijin-dfpn.txt)
-│   └── shiroto/collection.json + drafts/001.json … (100, staging;
-│       素人詰将棋, PID 963746; 99 boards read (1 blocked by ink
-│       blot), 87 mates proved, 60 of them unique first move —
-│       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt)
+├── collections/
+│   ├── edo/
+│   │   ├── zukou/collection.json + problems/001.json … (100)
+│   │   ├── musou/collection.json + problems/001.json … (100)
+│   │   ├── gyokuzu/collection.json + drafts/001.json … (100, staging)
+│   │   ├── kinza/collection.json + drafts/001.json … (54, staging; no diagram)
+│   │   └── seimyo/collection.json + drafts/001.json … (100, staging) + procedures/
+│   ├── meiji/
+│   │   └── kanju/collection.json + drafts/001.json … (50, staging) + procedures/
+│   └── taisho/
+│       ├── meijin/collection.json + drafts/001.json … (100, staging;
+│       │   名人詰将棋百番, PID 935873; all 100 boards read, 0 `?`,
+│       │   95 mates proved — docs/meijin-dfpn.txt)
+│       └── shiroto/collection.json + drafts/001.json … (100, staging;
+│           素人詰将棋, PID 963746; 99 boards read (1 blocked by ink
+│           blot), 87 mates proved, 60 of them unique first move —
+│           docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt)
 ├── schema/problem.schema.json    # JSON Schema (incl. intended_* fields)
 ├── tools/
 │   ├── validate.py               # stdlib-only validator (schema/SFEN/solution/mate/draft checks)
 │   ├── build_web.py              # generate Pages KIF/JSON/viewer index from canonical USI/SFEN
-│   ├── build_drafts_page.py      # publish board drafts (--check for sync)
+│   ├── build_drafts_page.py      # publish board drafts + NDL scan images (--check for sync)
 │   ├── build_procedures_page.py  # publish procedure leaves + worksheets (--check for sync)
+│   ├── build_review_page.py      # publish the human-comparison guide (--check for sync)
+│   ├── dfpn_scan.py / dfpn_unique.py / verify_pv.py   # DF-PN scans + stdlib PV replay
+│   ├── build_solutions_doc.py / build_mate_index.py   # solution docs + mate-index.json
 │   ├── iiif_crop.py / iiif_grid.py / board_grid.py / find_columns.py / leaf_bands.py
   │   └── column_sheet.py      # proof sheet with numbered columns
 │   │                             # NDL IIIF cropping, coordinate grid, board ink map, column detection

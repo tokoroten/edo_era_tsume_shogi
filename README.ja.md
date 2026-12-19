@@ -29,11 +29,9 @@
   （`collection.json` `problem_count: 100`）に到達。丁付けの枠は確定
   （上巻50丁・下巻28丁、図面100図＋手順100題→100問題。`docs/research.md`
   §1.5）。個別の `source.page` への丁・面充填は未了（全件 `丁未確定` を維持。
-  `docs/gyokuzu-transcription.md` §4・§7.5残件3）。`?` 残存
-  （`?` ゼロなし。例：099は `?=29`、100は `?=33`）。先後判定の全件一巡は
-  2026-09-17に完了（全100件の `notes` に記録。`docs/gyokuzu-transcription.md`
-  §7.4〜§7.5のSFEN不変原則・高確信度のみ更新。例：098は `?=21→20`、
-  099は `?=29` 維持、100は `?=33` 維持）。原典翻刻のUSI化率0%
+  `docs/gyokuzu-transcription.md` §4・§7.5残件3）。盤面100題すべて讀了
+  （`?` なし）。DF-PN 走査は詰み證明52・必死11・詰み無し37・初手一意38
+  （`docs/gyokuzu-dfpn.txt`、`docs/gyokuzu-unique-dfpn.txt`）。原典翻刻のUSI化率0%
   （`intended_solution_usi: null` が100/100件）、正規手順の確定率0%
   （`solution_usi: []` が100/100件）。本番昇格は0件（`problems/` 不存在、
   `problems_transcribed: []`）。draftは staging であり昇格件数に含めない。
@@ -55,12 +53,26 @@
   盤面図を持たない手順100題で、全25コマの題簽対応を確定済み（`docs/procedures.md` §1.1）。
   `?` 残は合計0升（100題中100題は `?` なし）、原典翻刻のUSI化率0%、100件すべて `needs_manual_review: true`。
   転記の記法（行き先の小字は段→筋が大半、題により筋→段で、王手の成立で決める）と検証済み接頭辞は `docs/procedures.md` §3.6。
-  詰手の初手は **72題** を原典切出と盤面の突合で確定（残り35題は盤面のみ採用）（`docs/seimyo-first-moves.json`、一覧は `docs/first-move-status.md`）。
+  詰手の初手は **72題** を原典切出と盤面の突合で確定（残り28題は初手未決）（`docs/seimyo-first-moves.json`、一覧は `docs/first-move-status.md`）。
+  DF-PN 走査は詰み證明52・必死11・詰み無し37・初手一意47（`docs/seimyo-dfpn.txt`、`docs/seimyo-unique-dfpn.txt`）。
 - 『将棋貫珠』（河村古僊、1877年）：本編（PID:861191）の盤面図50題を
   `collections/meiji/kanju/drafts/001.json`〜`050.json` に draft 化。詰手（PID:861192）は
   壹番〜五十番の番号付き文字譜で、本編と番号一致で対応（`docs/kanju-transcription.md` §5）。
   `?` 残は合計10升（50題中43題は `?` なし）、USI化率0%、50件すべて `needs_manual_review: true`。
   詰手の初手は **42題**（42題は盤面検証、読みのみ0題、8題は初手未決）を確定（`docs/kanju-first-moves.json` / `docs/kanju-procedure-readings.json`）。
+  DF-PN 走査は詰み證明32・必死2・詰み無し9・`?` による走査除外7・初手一意24
+  （`docs/kanju-dfpn.txt`、`docs/kanju-unique-dfpn.txt`）。
+- 『名人詰将棋百番』（NDL PID:935873、1912年）：`drafts/` に100件
+  （`collections/taisho/meijin/drafts/001.json`〜`100.json`）。盤面100題すべて讀了
+  （`?` なし）。DF-PN 走査は詰み證明95・必死2・詰み無し3・初手一意61
+  （`docs/meijin-dfpn.txt`、`docs/meijin-unique-dfpn.txt`）。原典翻刻・正規手順の
+  USI化率は0%、本番昇格0件、100件すべて `needs_manual_review: true`。
+- 『素人詰将棋』（NDL PID:963746、1922年）：`drafts/` に100件
+  （`collections/taisho/shiroto/drafts/001.json`〜`100.json`）。盤面99題讀了
+  （1升は墨染みで `?` 殘り）。DF-PN 走査は詰み證明87・必死9・詰み無し3・
+  `?` による走査除外1・初手一意60（`docs/shiroto-dfpn.txt`、
+  `docs/shiroto-unique-dfpn.txt`）。原典翻刻・正規手順のUSI化率は0%、
+  本番昇格0件、100件すべて `needs_manual_review: true`。
 - 二本立て：`solution_*`＝検証解（その一手順に詰み保証）、
   `intended_*`＝想定解法・原典翻刻（合法再現のみ、`null` は翻刻途中を示す
   正規の状態。例：zukou-020 は `intended_solution_source` にNDL PID・
@@ -75,26 +87,29 @@
   `edition_note` に記録。層A＝文政4年（1821）跋・北林堂、層B＝明治・
   吉川半七文王囲再版系。確定版特定までは全件 `needs_manual_review` を維持。
 - 本番昇格済み全200件（図巧＋無双）が `needs_manual_review: true`
-  （国営アーカイブ画像との照合待ち）であり、draft全304件
-  （玉図100＋絹篩54＋精妙100＋貫珠50）も同様に `needs_manual_review: true` を維持。
+  （国営アーカイブ画像との照合待ち）であり、draft全504件
+  （玉図100＋絹篩54＋精妙100＋貫珠50＋名人100＋素人100）も同様に `needs_manual_review: true` を維持。
   現レコードは第一段階の参考転記（盤面の事実＋本手順のみ、解説なし）です。
   `docs/provenance.md`、`docs/data-policy.md`、
   `docs/data-acquisition.md` 参照。
 
-## 現在の検証状況（2026-12-16）
+## 現在の検証状況（DF-PN 走査、2026-12-16）
 
-| 書 | 盤面 | 詰み證明 | 必死（靜かな手で勝つ） | 詰み無し |
-|---|---:|---:|---:|---:|
-| 玉図 | 100 | 52 | 11 | 37 |
-| 精妙 | 100 | 52 | 11 | 37 |
-| 名人 | 100 | 95 | 2 | 3 |
-| 素人 | 99 | 87 | 9 | 3 |
-| 貫珠 | 43 | 32 | 2 | 9 |
-| 図巧・無双 | 各100 | 各100（解答再生） | — | — |
+| 書 | 盤面完成（`?`=0） | `?` | 詰み證明 | 必死（靜かな手で勝つ） | 詰み無し | 初手一意 |
+|---|---:|---:|---:|---:|---:|---:|
+| 玉図 | 100 / 100 | 0 | 52 | 11 | 37 | 38 |
+| 精妙 | 100 / 100 | 0 | 52 | 11 | 37 | 47 |
+| 名人 | 100 / 100 | 0 | 95 | 2 | 3 | 61 |
+| 素人 | 99 / 100 | 1 | 87 | 9 | 3 | 60 |
+| 貫珠 | 43 / 50 | 10 | 32 | 2 | 9 | 24 |
+| 絹篩 | 0 / 54 | 4,374 | 0 | — | — | — |
+| 図巧・無双 | 各100 | 0 | 各100（解答再生） | — | — | — |
 
-- 詰み證明と初手一意は `docs/mate-index.json`（`docs/<coll>-dfpn.txt` から生成）。
+- 詰み證明と初手一意は `docs/mate-index.json`（`docs/<collection>-dfpn.txt` / `-unique-dfpn.txt` から生成）。「初手一意」は DF-PN の一意性走査の結果で、印字初手の確認数（精妙 72/100・貫珠 42/50）とは別。
 - 必死は `docs/hisshi.md`。詰将棋ではなく、王手でない手で勝つ圖。
-- 公開した詰み手順はすべて stdlib で再生檢證（`tools/verify_pv.py`、310/310）。
+- 公開した DF-PN 詰み手順はすべて stdlib で再生檢證（`tools/verify_pv.py`、318/318）。図巧・無双の正本200手順は `tools/validate.py` で検査。
+- 絹篩は盤面圖がなく手合割の棋譜（文字譜）のため、盤面SFENは全升 `?` のプレースホルダ（4,374升）。
+- Web の解読募集ページ（`web/drafts.html`）では全 draft の現転記盤面と引用 NDL スキャン画像を併記。
 
 ## リポジトリ構成
 
@@ -106,25 +121,32 @@ edo_era_tsume_shogi/
 ├── docs/            research.md, methodology.md, copyright.md,
 │                    provenance.md, validation.md,
 │                    data-policy.md, data-acquisition.md
-├── collections/edo/
-│   ├── zukou/collection.json ＋ problems/001.json …（100問）
-│   ├── musou/collection.json ＋ problems/001.json …（100問）
-│   ├── gyokuzu/collection.json ＋ drafts/001.json …（100件・staging。problemsなし）
-│   └── kinza/collection.json ＋ drafts/001.json …（54件・staging。problemsなし）
-├── collections/taisho/
-│   ├── meijin/collection.json ＋ drafts/001.json …（100件・staging。
-│   │   名人詰将棋百番・PID 935873。100圖すべて讀了で ? は0、
-│   │   詰み證明95圖。docs/meijin-dfpn.txt）
-│   └── shiroto/collection.json ＋ drafts/001.json …（100件・staging。
-│       素人詰将棋・PID 963746。99圖讀了（1圖は墨染みで不可）、
-│       詰み證明87圖・うち初手一意60圖。
-│       docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt）
+├── collections/
+│   ├── edo/
+│   │   ├── zukou/collection.json ＋ problems/001.json …（100問）
+│   │   ├── musou/collection.json ＋ problems/001.json …（100問）
+│   │   ├── gyokuzu/collection.json ＋ drafts/001.json …（100件・staging）
+│   │   ├── kinza/collection.json ＋ drafts/001.json …（54件・staging・図面なし）
+│   │   └── seimyo/collection.json ＋ drafts/001.json …（100件・staging）＋ procedures/
+│   ├── meiji/
+│   │   └── kanju/collection.json ＋ drafts/001.json …（50件・staging）＋ procedures/
+│   └── taisho/
+│       ├── meijin/collection.json ＋ drafts/001.json …（100件・staging。
+│       │   名人詰将棋百番・PID 935873。100圖すべて讀了で ? は0、
+│       │   詰み證明95圖。docs/meijin-dfpn.txt）
+│       └── shiroto/collection.json ＋ drafts/001.json …（100件・staging。
+│           素人詰将棋・PID 963746。99圖讀了（1圖は墨染みで不可）、
+│           詰み證明87圖・うち初手一意60圖。
+│           docs/shiroto-dfpn.txt, docs/shiroto-unique-dfpn.txt）
 ├── schema/problem.schema.json    # 問題レコードのJSON Schema（intended_*含む）
 ├── tools/
 │   ├── validate.py               # 検証器（スキーマ/SFEN/解答/詰み/draft・詰手の構造）
 │   ├── build_web.py              # 正本USI/SFENからPages配布用KIF/JSON/一覧を生成
-│   ├── build_drafts_page.py      # 盤面draftの公開ページ（--checkで同期検査）
+│   ├── build_drafts_page.py      # 盤面draft＋NDLスキャン画像の公開ページ（--checkで同期検査）
 │   ├── build_procedures_page.py  # 詰手の公開ページ＋ワークシート（--checkで同期検査）
+│   ├── build_review_page.py      # 要人手比較ガイドの公開ページ（--checkで同期検査）
+│   ├── dfpn_scan.py / dfpn_unique.py / verify_pv.py   # DF-PN走査とstdlib詰手再生
+│   ├── build_solutions_doc.py / build_mate_index.py   # 手順表とmate-index.jsonの生成
 │   ├── iiif_crop.py / iiif_grid.py / board_grid.py / find_columns.py / leaf_bands.py
 │   └── column_sheet.py          # 列番号と%を描いた校正紙を出力
 │   │                             # NDL IIIFの切出・座標グリッド・盤面インク格子・列検出

@@ -586,6 +586,11 @@ class TestWebPages(unittest.TestCase):
         self.assertEqual(len(ids), expected)
         self.assertEqual(len(set(ids)), expected, "duplicate draft card ids")
         self.assertEqual(s.count("issues/new"), expected)
+        cards = s.split('<div class="card" id="')[1:]
+        no_board = [c.split('"')[0] for c in cards if 'class="board"' not in c]
+        self.assertEqual(no_board, [], "draft cards without current board")
+        no_img = [c.split('"')[0] for c in cards if "<img" not in c]
+        self.assertEqual(no_img, [], "draft cards without scan image")
 
 
 class TestKanjuLedger(unittest.TestCase):

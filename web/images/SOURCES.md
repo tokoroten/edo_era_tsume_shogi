@@ -302,107 +302,107 @@ Transcription data: CC0-1.0. Viewer code: MIT.
 - 861217_R0000026.jpg: seimyo-097, seimyo-098, seimyo-099, seimyo-100
 - 861217_R0000027.jpg: （引用元draft不明）
 - 861217_R0000028.jpg: （引用元draft不明）
-- 935873_R0000005.jpg: （引用元draft不明）
-- 935873_R0000006.jpg: （引用元draft不明）
-- 935873_R0000007.jpg: （引用元draft不明）
-- 935873_R0000008.jpg: （引用元draft不明）
-- 935873_R0000009.jpg: （引用元draft不明）
-- 935873_R0000010.jpg: （引用元draft不明）
-- 935873_R0000011.jpg: （引用元draft不明）
-- 935873_R0000012.jpg: （引用元draft不明）
-- 935873_R0000013.jpg: （引用元draft不明）
-- 935873_R0000014.jpg: （引用元draft不明）
-- 935873_R0000015.jpg: （引用元draft不明）
-- 935873_R0000016.jpg: （引用元draft不明）
-- 935873_R0000017.jpg: （引用元draft不明）
-- 935873_R0000018.jpg: （引用元draft不明）
-- 935873_R0000019.jpg: （引用元draft不明）
-- 935873_R0000020.jpg: （引用元draft不明）
-- 935873_R0000021.jpg: （引用元draft不明）
-- 935873_R0000022.jpg: （引用元draft不明）
-- 935873_R0000023.jpg: （引用元draft不明）
-- 935873_R0000024.jpg: （引用元draft不明）
-- 935873_R0000025.jpg: （引用元draft不明）
-- 935873_R0000026.jpg: （引用元draft不明）
-- 935873_R0000027.jpg: （引用元draft不明）
-- 935873_R0000028.jpg: （引用元draft不明）
-- 935873_R0000029.jpg: （引用元draft不明）
-- 935873_R0000030.jpg: （引用元draft不明）
-- 935873_R0000031.jpg: （引用元draft不明）
-- 935873_R0000032.jpg: （引用元draft不明）
-- 935873_R0000033.jpg: （引用元draft不明）
-- 935873_R0000034.jpg: （引用元draft不明）
-- 935873_R0000035.jpg: （引用元draft不明）
-- 935873_R0000036.jpg: （引用元draft不明）
-- 935873_R0000037.jpg: （引用元draft不明）
-- 935873_R0000038.jpg: （引用元draft不明）
-- 935873_R0000039.jpg: （引用元draft不明）
-- 935873_R0000040.jpg: （引用元draft不明）
-- 935873_R0000041.jpg: （引用元draft不明）
-- 935873_R0000042.jpg: （引用元draft不明）
-- 935873_R0000043.jpg: （引用元draft不明）
-- 935873_R0000044.jpg: （引用元draft不明）
-- 935873_R0000045.jpg: （引用元draft不明）
-- 935873_R0000046.jpg: （引用元draft不明）
-- 935873_R0000047.jpg: （引用元draft不明）
-- 935873_R0000048.jpg: （引用元draft不明）
-- 935873_R0000049.jpg: （引用元draft不明）
-- 935873_R0000050.jpg: （引用元draft不明）
-- 935873_R0000051.jpg: （引用元draft不明）
-- 935873_R0000052.jpg: （引用元draft不明）
-- 935873_R0000053.jpg: （引用元draft不明）
-- 935873_R0000054.jpg: （引用元draft不明）
-- 935873_R0000055.jpg: （引用元draft不明）
-- 963746_R0000007.jpg: （引用元draft不明）
-- 963746_R0000008.jpg: （引用元draft不明）
-- 963746_R0000009.jpg: （引用元draft不明）
-- 963746_R0000010.jpg: （引用元draft不明）
-- 963746_R0000011.jpg: （引用元draft不明）
-- 963746_R0000012.jpg: （引用元draft不明）
-- 963746_R0000013.jpg: （引用元draft不明）
-- 963746_R0000014.jpg: （引用元draft不明）
-- 963746_R0000015.jpg: （引用元draft不明）
-- 963746_R0000016.jpg: （引用元draft不明）
-- 963746_R0000017.jpg: （引用元draft不明）
-- 963746_R0000018.jpg: （引用元draft不明）
-- 963746_R0000019.jpg: （引用元draft不明）
-- 963746_R0000020.jpg: （引用元draft不明）
-- 963746_R0000021.jpg: （引用元draft不明）
-- 963746_R0000022.jpg: （引用元draft不明）
-- 963746_R0000023.jpg: （引用元draft不明）
-- 963746_R0000024.jpg: （引用元draft不明）
-- 963746_R0000025.jpg: （引用元draft不明）
-- 963746_R0000026.jpg: （引用元draft不明）
-- 963746_R0000027.jpg: （引用元draft不明）
-- 963746_R0000028.jpg: （引用元draft不明）
-- 963746_R0000029.jpg: （引用元draft不明）
-- 963746_R0000030.jpg: （引用元draft不明）
-- 963746_R0000031.jpg: （引用元draft不明）
-- 963746_R0000032.jpg: （引用元draft不明）
-- 963746_R0000033.jpg: （引用元draft不明）
-- 963746_R0000034.jpg: （引用元draft不明）
-- 963746_R0000035.jpg: （引用元draft不明）
-- 963746_R0000036.jpg: （引用元draft不明）
-- 963746_R0000037.jpg: （引用元draft不明）
-- 963746_R0000038.jpg: （引用元draft不明）
-- 963746_R0000039.jpg: （引用元draft不明）
-- 963746_R0000040.jpg: （引用元draft不明）
-- 963746_R0000041.jpg: （引用元draft不明）
-- 963746_R0000042.jpg: （引用元draft不明）
-- 963746_R0000043.jpg: （引用元draft不明）
-- 963746_R0000044.jpg: （引用元draft不明）
-- 963746_R0000045.jpg: （引用元draft不明）
-- 963746_R0000046.jpg: （引用元draft不明）
-- 963746_R0000047.jpg: （引用元draft不明）
-- 963746_R0000048.jpg: （引用元draft不明）
-- 963746_R0000049.jpg: （引用元draft不明）
-- 963746_R0000050.jpg: （引用元draft不明）
-- 963746_R0000051.jpg: （引用元draft不明）
-- 963746_R0000052.jpg: （引用元draft不明）
-- 963746_R0000053.jpg: （引用元draft不明）
-- 963746_R0000054.jpg: （引用元draft不明）
-- 963746_R0000055.jpg: （引用元draft不明）
-- 963746_R0000056.jpg: （引用元draft不明）
+- 935873_R0000005.jpg: meijin-001
+- 935873_R0000006.jpg: meijin-002, meijin-003
+- 935873_R0000007.jpg: meijin-004, meijin-005
+- 935873_R0000008.jpg: meijin-006, meijin-007
+- 935873_R0000009.jpg: meijin-008, meijin-009
+- 935873_R0000010.jpg: meijin-010, meijin-011
+- 935873_R0000011.jpg: meijin-012, meijin-013
+- 935873_R0000012.jpg: meijin-014, meijin-015
+- 935873_R0000013.jpg: meijin-016, meijin-017
+- 935873_R0000014.jpg: meijin-018, meijin-019
+- 935873_R0000015.jpg: meijin-020, meijin-021
+- 935873_R0000016.jpg: meijin-022, meijin-023
+- 935873_R0000017.jpg: meijin-024, meijin-025
+- 935873_R0000018.jpg: meijin-026, meijin-027
+- 935873_R0000019.jpg: meijin-028, meijin-029
+- 935873_R0000020.jpg: meijin-030, meijin-031
+- 935873_R0000021.jpg: meijin-032, meijin-033
+- 935873_R0000022.jpg: meijin-034, meijin-035
+- 935873_R0000023.jpg: meijin-036, meijin-037
+- 935873_R0000024.jpg: meijin-038, meijin-039
+- 935873_R0000025.jpg: meijin-040, meijin-041
+- 935873_R0000026.jpg: meijin-042, meijin-043
+- 935873_R0000027.jpg: meijin-044, meijin-045
+- 935873_R0000028.jpg: meijin-046, meijin-047
+- 935873_R0000029.jpg: meijin-048, meijin-049
+- 935873_R0000030.jpg: meijin-050, meijin-051
+- 935873_R0000031.jpg: meijin-052, meijin-053
+- 935873_R0000032.jpg: meijin-054, meijin-055
+- 935873_R0000033.jpg: meijin-056, meijin-057
+- 935873_R0000034.jpg: meijin-058, meijin-059
+- 935873_R0000035.jpg: meijin-060, meijin-061
+- 935873_R0000036.jpg: meijin-062, meijin-063
+- 935873_R0000037.jpg: meijin-064, meijin-065
+- 935873_R0000038.jpg: meijin-066, meijin-067
+- 935873_R0000039.jpg: meijin-068, meijin-069
+- 935873_R0000040.jpg: meijin-070, meijin-071
+- 935873_R0000041.jpg: meijin-072, meijin-073
+- 935873_R0000042.jpg: meijin-074, meijin-075
+- 935873_R0000043.jpg: meijin-076, meijin-077
+- 935873_R0000044.jpg: meijin-078, meijin-079
+- 935873_R0000045.jpg: meijin-080, meijin-081
+- 935873_R0000046.jpg: meijin-082, meijin-083
+- 935873_R0000047.jpg: meijin-084, meijin-085
+- 935873_R0000048.jpg: meijin-086, meijin-087
+- 935873_R0000049.jpg: meijin-088, meijin-089
+- 935873_R0000050.jpg: meijin-090, meijin-091
+- 935873_R0000051.jpg: meijin-092, meijin-093
+- 935873_R0000052.jpg: meijin-094, meijin-095
+- 935873_R0000053.jpg: meijin-096, meijin-097
+- 935873_R0000054.jpg: meijin-098, meijin-099
+- 935873_R0000055.jpg: meijin-100
+- 963746_R0000007.jpg: shiroto-001, shiroto-002
+- 963746_R0000008.jpg: shiroto-003, shiroto-004
+- 963746_R0000009.jpg: shiroto-005, shiroto-006
+- 963746_R0000010.jpg: shiroto-007, shiroto-008
+- 963746_R0000011.jpg: shiroto-009, shiroto-010
+- 963746_R0000012.jpg: shiroto-011, shiroto-012
+- 963746_R0000013.jpg: shiroto-013, shiroto-014
+- 963746_R0000014.jpg: shiroto-015, shiroto-016
+- 963746_R0000015.jpg: shiroto-017, shiroto-018
+- 963746_R0000016.jpg: shiroto-019, shiroto-020
+- 963746_R0000017.jpg: shiroto-021, shiroto-022
+- 963746_R0000018.jpg: shiroto-023, shiroto-024
+- 963746_R0000019.jpg: shiroto-025, shiroto-026
+- 963746_R0000020.jpg: shiroto-027, shiroto-028
+- 963746_R0000021.jpg: shiroto-029, shiroto-030
+- 963746_R0000022.jpg: shiroto-031, shiroto-032
+- 963746_R0000023.jpg: shiroto-033, shiroto-034
+- 963746_R0000024.jpg: shiroto-035, shiroto-036
+- 963746_R0000025.jpg: shiroto-037, shiroto-038
+- 963746_R0000026.jpg: shiroto-039, shiroto-040
+- 963746_R0000027.jpg: shiroto-041, shiroto-042
+- 963746_R0000028.jpg: shiroto-043, shiroto-044
+- 963746_R0000029.jpg: shiroto-045, shiroto-046
+- 963746_R0000030.jpg: shiroto-047, shiroto-048
+- 963746_R0000031.jpg: shiroto-049, shiroto-050
+- 963746_R0000032.jpg: shiroto-051, shiroto-052
+- 963746_R0000033.jpg: shiroto-053, shiroto-054
+- 963746_R0000034.jpg: shiroto-055, shiroto-056
+- 963746_R0000035.jpg: shiroto-057, shiroto-058
+- 963746_R0000036.jpg: shiroto-059, shiroto-060
+- 963746_R0000037.jpg: shiroto-061, shiroto-062
+- 963746_R0000038.jpg: shiroto-063, shiroto-064
+- 963746_R0000039.jpg: shiroto-065, shiroto-066
+- 963746_R0000040.jpg: shiroto-067, shiroto-068
+- 963746_R0000041.jpg: shiroto-069, shiroto-070
+- 963746_R0000042.jpg: shiroto-071, shiroto-072
+- 963746_R0000043.jpg: shiroto-073, shiroto-074
+- 963746_R0000044.jpg: shiroto-075, shiroto-076
+- 963746_R0000045.jpg: shiroto-077, shiroto-078
+- 963746_R0000046.jpg: shiroto-079, shiroto-080
+- 963746_R0000047.jpg: shiroto-081, shiroto-082
+- 963746_R0000048.jpg: shiroto-083, shiroto-084
+- 963746_R0000049.jpg: shiroto-085, shiroto-086
+- 963746_R0000050.jpg: shiroto-087, shiroto-088
+- 963746_R0000051.jpg: shiroto-089, shiroto-090
+- 963746_R0000052.jpg: shiroto-091, shiroto-092
+- 963746_R0000053.jpg: shiroto-093, shiroto-094
+- 963746_R0000054.jpg: shiroto-095, shiroto-096
+- 963746_R0000055.jpg: shiroto-097, shiroto-098
+- 963746_R0000056.jpg: shiroto-099, shiroto-100
 
 ## 公開済みだが現在どのdraftからも引用されていない画像
 
@@ -459,104 +459,3 @@ Transcription data: CC0-1.0. Viewer code: MIT.
 - 861217_R0000001.jpg
 - 861217_R0000027.jpg
 - 861217_R0000028.jpg
-- 935873_R0000005.jpg
-- 935873_R0000006.jpg
-- 935873_R0000007.jpg
-- 935873_R0000008.jpg
-- 935873_R0000009.jpg
-- 935873_R0000010.jpg
-- 935873_R0000011.jpg
-- 935873_R0000012.jpg
-- 935873_R0000013.jpg
-- 935873_R0000014.jpg
-- 935873_R0000015.jpg
-- 935873_R0000016.jpg
-- 935873_R0000017.jpg
-- 935873_R0000018.jpg
-- 935873_R0000019.jpg
-- 935873_R0000020.jpg
-- 935873_R0000021.jpg
-- 935873_R0000022.jpg
-- 935873_R0000023.jpg
-- 935873_R0000024.jpg
-- 935873_R0000025.jpg
-- 935873_R0000026.jpg
-- 935873_R0000027.jpg
-- 935873_R0000028.jpg
-- 935873_R0000029.jpg
-- 935873_R0000030.jpg
-- 935873_R0000031.jpg
-- 935873_R0000032.jpg
-- 935873_R0000033.jpg
-- 935873_R0000034.jpg
-- 935873_R0000035.jpg
-- 935873_R0000036.jpg
-- 935873_R0000037.jpg
-- 935873_R0000038.jpg
-- 935873_R0000039.jpg
-- 935873_R0000040.jpg
-- 935873_R0000041.jpg
-- 935873_R0000042.jpg
-- 935873_R0000043.jpg
-- 935873_R0000044.jpg
-- 935873_R0000045.jpg
-- 935873_R0000046.jpg
-- 935873_R0000047.jpg
-- 935873_R0000048.jpg
-- 935873_R0000049.jpg
-- 935873_R0000050.jpg
-- 935873_R0000051.jpg
-- 935873_R0000052.jpg
-- 935873_R0000053.jpg
-- 935873_R0000054.jpg
-- 935873_R0000055.jpg
-- 963746_R0000007.jpg
-- 963746_R0000008.jpg
-- 963746_R0000009.jpg
-- 963746_R0000010.jpg
-- 963746_R0000011.jpg
-- 963746_R0000012.jpg
-- 963746_R0000013.jpg
-- 963746_R0000014.jpg
-- 963746_R0000015.jpg
-- 963746_R0000016.jpg
-- 963746_R0000017.jpg
-- 963746_R0000018.jpg
-- 963746_R0000019.jpg
-- 963746_R0000020.jpg
-- 963746_R0000021.jpg
-- 963746_R0000022.jpg
-- 963746_R0000023.jpg
-- 963746_R0000024.jpg
-- 963746_R0000025.jpg
-- 963746_R0000026.jpg
-- 963746_R0000027.jpg
-- 963746_R0000028.jpg
-- 963746_R0000029.jpg
-- 963746_R0000030.jpg
-- 963746_R0000031.jpg
-- 963746_R0000032.jpg
-- 963746_R0000033.jpg
-- 963746_R0000034.jpg
-- 963746_R0000035.jpg
-- 963746_R0000036.jpg
-- 963746_R0000037.jpg
-- 963746_R0000038.jpg
-- 963746_R0000039.jpg
-- 963746_R0000040.jpg
-- 963746_R0000041.jpg
-- 963746_R0000042.jpg
-- 963746_R0000043.jpg
-- 963746_R0000044.jpg
-- 963746_R0000045.jpg
-- 963746_R0000046.jpg
-- 963746_R0000047.jpg
-- 963746_R0000048.jpg
-- 963746_R0000049.jpg
-- 963746_R0000050.jpg
-- 963746_R0000051.jpg
-- 963746_R0000052.jpg
-- 963746_R0000053.jpg
-- 963746_R0000054.jpg
-- 963746_R0000055.jpg
-- 963746_R0000056.jpg

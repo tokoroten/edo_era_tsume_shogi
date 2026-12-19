@@ -33,6 +33,16 @@
   .license { border: 1px solid #ccc; border-radius: 8px; padding: .8em 1em;
              background: #f9f9f9; }
   .license ul { margin: .4em 0; padding-left: 1.4em; }
+  nav.pages { display: flex; gap: .5em; flex-wrap: wrap; margin: .8em 0; }
+  nav.pages a { display:inline-block; border:1px solid #999; border-radius:6px;
+                padding:.45em .7em; background:#fff; text-decoration:none; }
+  .scroll { overflow-x: auto; }
+  table.stats { border-collapse: collapse; width:100%; font-size:.9em; }
+  table.stats th, table.stats td { border:1px solid #bbb; padding:.35em .45em;
+                                   text-align:right; white-space:nowrap; }
+  table.stats th:nth-child(1), table.stats td:nth-child(1),
+  table.stats th:nth-child(2), table.stats td:nth-child(2) { text-align:left; white-space:normal; }
+  table.stats th:last-child, table.stats td:last-child { text-align:left; }
   /* スマホ向け */
   @media (max-width: 600px) {
     body { margin: .5em auto; line-height: 1.8; }
@@ -53,35 +63,71 @@
 <div class="warn">⚠ 全レコードは原典画像との照合待ち（needs_manual_review）です。
 各作品集ページの警告表示を確認のうえご利用ください。</div>
 
-<h2>作品集一覧</h2>
+<nav class="pages" aria-label="主要ページ">
+  <a href="drafts.html">解読募集中の図面（draft 504件）</a>
+  <a href="procedures.html">詰手（手順）翻刻</a>
+  <a href="review.html">要人手比較の問題</a>
+  <a href="#roadmap">draftの検証状況</a>
+</nav>
+<p class="meta">正本200問（図巧・無双）のビューア、draft 504件の現転記盤面とNDL原典スキャン、
+詰手翻刻、solver未完走の比較ガイドを公開しています。検証値は特記なければ 2026-12-16 時点の DF-PN 走査によります。</p>
+
+<h2>作品集一覧（正本・公開中）</h2>
 <div id="list">読み込み中…</div>
 
-<h2>次期収録予定（ロードマップ）</h2>
-<p class="meta">公開準備中の作品集です。転記作業中（draft staging）のため盤面・解答データは未公開で、
-深リンク・ID検索の対象外です。書誌情報は国立国会図書館（NDL）書誌情報のみに基づきます。</p>
-<div class="card" id="roadmap-gyokuzu">
-  <h2>将棋玉図（準備中）</h2>
-  <p class="meta">著者: 桑原君仲 ／ 天保7年（1836年）</p>
-  <p><span class="badge">準備中</span><span class="badge">全100問</span><span class="badge">本番公開 0 / 100問</span><span class="badge">転記中</span><span class="badge">要原典照合</span></p>
-  <p class="meta">NDL書誌: NDLBibID 000000493916 ／ 請求記号 209-462 ／ 上巻50丁・下巻28丁（下巻書名「将棋玉図詰手」）<br>
-  <a href="https://ndlsearch.ndl.go.jp/books/R100000002-I000000493916">国立国会図書館サーチ（書誌）</a> ／
-  <a href="https://dl.ndl.go.jp/search/searchResult?identifierItem=BIBID&amp;identifier=000000493916">国立国会図書館デジタルコレクション（書誌ID検索）</a></p>
-  <p class="meta">進捗: draft 100件 staging・本番昇格 0件。原典翻刻・正規手順の確定はこれから（転記中）。
-  確定版特定・原典照合未了のため全件 needs_manual_review 前提。公開後は作品集一覧・深リンクに追加予定。</p>
-  <p><a href="drafts.html#gyokuzu">解読募集中の図面（玉図・現転記＋NDLリンク）を開く →</a></p>
-  <p><a href="procedures.html">詰手（手順）翻刻の募集を開く →</a></p>
+<h2 id="roadmap">draft・進行中（解読募集中）</h2>
+<p class="meta">正本昇格前の draft です。現在の転記盤面と原典スキャン画像は
+<a href="drafts.html">解読募集中の図面</a>、詰手は<a href="procedures.html">詰手（手順）翻刻</a>で見られます。
+全件 <code>needs_manual_review</code> 前提で、深リンク・ID検索の対象外です。
+数値は <a href="https://github.com/tokoroten/edo_era_tsume_shogi/blob/main/docs/mate-index.json">docs/mate-index.json</a>（2026-12-16 時点の DF-PN 走査）に基づきます。</p>
+<div class="scroll">
+<table class="stats">
+<thead>
+<tr>
+  <th>作品</th><th>著者・刊年</th><th>draft</th><th>? 残</th><th>盤面完成</th><th>詰み證明</th><th>必死</th><th>詰み無し</th><th>初手一意</th><th>ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr id="roadmap-gyokuzu">
+  <td><strong>将棋玉図</strong><br><span class="meta">NDL PID:861197/861198</span></td>
+  <td>桑原君仲<br>1836年</td>
+  <td>100</td><td>0</td><td>100 / 100</td><td>52</td><td>11</td><td>37</td><td>38</td>
+  <td><a href="drafts.html#gyokuzu">draft一覧</a></td>
+</tr>
+<tr id="roadmap-seimyo">
+  <td><strong>将棋精妙</strong><br><span class="meta">NDL PID:861216/861217</span></td>
+  <td>八世伊藤宗印<br>1883年</td>
+  <td>100</td><td>0</td><td>100 / 100</td><td>52</td><td>11</td><td>37</td><td>47</td>
+  <td><a href="drafts.html#seimyo">draft一覧</a> ／ <a href="procedures.html">詰手</a></td>
+</tr>
+<tr id="roadmap-meijin">
+  <td><strong>名人詰将棋百番</strong><br><span class="meta">NDL PID:935873</span></td>
+  <td>諸家<br>1912年</td>
+  <td>100</td><td>0</td><td>100 / 100</td><td>95</td><td>2</td><td>3</td><td>61</td>
+  <td><a href="drafts.html#meijin">draft一覧</a></td>
+</tr>
+<tr id="roadmap-shiroto">
+  <td><strong>素人詰将棋</strong><br><span class="meta">NDL PID:963746</span></td>
+  <td>諸家<br>1922年</td>
+  <td>100</td><td>1</td><td>99 / 100</td><td>87</td><td>9</td><td>3</td><td>60</td>
+  <td><a href="drafts.html#shiroto">draft一覧</a></td>
+</tr>
+<tr id="roadmap-kanju">
+  <td><strong>将棋貫珠</strong><br><span class="meta">NDL PID:861191/861192</span></td>
+  <td>河村古僊<br>1877年</td>
+  <td>50</td><td>10</td><td>43 / 50</td><td>32</td><td>2</td><td>9</td><td>24</td>
+  <td><a href="drafts.html#kanju">draft一覧</a> ／ <a href="procedures.html">詰手</a></td>
+</tr>
+<tr id="roadmap-kinza">
+  <td><strong>将棋絹篩</strong><br><span class="meta">NDL PID:861193/861194</span></td>
+  <td>福島順棊<br>1800年（暫定）</td>
+  <td>54</td><td>4,374</td><td>0 / 54</td><td>0</td><td>—</td><td>—</td><td>—</td>
+  <td><a href="drafts.html#kinza">draft一覧</a></td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="card" id="roadmap-kinza">
-  <h2>将棋絹篩（準備中）</h2>
-  <p class="meta">著者: 福島順棊 ／ 出版年はNDL書誌欠載のため参考値（暫定1800年扱い）</p>
-  <p><span class="badge">準備中</span><span class="badge">全54題</span><span class="badge">本番公開 0 / 54題</span><span class="badge">転記中</span><span class="badge">要原典照合</span></p>
-  <p class="meta">NDL書誌: NDLBibID 000000493914 ／ 請求記号 183-243 ／ 2冊 (6, 59丁)・出版者 玉屋久五郎<br>
-  <a href="https://ndlsearch.ndl.go.jp/books/R100000002-I000000493914">国立国会図書館サーチ（書誌）</a> ／
-  <a href="https://dl.ndl.go.jp/search/searchResult?identifierItem=BIBID&amp;identifier=000000493914">国立国会図書館デジタルコレクション（書誌ID検索）</a></p>
-  <p class="meta">進捗: draft 54件 staging（上巻28題＋本文22題＋附録4題）・本番昇格 0件。
-  上巻は文字譜中心・図面なしのため文字譜読解が主体（転記中）。確定版特定・原典照合未了のため全件 needs_manual_review 前提。公開後は作品集一覧・深リンクに追加予定。</p>
-  <p><a href="drafts.html#kinza">解読募集中の図面（絹篩・現転記＋NDLリンク）を開く →</a></p>
-</div>
+<p class="meta">詰み證明＝DF-PN の MATE、必死＝王手でない靜かな初手で勝つ圖、詰み無し＝その盤面では詰まないことの證明、初手一意＝DF-PN の初手一意性（印字初手の確認數ではない）。絹篩は盤面圖がなく手合割の棋譜のため、盤面SFENは全升 <code>?</code> のプレースホルダです。全 draft の転記盤面と引用NDLスキャン画像は各作品の「draft一覧」から確認できます。</p>
 
 <h2>問題への深リンク</h2>
 <p class="meta">各問題には <code>作品集ページ?id=問題ID</code> の形式で直接リンクできます。
@@ -108,7 +154,8 @@ IDを入力して開くか、各作品集カード内の「問題一覧（深リ
 <ul class="meta">
   <li>正本200問への独立solver照合の結果は
   <a href="https://github.com/tokoroten/edo_era_tsume_shogi/blob/main/docs/solver-coverage.md">docs/solver-coverage.md（問題別証明台帳）</a>に公開しています。
-  全体証明132→149件・分解完全証明93件（2026-09-23時点）。記録の書換えは行いません。</li>
+  全体証明 152 / 200・分解完全証明 93 / 200（2026-09-23時点）。記録の書換えは行いません。</li>
+  <li>盤面 draft 450件（玉図・精妙・名人・素人・貫珠）の詰み證明・初手一意・必死は DF-PN 走査による分類です（docs/mate-index.json、2026-12-16 時点）。</li>
 </ul>
 
 <h2>要人手比較の問題</h2>
